@@ -1,23 +1,23 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-11-28 19:17 UTC*
+*Actualizado: 2026-11-28 20:49 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 140 | 36 | 3 | 142 | $0.00 |
+| 53 | 17 080 | 140 | 36 | 3 | 144 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-11-28 | short | El misterio real tras los 130 niños de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
+| 2026-11-28 | short | ¿Cómo cabían 20.000 personas bajo Derinkuyu? #Derinkuyu #CapadociaTurquía #Shorts | retenido_calidad | — |
 | 2026-11-28 | short | El misterio de la isla acorazado de Japón #HashimaIsland #Gunkanjima #Shorts | error_subida | — |
 | 2026-11-28 | short | Tres datos inquietantes sobre las estaciones de números #EstacionesDeNumeros #GuerraFria #Shorts | error_subida | — |
-| 2026-11-28 | short | Derinkuyu: una ciudad entera bajo tierra #Derinkuyu #Capadocia #Shorts | retenido_calidad | — |
 | 2026-11-28 | short | El misterio de D. B. Cooper / ExpedienteUmbral #DBCooper #Norjak #Shorts | error_subida | — |
 | 2026-11-28 | short | Bloody Mary: el ritual del espejo #BloodyMary #MariaLaSangrienta #Shorts | error_subida | — |
 | 2026-11-28 | short | El misterio del astronauta de Solway / ¿Foto real? #SolwaySpaceman #Inglaterra1964 #Shorts | error_subida | — |
 | 2026-11-28 | short | El misterio de Göbekli Tepe #GobekliTepe #TurquiaArqueologia #Shorts | error_subida | — |
-| 2026-11-28 | short | El oscuro secreto real detrás del Flautista de Hamelín #Hamelin1284 #Alemania #Shorts | error_subida | — |
 | 2026-11-28 | short | El soldado que peleó 29 años después del fin / Hiroo Onoda #HirooOnoda #Filipinas1974 #Shorts | error_subida | — |
 | 2026-11-28 | short | Tres detalles oscuros del Asesino del Zodiaco #ZodiacKiller #SanFrancisco1969 #Shorts | error_subida | — |
 | 2026-11-28 | short | Tres detalles inquietantes de la plaga del baile de 1518 #PlagaDelBaile1518 #Estrasburgo1518 #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-11-28T20:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
+- 2026-11-28T20:28 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
 - 2026-11-28T19:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T18:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T17:53 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
@@ -61,5 +63,3 @@
 - 2026-11-28T15:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T14:44 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T14:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-28T13:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-28T13:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
