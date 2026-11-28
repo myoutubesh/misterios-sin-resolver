@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-11-28 18:04 UTC*
+*Actualizado: 2026-11-28 19:17 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 138 | 36 | 3 | 140 | $0.00 |
+| 53 | 17 080 | 140 | 36 | 3 | 142 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-11-28 | short | El misterio de la isla acorazado de Japón #HashimaIsland #Gunkanjima #Shorts | error_subida | — |
+| 2026-11-28 | short | Tres datos inquietantes sobre las estaciones de números #EstacionesDeNumeros #GuerraFria #Shorts | error_subida | — |
 | 2026-11-28 | short | Derinkuyu: una ciudad entera bajo tierra #Derinkuyu #Capadocia #Shorts | retenido_calidad | — |
 | 2026-11-28 | short | El misterio de D. B. Cooper / ExpedienteUmbral #DBCooper #Norjak #Shorts | error_subida | — |
 | 2026-11-28 | short | Bloody Mary: el ritual del espejo #BloodyMary #MariaLaSangrienta #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-11-26 | short | Las misteriosas placas de Toynbee en el asfalto / Toynbee tiles #ToynbeeTiles #Filadelfia1983 | error_subida | — |
 | 2026-11-26 | short | El secreto de los muñecos que se mueven / Isla de las Muñecas #IslaDeLasMuñecas #Xochimilco #Shorts | retenido_calidad | — |
 | 2026-11-26 | short | Cayó de 3000 metros en la selva y sobrevivió / Vuelo 508 #JulianeKoepcke #LANSA508 #Shorts | error_subida | — |
-| 2026-11-26 | short | El incidente OVNI de Rendlesham Forest (1980) #RendleshamForest #IncidenteRendlesham #Shorts | error_subida | — |
-| 2026-11-26 | short | El misterio sin resolver de las cabezas colosales olmecas #CabezasOlmecas #Veracruz1862 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-11-28T19:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
+- 2026-11-28T18:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T17:53 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
 - 2026-11-28T17:25 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T16:09 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
@@ -61,5 +63,3 @@
 - 2026-11-28T14:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T13:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T13:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-28T12:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-28T12:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`

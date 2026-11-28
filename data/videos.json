@@ -6042,5 +6042,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-11-28-short-numbers-station",
+    "fecha": "2026-11-28T19:03:24+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Numbers station",
+    "tema_clave": "Numbers station",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 4.76,
+    "titulo_yt": "Tres datos inquietantes sobre las estaciones de números #EstacionesDeNumeros #GuerraFria #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "grabado",
+    "duracion": 43.6,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Numbers_station",
+      "https://es.wikipedia.org/wiki/Emisora_de_n%C3%BAmeros"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-11-28-short-hashima-island",
+    "fecha": "2026-11-28T19:17:08+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hashima Island",
+    "tema_clave": "Hashima Island",
+    "categoria": "lugares",
+    "interes_wikipedia": 4.26,
+    "titulo_yt": "El misterio de la isla acorazado de Japón #HashimaIsland #Gunkanjima #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 41.7,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hashima_Island",
+      "https://es.wikipedia.org/wiki/Hashima"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
