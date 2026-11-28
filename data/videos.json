@@ -5709,19 +5709,19 @@
   },
   {
     "id": "2026-11-28-short-d-b-cooper",
-    "fecha": "2026-11-28T12:40:38+00:00",
+    "fecha": "2026-11-28T17:51:49+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "D. B. Cooper",
     "tema_clave": "D. B. Cooper",
     "categoria": "casos_sin_resolver",
-    "interes_wikipedia": 6.02,
-    "titulo_yt": "El secuestrador que saltó de un avión y desapareció | D. B. Cooper #DBCooper #Washington1971 #Shorts",
-    "estructura": "cronologica",
-    "estilo": "grabado",
+    "interes_wikipedia": 5.34,
+    "titulo_yt": "El misterio de D. B. Cooper | ExpedienteUmbral #DBCooper #Norjak #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "luna_fria",
     "duracion": 48.9,
-    "escenas": 8,
-    "clips_reales": 2,
+    "escenas": 10,
+    "clips_reales": 3,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
     "fuentes": [
@@ -5732,7 +5732,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.5-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -5740,7 +5740,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.5-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -5998,6 +5998,40 @@
         "busquedas": 0,
         "usd": 0.0
       },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-11-28-short-derinkuyu-underground-city",
+    "fecha": "2026-11-28T18:04:05+00:00",
+    "formato": "short",
+    "estado": "retenido_calidad",
+    "tema": "Derinkuyu underground city",
+    "tema_clave": "Derinkuyu underground city",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 4.45,
+    "titulo_yt": "Derinkuyu: una ciudad entera bajo tierra #Derinkuyu #Capadocia #Shorts",
+    "estructura": "pregunta",
+    "estilo": "grabado",
+    "duracion": 76.9,
+    "escenas": 10,
+    "clips_reales": 3,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
+      "https://es.wikipedia.org/wiki/Ciudad_subterr%C3%A1nea_de_Derinkuyu"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
       {
         "proveedor": "pollinations",
         "modelo": "openai",
