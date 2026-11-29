@@ -1,19 +1,20 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-11-29 20:48 UTC*
+*Actualizado: 2026-11-29 22:14 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 152 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 153 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-11-29 | short | El misterio del Pozo del Dinero de Isla Oak #IslaRoble #OakIsland #Shorts | error_subida | — |
+| 2026-11-29 | short | El secreto de la isla flotante de hormigón / Hashima #IslaHashima #Gunkanjima #Shorts | error_subida | — |
 | 2026-11-29 | short | El misterio del Triángulo de las Bermudas #TrianguloBermudas #BermudaTriangle #Shorts | error_subida | — |
 | 2026-11-29 | short | ¿Paul McCartney fue reemplazado en 1966? #PaulMcCartney #TheBeatles #Shorts | error_subida | — |
 | 2026-11-29 | short | Cayó de 3000 metros a la selva y sobrevivió #JulianeKoepcke #LANSA508 #Shorts | error_subida | — |
-| 2026-11-29 | short | Hashima: La misteriosa isla acorazado de Japón #HashimaIsland #Gunkanjima #Shorts | error_subida | — |
 | 2026-11-29 | short | El trágico origen real del Flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
 | 2026-11-29 | short | El refugio gigante bajo una casa / Derinkuyu #Derinkuyu #Turquia1963 #Shorts | error_subida | — |
 | 2026-11-29 | short | Tres detalles inquietantes del caso del Lago Bodom #LagoBodom #Finlandia1960 #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-11-27 | short | El enigma del bosque Rendlesham / El Roswell británico #Rendlesham1980 #BosqueRendlesham #Shorts | error_subida | — |
 | 2026-11-27 | short | El fenómeno del Zumbido que pocos pueden oír #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-11-27 | short | El mito del Triángulo de las Bermudas / ExpedienteUmbral #TrianguloDeLasBermudas #BermudaTriangle | error_subida | — |
-| 2026-11-27 | short | El asesino que se burló de la policía con cartas #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-11-29T22:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
+- 2026-11-29T21:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T20:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T20:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T19:00 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
@@ -61,5 +63,3 @@
 - 2026-11-29T17:25 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T16:08 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T15:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-29T14:38 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-29T14:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`

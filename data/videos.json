@@ -6525,17 +6525,17 @@
   },
   {
     "id": "2026-11-29-short-hashima-island",
-    "fecha": "2026-11-29T16:19:15+00:00",
+    "fecha": "2026-11-29T22:03:11+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Hashima Island",
     "tema_clave": "Hashima Island",
     "categoria": "lugares",
-    "interes_wikipedia": 4.95,
-    "titulo_yt": "Hashima: La misteriosa isla acorazado de Japón #HashimaIsland #Gunkanjima #Shorts",
+    "interes_wikipedia": 4.79,
+    "titulo_yt": "El secreto de la isla flotante de hormigón | Hashima #IslaHashima #Gunkanjima #Shorts",
     "estructura": "segunda_persona",
-    "estilo": "grabado",
-    "duracion": 44.4,
+    "estilo": "archivo_antiguo",
+    "duracion": 45.0,
     "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -6548,15 +6548,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
-        "entrada": 0,
-        "salida": 0,
-        "busquedas": 0,
-        "usd": 0.0
-      },
-      {
-        "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.5-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -6641,6 +6633,47 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-11-29-short-oak-island-mystery",
+    "fecha": "2026-11-29T22:14:18+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Oak Island mystery",
+    "tema_clave": "Oak Island mystery",
+    "categoria": "lugares",
+    "interes_wikipedia": 4.95,
+    "titulo_yt": "El misterio del Pozo del Dinero de Isla Oak #IslaRoble #OakIsland #Shorts",
+    "estructura": "cronologica",
+    "estilo": "noche_turquesa",
+    "duracion": 53.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Oak_Island_mystery"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
