@@ -1,6 +1,6 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-11-29 13:08 UTC*
+*Actualizado: 2026-11-29 13:43 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
@@ -10,8 +10,8 @@
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
-| 2026-11-29 | short | La plaga del baile de 1518 #PlagaDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
-| 2026-11-29 | short | El Roswell británico: el misterio de Rendlesham #Rendlesham1980 #Suffolk1980 #Shorts | error_subida | — |
+| 2026-11-29 | short | El faro escocés donde tres hombres se evaporaron #IslasFlannan #Escocia1900 #Shorts | error_subida | — |
+| 2026-11-29 | short | Tres detalles de la leyenda del Holandés Errante #HolandesErrante #BuqueFantasma #Shorts | error_subida | — |
 | 2026-11-29 | short | El misterio del Ojo del Sahara en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
 | 2026-11-29 | short | El mito real del Triángulo de las Bermudas #TrianguloDeLasBermudas #BermudaTriangle #Shorts | error_subida | — |
 | 2026-11-29 | largo | El TERROR que saltaba sobre Londres victoriano / Spring-heeled Jack | error_subida | — |
@@ -53,8 +53,8 @@
 
 ## Errores recientes
 
-- 2026-11-29T12:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-29T12:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
+- 2026-11-29T13:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
+- 2026-11-29T13:08 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T11:51 · estadisticas · `RefreshError: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T11:16 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T10:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
