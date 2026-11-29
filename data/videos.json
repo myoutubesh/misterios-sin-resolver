@@ -6223,17 +6223,17 @@
   },
   {
     "id": "2026-11-29-short-bermuda-triangle",
-    "fecha": "2026-11-29T11:14:54+00:00",
+    "fecha": "2026-11-29T20:48:37+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Bermuda Triangle",
     "tema_clave": "Bermuda Triangle",
     "categoria": "desapariciones",
-    "interes_wikipedia": 5.24,
-    "titulo_yt": "El mito real del Triángulo de las Bermudas #TrianguloDeLasBermudas #BermudaTriangle #Shorts",
-    "estructura": "segunda_persona",
-    "estilo": "archivo_antiguo",
-    "duracion": 48.3,
+    "interes_wikipedia": 6.2,
+    "titulo_yt": "El misterio del Triángulo de las Bermudas #TrianguloBermudas #BermudaTriangle #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 49.8,
     "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -6246,7 +6246,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -6254,7 +6254,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -6599,6 +6599,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-11-29-short-paul-is-dead",
+    "fecha": "2026-11-29T20:37:09+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Paul is dead",
+    "tema_clave": "Paul is dead",
+    "categoria": "conspiraciones",
+    "interes_wikipedia": 5.67,
+    "titulo_yt": "¿Paul McCartney fue reemplazado en 1966? #PaulMcCartney #TheBeatles #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "luna_fria",
+    "duracion": 49.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Paul_is_dead",
+      "https://es.wikipedia.org/wiki/Paul_est%C3%A1_muerto"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
