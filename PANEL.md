@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-11-29 11:51 UTC*
+*Actualizado: 2026-11-29 13:08 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 144 | 36 | 3 | 151 | $0.00 |
+| 53 | 17 080 | 146 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-11-29 | short | La plaga del baile de 1518 #PlagaDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
+| 2026-11-29 | short | El Roswell británico: el misterio de Rendlesham #Rendlesham1980 #Suffolk1980 #Shorts | error_subida | — |
 | 2026-11-29 | short | El misterio del Ojo del Sahara en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
 | 2026-11-29 | short | El mito real del Triángulo de las Bermudas #TrianguloDeLasBermudas #BermudaTriangle #Shorts | error_subida | — |
 | 2026-11-29 | largo | El TERROR que saltaba sobre Londres victoriano / Spring-heeled Jack | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-11-27 | short | El misterio de los incendios de Teotihuacán #Teotihuacan #MexicoAntiguo #Shorts | error_subida | — |
 | 2026-11-27 | short | El misterio real del Flautista de Hamelín #FlautistaDeHamelin #Hameln1284 #Shorts | error_subida | — |
 | 2026-11-27 | short | El ritual de Bloody Mary frente al espejo #BloodyMary #LeyendaBloodyMary #Shorts | error_subida | — |
-| 2026-11-27 | short | Tres detalles inquietantes de los Cinco de Yuba #YubaCountyFive #California1978 #Shorts | error_subida | — |
-| 2026-11-26 | short | El misterio de Göbekli Tepe / El templo imposible #GobekliTepe #TurquiaArqueologia #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-11-29T12:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
+- 2026-11-29T12:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T11:51 · estadisticas · `RefreshError: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T11:16 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T10:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
@@ -61,5 +63,3 @@
 - 2026-11-28T23:36 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-11-28T23:25 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T21:56 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-11-28T21:53 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-11-28T20:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
