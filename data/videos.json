@@ -6681,5 +6681,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-11-30-short-mike-the-headless-chicken",
+    "fecha": "2026-11-30T11:30:32+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Mike the Headless Chicken",
+    "tema_clave": "Mike the Headless Chicken",
+    "categoria": "historias",
+    "interes_wikipedia": 5.66,
+    "titulo_yt": "El ave que desafió la muerte: Mike, el pollo sin cabeza #PolloSinCabeza #FruitaColorado #Shorts",
+    "estructura": "pregunta",
+    "estilo": "noche_turquesa",
+    "duracion": 55.4,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Mike_the_Headless_Chicken",
+      "https://es.wikipedia.org/wiki/Mike,_el_pollo_sin_cabeza"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-11-30-short-pied-piper-of-hamelin",
+    "fecha": "2026-11-30T11:42:43+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Pied Piper of Hamelin",
+    "tema_clave": "Pied Piper of Hamelin",
+    "categoria": "leyendas",
+    "interes_wikipedia": 5.22,
+    "titulo_yt": "El misterio tras la leyenda de Hamelín #Hamelin #Alemania1284 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "luna_fria",
+    "duracion": 49.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+      "https://es.wikipedia.org/wiki/El_flautista_de_Hamel%C3%ADn"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
