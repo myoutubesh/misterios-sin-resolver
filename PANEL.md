@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-11-30 13:05 UTC*
+*Actualizado: 2026-11-30 14:11 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 156 | 36 | 3 | 160 | $0.00 |
+| 53 | 17 080 | 158 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-11-30 | short | El secreto detrás del Triángulo de las Bermudas #Vuelo19 #Bermudas1945 #Shorts | error_subida | — |
+| 2026-11-30 | short | Tres detalles oscuros del Asesino del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-11-30 | short | El oscuro secreto de Hashima, la isla acorazado #IslaDeHashima #Gunkanjima #Shorts | error_subida | — |
 | 2026-11-30 | short | El misterio tras la leyenda de Hamelín #Hamelin #Alemania1284 #Shorts | error_subida | — |
 | 2026-11-30 | short | El ave que desafió la muerte: Mike, el pollo sin cabeza #PolloSinCabeza #FruitaColorado #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-11-28 | short | Tres detalles oscuros del Asesino del Zodiaco #ZodiacKiller #SanFrancisco1969 #Shorts | error_subida | — |
 | 2026-11-28 | short | Tres detalles inquietantes de la plaga del baile de 1518 #PlagaDelBaile1518 #Estrasburgo1518 #Shorts | error_subida | — |
 | 2026-11-28 | short | El misterio de las rocas que caminan solas #SailingStones #ValleDeLaMuerte #Shorts | error_subida | — |
-| 2026-11-27 | short | El enigma de las placas de Toynbee en el asfalto #ToynbeeTiles #Filadelfia1983 #Shorts | error_subida | — |
-| 2026-11-27 | short | La plaga del baile de 1518 #PlagaDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-11-30T13:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
+- 2026-11-30T13:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-30T12:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-30T12:36 · short · `GuionNoFiel: el editor detectó que el guion no sale de la fuente: La escena 2 afirma como hecho/testimonio histórico que los testigos 'sintieron olor a azufre', 'vieron extraños símbolos dorados' y una 'nave con forma de bellota'. Sin embargo, la sección histórica d`
 - 2026-11-30T12:03 · estadisticas · `RefreshError: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
@@ -61,5 +63,3 @@
 - 2026-11-30T04:00 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-11-30T03:43 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 45 escenas (esperaba 50-120) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1626 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 `
 - 2026-11-29T23:31 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-11-29T23:28 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 84 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest f`
-- 2026-11-29T22:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
