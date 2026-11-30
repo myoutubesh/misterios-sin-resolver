@@ -6765,5 +6765,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-11-30-short-hashima-island",
+    "fecha": "2026-11-30T13:05:50+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hashima Island",
+    "tema_clave": "Hashima Island",
+    "categoria": "lugares",
+    "interes_wikipedia": 5.43,
+    "titulo_yt": "El oscuro secreto de Hashima, la isla acorazado #IslaDeHashima #Gunkanjima #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "carmesi",
+    "duracion": 46.5,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hashima_Island",
+      "https://es.wikipedia.org/wiki/Hashima"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
