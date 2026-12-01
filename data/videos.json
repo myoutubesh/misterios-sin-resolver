@@ -7093,5 +7093,81 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-01-short-sailing-stones",
+    "fecha": "2026-12-01T14:26:42+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Sailing stones",
+    "tema_clave": "Sailing stones",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 4.27,
+    "titulo_yt": "El misterio de las piedras caminantes | Valle de la Muerte #SailingStones #ValleDeLaMuerte #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "noche_turquesa",
+    "duracion": 61.4,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Sailing_stones",
+      "https://es.wikipedia.org/wiki/Piedras_deslizantes"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-01-short-zodiac-killer",
+    "fecha": "2026-12-01T14:44:45+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Zodiac Killer",
+    "tema_clave": "Zodiac Killer",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 6.44,
+    "titulo_yt": "¿Quién era el asesino que enviaba acertijos? | Caso Zodiaco #AsesinoDelZodiaco #California1969",
+    "estructura": "pregunta",
+    "estilo": "noche_turquesa",
+    "duracion": 58.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Zodiac_Killer",
+      "https://es.wikipedia.org/wiki/Asesino_del_Zodiaco"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
