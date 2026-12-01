@@ -7009,5 +7009,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-01-short-cicada-3301",
+    "fecha": "2026-12-01T13:51:35+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Cicada 3301",
+    "tema_clave": "Cicada 3301",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.21,
+    "titulo_yt": "El misterio de Cicada 3301 | El libro indescifrable #Cicada3301 #4chan2012 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "grabado",
+    "duracion": 47.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Cicada_3301",
+      "https://es.wikipedia.org/wiki/Cicada_3301"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-01-short-derinkuyu-underground-city",
+    "fecha": "2026-12-01T14:08:24+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Derinkuyu underground city",
+    "tema_clave": "Derinkuyu underground city",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.25,
+    "titulo_yt": "El misterio de Derinkuyu: la ciudad subterránea de Turquía #Derinkuyu #Capadocia #Shorts",
+    "estructura": "pregunta",
+    "estilo": "carmesi",
+    "duracion": 50.4,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
+      "https://es.wikipedia.org/wiki/Ciudad_subterr%C3%A1nea_de_Derinkuyu"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

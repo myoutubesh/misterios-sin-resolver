@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-01 13:12 UTC*
+*Actualizado: 2026-12-01 14:08 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 161 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 163 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-01 | short | El misterio de Derinkuyu: la ciudad subterránea de Turquía #Derinkuyu #Capadocia #Shorts | error_subida | — |
+| 2026-12-01 | short | El misterio de Cicada 3301 / El libro indescifrable #Cicada3301 #4chan2012 #Shorts | error_subida | — |
 | 2026-11-30 | short | El asesino del Zodiaco y las cartas que tardaron décadas en descifrarse #ZodiacKiller #Shorts | error_subida | — |
 | 2026-11-30 | short | Cayó de 3000 metros de altura a la selva / Juliane Koepcke #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
 | 2026-11-30 | short | El mito del Triángulo de las Bermudas #TrianguloBermudas #Vuelo19 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-11-28 | short | El misterio de D. B. Cooper / ExpedienteUmbral #DBCooper #Norjak #Shorts | error_subida | — |
 | 2026-11-28 | short | Bloody Mary: el ritual del espejo #BloodyMary #MariaLaSangrienta #Shorts | error_subida | — |
 | 2026-11-28 | short | El misterio del astronauta de Solway / ¿Foto real? #SolwaySpaceman #Inglaterra1964 #Shorts | error_subida | — |
-| 2026-11-28 | short | El misterio de Göbekli Tepe #GobekliTepe #TurquiaArqueologia #Shorts | error_subida | — |
-| 2026-11-28 | short | El soldado que peleó 29 años después del fin / Hiroo Onoda #HirooOnoda #Filipinas1974 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-01T13:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
+- 2026-12-01T13:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-01T13:12 · estadisticas · `RefreshError: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-01T12:36 · short · `RuntimeError: Pollinations no devolvió imágenes`
 - 2026-12-01T12:21 · short · `RuntimeError: Pollinations no devolvió imágenes`
@@ -61,5 +63,3 @@
 - 2026-11-30T23:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-30T23:40 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-11-30T22:17 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-30T22:06 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-30T20:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
