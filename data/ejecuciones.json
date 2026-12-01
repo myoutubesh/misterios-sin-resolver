@@ -2779,5 +2779,25 @@
     "fin": "2026-12-01T04:45:05+00:00",
     "error": "RuntimeError: Ninguna IA pudo responder: gemini: 1201 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {\"status\":413,\"success\":false,\"error\":{\"code\":\"PAYLOAD_TOO_LARGE\",\"message\":\"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1241 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {\"status\":413,\"success\":false,\"error\":{\"code\":\"PAYLOAD_TOO_LARGE\",\"message\":\"Prompt too long for the free Classic API: 1",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 176, in crear_video\n    g = guion.guion_largo(art, prueba=prueba)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 329, in guion_largo\n    g = ia.generar_json(prompt, max_tokens=48000, validar=lambda d: _normalizar(d, *minimos))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/ia.py\", line 225, in generar_json\n    raise RuntimeError(\"Ninguna IA pudo responder: \" + \" | \".join(errores))\nRuntimeError: Ninguna IA pudo responder: gemini: 1201 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {\"status\":413,\"success\":false,\"error\":{\"code\":\"PAYLOAD_TOO_LARGE\",\"message\":\"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1241 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {\"status\":413,\"success\":false,\"error\":{\"code\":\"PAYLOAD_TOO_LARGE\",\"message\":\"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a\n"
+  },
+  {
+    "id": "20261201-122105-short",
+    "tipo": "short",
+    "inicio": "2026-12-01T12:21:05+00:00",
+    "estado": "error",
+    "tema": "Zodiac Killer",
+    "fin": "2026-12-01T12:34:23+00:00",
+    "error": "RuntimeError: Pollinations no devolvió imágenes",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 205, in crear_video\n    creditos = visuales.preparar(escenas, trabajo, vertical, estilo, 0.3 if vertical else 0.6)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/visuales.py\", line 178, in preparar\n    raise RuntimeError(\"Pollinations no devolvió imágenes\")\nRuntimeError: Pollinations no devolvió imágenes\n"
+  },
+  {
+    "id": "20261201-123624-short",
+    "tipo": "short",
+    "inicio": "2026-12-01T12:36:24+00:00",
+    "estado": "error",
+    "tema": "Hashima Island",
+    "fin": "2026-12-01T12:48:08+00:00",
+    "error": "RuntimeError: Pollinations no devolvió imágenes",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 205, in crear_video\n    creditos = visuales.preparar(escenas, trabajo, vertical, estilo, 0.3 if vertical else 0.6)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/visuales.py\", line 178, in preparar\n    raise RuntimeError(\"Pollinations no devolvió imágenes\")\nRuntimeError: Pollinations no devolvió imágenes\n"
   }
 ]
