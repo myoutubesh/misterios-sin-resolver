@@ -1,15 +1,16 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-01 15:59 UTC*
+*Actualizado: 2026-12-01 17:21 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 165 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 166 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-01 | short | El secreto militar que ocultaron durante casi 60 años #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-01 | short | ¿Quién era el asesino que enviaba acertijos? / Caso Zodiaco #AsesinoDelZodiaco #California1969 | error_subida | — |
 | 2026-12-01 | short | El misterio de las piedras caminantes / Valle de la Muerte #SailingStones #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-01 | short | El misterio de Derinkuyu: la ciudad subterránea de Turquía #Derinkuyu #Capadocia #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-11-28 | short | ¿Cómo cabían 20.000 personas bajo Derinkuyu? #Derinkuyu #CapadociaTurquía #Shorts | retenido_calidad | — |
 | 2026-11-28 | short | El misterio de la isla acorazado de Japón #HashimaIsland #Gunkanjima #Shorts | error_subida | — |
 | 2026-11-28 | short | Tres datos inquietantes sobre las estaciones de números #EstacionesDeNumeros #GuerraFria #Shorts | error_subida | — |
-| 2026-11-28 | short | El misterio de D. B. Cooper / ExpedienteUmbral #DBCooper #Norjak #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-01T17:19 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
+- 2026-12-01T17:03 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-01T15:58 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-01T15:51 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 429 RESOURCE_EXHAUSTED. {'err`
 - 2026-12-01T14:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
@@ -61,5 +63,3 @@
 - 2026-12-01T13:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-01T13:12 · estadisticas · `RefreshError: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-01T12:36 · short · `RuntimeError: Pollinations no devolvió imágenes`
-- 2026-12-01T12:21 · short · `RuntimeError: Pollinations no devolvió imágenes`
-- 2026-12-01T04:43 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1201 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1241 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
