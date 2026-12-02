@@ -7321,5 +7321,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-02-short-denver-international-airport",
+    "fecha": "2026-12-02T13:49:13+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Denver International Airport",
+    "tema_clave": "Denver International Airport",
+    "categoria": "conspiraciones",
+    "interes_wikipedia": 5.48,
+    "titulo_yt": "El aeropuerto que costó 2.000 millones de más | Denver #AeropuertoDenver #Colorado1995 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "luna_fria",
+    "duracion": 47.1,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Denver_International_Airport",
+      "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Denver"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
