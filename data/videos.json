@@ -7846,17 +7846,17 @@
   },
   {
     "id": "2026-12-04-short-pied-piper-of-hamelin",
-    "fecha": "2026-12-04T14:58:49+00:00",
+    "fecha": "2026-12-04T19:35:39+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Pied Piper of Hamelin",
     "tema_clave": "Pied Piper of Hamelin",
     "categoria": "leyendas",
-    "interes_wikipedia": 5.64,
-    "titulo_yt": "¿Qué pasó con los 130 niños de Hamelín? #FlautistaDeHamelin #Alemania1284 #Shorts",
-    "estructura": "pregunta",
-    "estilo": "grabado",
-    "duracion": 56.0,
+    "interes_wikipedia": 5.43,
+    "titulo_yt": "Tres datos perturbadores del flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "carmesi",
+    "duracion": 56.6,
     "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -8038,6 +8038,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-04-short-baghdad-battery",
+    "fecha": "2026-12-04T19:22:05+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Baghdad Battery",
+    "tema_clave": "Baghdad Battery",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 4.71,
+    "titulo_yt": "El enigma de la batería de Bagdad | ExpedienteUmbral #BateriaDeBagdad #PilaDeBagdad #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "noche_turquesa",
+    "duracion": 42.9,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Baghdad_Battery",
+      "https://es.wikipedia.org/wiki/Bater%C3%ADa_de_Bagdad"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
