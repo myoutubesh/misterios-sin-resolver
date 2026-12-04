@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-04 22:12 UTC*
+*Actualizado: 2026-12-04 23:55 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 190 | 36 | 3 | 160 | $0.00 |
+| 53 | 17 080 | 192 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-04 | short | El misterio de Roanoke: una colonia entera borrada #RoanokeColony #IslaRoanoke #Shorts | error_subida | — |
+| 2026-12-04 | short | El misterio de las placas de Toynbee en el asfalto #PlacasDeToynbee #Filadelfia1983 #Shorts | error_subida | — |
 | 2026-12-04 | short | El misterio de la plaga del baile de 1518 #Estrasburgo1518 #PlagaDelBaile #Shorts | error_subida | — |
 | 2026-12-04 | short | Los códigos secretos del Asesino del Zodiaco #AsesinoDelZodiaco #SanFrancisco1969 #Shorts | error_subida | — |
 | 2026-12-04 | short | El misterio del hombre sin nombre en Somerton #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-01 | short | ¿Quién era el asesino que enviaba acertijos? / Caso Zodiaco #AsesinoDelZodiaco #California1969 | error_subida | — |
 | 2026-12-01 | short | El misterio de las piedras caminantes / Valle de la Muerte #SailingStones #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-01 | short | El misterio de Derinkuyu: la ciudad subterránea de Turquía #Derinkuyu #Capadocia #Shorts | error_subida | — |
-| 2026-12-01 | short | El misterio de Cicada 3301 / El libro indescifrable #Cicada3301 #4chan2012 #Shorts | error_subida | — |
-| 2026-11-30 | short | El asesino del Zodiaco y las cartas que tardaron décadas en descifrarse #ZodiacKiller #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-04T23:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-04T23:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T22:06 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T21:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T20:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-04T19:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T17:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T17:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-04T16:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-04T16:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

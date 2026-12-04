@@ -8179,5 +8179,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-04-short-toynbee-tiles",
+    "fecha": "2026-12-04T23:45:51+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Toynbee tiles",
+    "tema_clave": "Toynbee tiles",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 4.97,
+    "titulo_yt": "El misterio de las placas de Toynbee en el asfalto #PlacasDeToynbee #Filadelfia1983 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 45.7,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Toynbee_tiles",
+      "https://es.wikipedia.org/wiki/Placas_de_Toynbee"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-04-short-roanoke-colony",
+    "fecha": "2026-12-04T23:55:45+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Roanoke Colony",
+    "tema_clave": "Roanoke Colony",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.91,
+    "titulo_yt": "El misterio de Roanoke: una colonia entera borrada #RoanokeColony #IslaRoanoke #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "archivo_antiguo",
+    "duracion": 47.5,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Roanoke_Colony",
+      "https://es.wikipedia.org/wiki/Colonia_de_Roanoke"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
