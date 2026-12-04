@@ -7930,18 +7930,18 @@
   },
   {
     "id": "2026-12-04-short-somerton-man",
-    "fecha": "2026-12-04T16:24:54+00:00",
+    "fecha": "2026-12-04T20:51:15+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Somerton Man",
     "tema_clave": "Somerton Man",
     "categoria": "curiosidades",
-    "interes_wikipedia": 5.22,
-    "titulo_yt": "El cuerpo sin nombre en la playa de Somerton | Caso Tamam Shud #HombreDeSomerton #TamamShud #Shorts",
-    "estructura": "en_medias_res",
-    "estilo": "noche_turquesa",
-    "duracion": 56.0,
-    "escenas": 9,
+    "interes_wikipedia": 5.1,
+    "titulo_yt": "El misterio del hombre sin nombre en Somerton #HombreDeSomerton #TamamShud #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "grabado",
+    "duracion": 50.7,
+    "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -7953,7 +7953,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -7961,7 +7961,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -8074,6 +8074,48 @@
     "fuentes": [
       "https://en.wikipedia.org/wiki/Baghdad_Battery",
       "https://es.wikipedia.org/wiki/Bater%C3%ADa_de_Bagdad"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-04-short-hachiko",
+    "fecha": "2026-12-04T20:38:01+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hachikō",
+    "tema_clave": "Hachikō",
+    "categoria": "historias",
+    "interes_wikipedia": 5.58,
+    "titulo_yt": "La lealtad intacta de Hachikō en Shibuya #Hachiko #EstacionShibuya #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 42.5,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hachik%C5%8D",
+      "https://es.wikipedia.org/wiki/Hachik%C5%8D"
     ],
     "costo_usd": 0.0,
     "ia": [

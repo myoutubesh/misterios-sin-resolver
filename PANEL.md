@@ -1,21 +1,22 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-04 19:35 UTC*
+*Actualizado: 2026-12-04 20:51 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 188 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 189 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-04 | short | El misterio del hombre sin nombre en Somerton #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
+| 2026-12-04 | short | La lealtad intacta de Hachikō en Shibuya #Hachiko #EstacionShibuya #Shorts | error_subida | — |
 | 2026-12-04 | short | Tres datos perturbadores del flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
 | 2026-12-04 | short | El enigma de la batería de Bagdad / ExpedienteUmbral #BateriaDeBagdad #PilaDeBagdad #Shorts | error_subida | — |
 | 2026-12-04 | short | El misterio del Zumbido que pocos pueden escuchar / The Hum #TheHum #ZumbidoDeTaos #Shorts | error_subida | — |
 | 2026-12-04 | short | ¿Sobrevivirías si una barra atraviesa tu cerebro? / Phineas Gage #PhineasGage #Vermont1848 #Shorts | error_subida | — |
 | 2026-12-04 | short | El Criptograma del Zodiaco / Caso Sin Resolver #AsesinoDelZodiaco #California1968 #Shorts | error_subida | — |
-| 2026-12-04 | short | El cuerpo sin nombre en la playa de Somerton / Caso Tamam Shud #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 | 2026-12-04 | short | El mito del Triángulo de las Bermudas al descubierto #TrianguloDeLasBermudas #BermudaTriangle | error_subida | — |
 | 2026-12-04 | short | El soldado que peleó la Segunda Guerra hasta 1974 #HirooOnoda #SegundaGuerraMundial #Shorts | error_subida | — |
 | 2026-12-04 | short | El atacante que escupía fuego: Spring-heeled Jack #SpringHeeledJack #Londres1838 #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-01 | short | El misterio de Cicada 3301 / El libro indescifrable #Cicada3301 #4chan2012 #Shorts | error_subida | — |
 | 2026-11-30 | short | El asesino del Zodiaco y las cartas que tardaron décadas en descifrarse #ZodiacKiller #Shorts | error_subida | — |
 | 2026-11-30 | short | Cayó de 3000 metros de altura a la selva / Juliane Koepcke #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
-| 2026-11-30 | short | El mito del Triángulo de las Bermudas #TrianguloBermudas #Vuelo19 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-04T20:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-04T20:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T19:24 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T19:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T17:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-04T16:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T15:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T14:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-04T13:32 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-04T13:28 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 86 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 62 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 char`
