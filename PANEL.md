@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-04 16:40 UTC*
+*Actualizado: 2026-12-04 17:54 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 185 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 187 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-04 | short | El misterio del Zumbido que pocos pueden escuchar / The Hum #TheHum #ZumbidoDeTaos #Shorts | error_subida | — |
+| 2026-12-04 | short | ¿Sobrevivirías si una barra atraviesa tu cerebro? / Phineas Gage #PhineasGage #Vermont1848 #Shorts | error_subida | — |
 | 2026-12-04 | short | El Criptograma del Zodiaco / Caso Sin Resolver #AsesinoDelZodiaco #California1968 #Shorts | error_subida | — |
 | 2026-12-04 | short | El cuerpo sin nombre en la playa de Somerton / Caso Tamam Shud #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 | 2026-12-04 | short | El mito del Triángulo de las Bermudas al descubierto #TrianguloDeLasBermudas #BermudaTriangle | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-11-30 | short | Cayó de 3000 metros de altura a la selva / Juliane Koepcke #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
 | 2026-11-30 | short | El mito del Triángulo de las Bermudas #TrianguloBermudas #Vuelo19 #Shorts | error_subida | — |
 | 2026-11-30 | short | El secreto real detrás del Área 51 #Area51 #Nevada1955 #Shorts | error_subida | — |
-| 2026-11-30 | short | ¿Qué construyó la humanidad antes de cultivar la tierra? #GobekliTepe #Turquia #Shorts | error_subida | — |
-| 2026-11-30 | short | El oscuro secreto de Hashima, la isla acorazado #IslaDeHashima #Gunkanjima #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-04T17:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-04T17:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T16:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T16:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T15:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-04T13:28 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 86 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 62 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 char`
 - 2026-12-04T13:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T12:44 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-04T12:06 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-04T11:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
