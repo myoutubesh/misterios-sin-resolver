@@ -7804,18 +7804,18 @@
   },
   {
     "id": "2026-12-04-short-zodiac-killer",
-    "fecha": "2026-12-04T16:40:59+00:00",
+    "fecha": "2026-12-04T22:04:23+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Zodiac Killer",
     "tema_clave": "Zodiac Killer",
-    "categoria": "casos_sin_resolver",
-    "interes_wikipedia": 5.92,
-    "titulo_yt": "El Criptograma del Zodiaco | Caso Sin Resolver #AsesinoDelZodiaco #California1968 #Shorts",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.94,
+    "titulo_yt": "Los códigos secretos del Asesino del Zodiaco #AsesinoDelZodiaco #SanFrancisco1969 #Shorts",
     "estructura": "segunda_persona",
-    "estilo": "noche_turquesa",
-    "duracion": 54.1,
-    "escenas": 8,
+    "estilo": "grabado",
+    "duracion": 44.5,
+    "escenas": 7,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -8116,6 +8116,48 @@
     "fuentes": [
       "https://en.wikipedia.org/wiki/Hachik%C5%8D",
       "https://es.wikipedia.org/wiki/Hachik%C5%8D"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-04-short-dancing-plague-of-1518",
+    "fecha": "2026-12-04T22:12:46+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Dancing plague of 1518",
+    "tema_clave": "Dancing plague of 1518",
+    "categoria": "leyendas",
+    "interes_wikipedia": 5.64,
+    "titulo_yt": "El misterio de la plaga del baile de 1518 #Estrasburgo1518 #PlagaDelBaile #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 53.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+      "https://es.wikipedia.org/wiki/Epidemia_de_baile_de_1518"
     ],
     "costo_usd": 0.0,
     "ia": [
