@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-04 13:43 UTC*
+*Actualizado: 2026-12-04 15:11 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 182 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 184 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-04 | short | El mito del Triángulo de las Bermudas al descubierto #TrianguloDeLasBermudas #BermudaTriangle | error_subida | — |
+| 2026-12-04 | short | ¿Qué pasó con los 130 niños de Hamelín? #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
 | 2026-12-04 | short | El asesino del Zodiaco y sus cartas cifradas #ZodiacKiller #SanFrancisco1969 #Shorts | error_subida | — |
 | 2026-12-04 | short | El soldado que peleó la Segunda Guerra hasta 1974 #HirooOnoda #SegundaGuerraMundial #Shorts | error_subida | — |
 | 2026-12-04 | short | El atacante que escupía fuego: Spring-heeled Jack #SpringHeeledJack #Londres1838 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-11-30 | short | ¿Qué construyó la humanidad antes de cultivar la tierra? #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-11-30 | short | El oscuro secreto de Hashima, la isla acorazado #IslaDeHashima #Gunkanjima #Shorts | error_subida | — |
 | 2026-11-30 | short | El misterio tras la leyenda de Hamelín #Hamelin #Alemania1284 #Shorts | error_subida | — |
-| 2026-11-30 | short | El ave que desafió la muerte: Mike, el pollo sin cabeza #PolloSinCabeza #FruitaColorado #Shorts | error_subida | — |
-| 2026-11-29 | short | El misterio del Pozo del Dinero de Isla Oak #IslaRoble #OakIsland #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-04T15:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-04T14:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T13:32 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T13:28 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 86 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 62 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 char`
 - 2026-12-04T13:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-04T11:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T11:07 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T04:05 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1649 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for th`
-- 2026-12-04T03:58 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-12-04T00:32 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
