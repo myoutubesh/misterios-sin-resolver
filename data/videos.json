@@ -7633,5 +7633,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-04-short-antikythera-mechanism",
+    "fecha": "2026-12-04T11:18:56+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Antikythera mechanism",
+    "tema_clave": "Antikythera mechanism",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.32,
+    "titulo_yt": "El misterio del mecanismo de Anticitera #Anticitera #GreciaAntigua #Shorts",
+    "estructura": "cronologica",
+    "estilo": "luna_fria",
+    "duracion": 57.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "https://es.wikipedia.org/wiki/Mecanismo_de_Anticitera"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-04-short-d-b-cooper",
+    "fecha": "2026-12-04T11:32:25+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "D. B. Cooper",
+    "tema_clave": "D. B. Cooper",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 4.94,
+    "titulo_yt": "El secuestrador que saltó en paracaídas y desapareció | D. B. Cooper #DBCooper #Norjak #Shorts",
+    "estructura": "pregunta",
+    "estilo": "noche_turquesa",
+    "duracion": 48.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/D._B._Cooper",
+      "https://es.wikipedia.org/wiki/D._B._Cooper"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
