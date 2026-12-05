@@ -8531,5 +8531,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-hinterkaifeck-murders",
+    "fecha": "2026-12-05T14:47:28+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hinterkaifeck murders",
+    "tema_clave": "Hinterkaifeck murders",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 4.77,
+    "titulo_yt": "El asesino que convivió con sus víctimas #Hinterkaifeck #Baviera1922 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "carmesi",
+    "duracion": 54.3,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hinterkaifeck_murders",
+      "https://es.wikipedia.org/wiki/Asesinatos_de_Hinterkaifeck"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-hiroo-onoda",
+    "fecha": "2026-12-05T15:03:44+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hiroo Onoda",
+    "tema_clave": "Hiroo Onoda",
+    "categoria": "historias",
+    "interes_wikipedia": 5.94,
+    "titulo_yt": "El soldado que peleó la guerra hasta 1974 | Hiroo Onoda #HirooOnoda #IslaLubang #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "noche_turquesa",
+    "duracion": 42.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hiroo_Onoda",
+      "https://es.wikipedia.org/wiki/Hir%C5%8D_Onoda"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
