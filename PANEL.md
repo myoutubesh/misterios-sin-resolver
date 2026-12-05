@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-05 16:21 UTC*
+*Actualizado: 2026-12-05 17:49 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 202 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 204 | 36 | 3 | 160 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-05 | short | El misterioso zumbido que solo el 2 por ciento puede escuchar #TaosHum #NewMexico1990 #Shorts | error_subida | — |
+| 2026-12-05 | short | El misterio sin resolver de Cicada 3301 #Cicada3301 #Internet2012 #Shorts | error_subida | — |
 | 2026-12-05 | short | El secuestrador que saltó a la nada / D. B. Cooper #DBCooper #Portland1971 #Shorts | error_subida | — |
 | 2026-12-05 | short | El misterio de las luces de Hessdalen en Noruega #LucesDeHessdalen #HessdalenLights #Shorts | error_subida | — |
 | 2026-12-05 | short | El soldado que peleó la guerra hasta 1974 / Hiroo Onoda #HirooOnoda #IslaLubang #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-03 | short | El misterio de la isla abandonada de Japón / Hashima #HashimaIsland #Gunkanjima #Shorts | error_subida | — |
 | 2026-12-03 | short | La leyenda del mar: El misterio del Holandés Errante #HolandesErrante #CaboDeBuenaEsperanza #Shorts | error_subida | — |
 | 2026-12-03 | short | El secreto detrás de la teoría Paul Is Dead #PaulIsDead #Beatles1969 #Shorts | error_subida | — |
-| 2026-12-03 | short | El enigma del Mary Celeste: El barco fantasma de 1872 #MaryCeleste #Azores1872 #Shorts | error_subida | — |
-| 2026-12-02 | short | La verdadera causa de muerte de Hachikō #Hachiko #Japon1925 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-05T17:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-05T17:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T16:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T15:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T14:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-05T13:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T12:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T12:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T11:54 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T11:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
