@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-05 11:54 UTC*
+*Actualizado: 2026-12-05 13:03 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 194 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 196 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-05 | short | El pollo que vivió sin cabeza durante 18 meses #MikeTheHeadlessChicken #FruitaColorado #Shorts | error_subida | — |
+| 2026-12-05 | short | El enigma del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-05 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-05 | short | El misterio de los diez años de Hachiko en Shibuya #Hachiko #Shibuya1925 #Shorts | error_subida | — |
 | 2026-12-04 | short | El misterio de Roanoke: una colonia entera borrada #RoanokeColony #IslaRoanoke #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-02 | short | El misterio de D. B. Cooper y su salto al vacío #DBCooper #EEUU1971 #Shorts | error_subida | — |
 | 2026-12-01 | short | El oscuro origen real del Flautista de Hamelín / Leyenda #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
 | 2026-12-01 | short | El misterio de The Hum: ¿un sonido diésel invisible? #TheHum #ZumbidoDeTaos #Shorts | error_subida | — |
-| 2026-12-01 | short | El secreto militar que ocultaron durante casi 60 años #Area51 #GroomLake #Shorts | error_subida | — |
-| 2026-12-01 | short | ¿Quién era el asesino que enviaba acertijos? / Caso Zodiaco #AsesinoDelZodiaco #California1969 | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-05T12:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-05T12:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T11:54 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T11:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T11:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-04T23:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T23:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-04T22:06 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-04T21:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-04T20:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

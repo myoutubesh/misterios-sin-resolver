@@ -8355,5 +8355,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-mary-celeste",
+    "fecha": "2026-12-05T12:45:46+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Mary Celeste",
+    "tema_clave": "Mary Celeste",
+    "categoria": "lugares",
+    "interes_wikipedia": 4.62,
+    "titulo_yt": "El enigma del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "luna_fria",
+    "duracion": 47.9,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Mary_Celeste",
+      "https://es.wikipedia.org/wiki/Mary_Celeste"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-mike-the-headless-chicken",
+    "fecha": "2026-12-05T13:03:55+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Mike the Headless Chicken",
+    "tema_clave": "Mike the Headless Chicken",
+    "categoria": "historias",
+    "interes_wikipedia": 5.68,
+    "titulo_yt": "El pollo que vivió sin cabeza durante 18 meses #MikeTheHeadlessChicken #FruitaColorado #Shorts",
+    "estructura": "pregunta",
+    "estilo": "carmesi",
+    "duracion": 54.7,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Mike_the_Headless_Chicken",
+      "https://es.wikipedia.org/wiki/Mike,_el_pollo_sin_cabeza"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
