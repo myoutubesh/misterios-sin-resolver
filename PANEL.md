@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-05 22:14 UTC*
+*Actualizado: 2026-12-05 23:42 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 207 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 209 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-05 | short | El misterio de los 130 niños de Hamelín #Hamelin1284 #FlautistaDeHamelin #Shorts | error_subida | — |
+| 2026-12-05 | short | Tres detalles inquietantes de la caída de Juliane Koepcke #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
 | 2026-12-05 | short | El enigma que la CIA no pudo descifrar / Kryptos #Kryptos #CIA #Shorts | error_subida | — |
 | 2026-12-05 | short | El misterio de The Hum: el zumbido que pocos oyen #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-05 | short | El secreto militar del bosque de Kecksburg #Kecksburg1965 #PensilvaniaOVNI #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-04 | short | El mito del Triángulo de las Bermudas al descubierto #TrianguloDeLasBermudas #BermudaTriangle | error_subida | — |
 | 2026-12-04 | short | El soldado que peleó la Segunda Guerra hasta 1974 #HirooOnoda #SegundaGuerraMundial #Shorts | error_subida | — |
 | 2026-12-04 | short | El atacante que escupía fuego: Spring-heeled Jack #SpringHeeledJack #Londres1838 #Shorts | error_subida | — |
-| 2026-12-04 | short | El secuestrador que saltó en paracaídas y desapareció / D. B. Cooper #DBCooper #Norjak #Shorts | error_subida | — |
-| 2026-12-04 | short | El misterio del mecanismo de Anticitera #Anticitera #GreciaAntigua #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-05T23:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-05T23:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T22:06 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T21:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T20:37 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-05T18:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T17:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T17:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T16:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T15:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
