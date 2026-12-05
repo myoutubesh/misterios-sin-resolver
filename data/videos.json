@@ -8615,5 +8615,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-hessdalen-lights",
+    "fecha": "2026-12-05T16:08:18+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hessdalen lights",
+    "tema_clave": "Hessdalen lights",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 4.78,
+    "titulo_yt": "El misterio de las luces de Hessdalen en Noruega #LucesDeHessdalen #HessdalenLights #Shorts",
+    "estructura": "cronologica",
+    "estilo": "noche_turquesa",
+    "duracion": 43.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hessdalen_lights",
+      "https://es.wikipedia.org/wiki/Luces_de_Hessdalen"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-d-b-cooper",
+    "fecha": "2026-12-05T16:21:05+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "D. B. Cooper",
+    "tema_clave": "D. B. Cooper",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 5.72,
+    "titulo_yt": "El secuestrador que saltó a la nada | D. B. Cooper #DBCooper #Portland1971 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "carmesi",
+    "duracion": 55.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/D._B._Cooper",
+      "https://es.wikipedia.org/wiki/D._B._Cooper"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

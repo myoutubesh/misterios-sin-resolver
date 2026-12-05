@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-05 15:03 UTC*
+*Actualizado: 2026-12-05 16:21 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 200 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 202 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-05 | short | El secuestrador que saltó a la nada / D. B. Cooper #DBCooper #Portland1971 #Shorts | error_subida | — |
+| 2026-12-05 | short | El misterio de las luces de Hessdalen en Noruega #LucesDeHessdalen #HessdalenLights #Shorts | error_subida | — |
 | 2026-12-05 | short | El soldado que peleó la guerra hasta 1974 / Hiroo Onoda #HirooOnoda #IslaLubang #Shorts | error_subida | — |
 | 2026-12-05 | short | El asesino que convivió con sus víctimas #Hinterkaifeck #Baviera1922 #Shorts | error_subida | — |
 | 2026-12-05 | short | El oscuro origen de la leyenda de Bloody Mary #BloodyMary #MariaLaSangrienta #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-03 | short | El secreto detrás de la teoría Paul Is Dead #PaulIsDead #Beatles1969 #Shorts | error_subida | — |
 | 2026-12-03 | short | El enigma del Mary Celeste: El barco fantasma de 1872 #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-02 | short | La verdadera causa de muerte de Hachikō #Hachiko #Japon1925 #Shorts | error_subida | — |
-| 2026-12-02 | short | El misterioso objeto caído en Pensilvania / OVNI de Kecksburg #Kecksburg1965 #KecksburgUFO #Shorts | error_subida | — |
-| 2026-12-02 | short | El Zumbido que la ciencia no logra explicar #TheHum #TaosHum #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-05T16:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-05T15:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T14:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T14:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T13:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-05T12:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T11:54 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T11:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T11:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T03:47 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1501 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for th`
