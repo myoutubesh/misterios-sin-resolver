@@ -8439,5 +8439,97 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-indus-script",
+    "fecha": "2026-12-05T13:25:38+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Indus script",
+    "tema_clave": "Indus script",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.24,
+    "titulo_yt": "El misterio de los 400 símbolos que nadie logra descifrar #IndusScript #Harappa #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "archivo_antiguo",
+    "duracion": 47.6,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Indus_script",
+      "https://es.wikipedia.org/wiki/Escritura_del_Indo"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-bloody-mary-folklore",
+    "fecha": "2026-12-05T13:36:13+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Bloody Mary (folklore)",
+    "tema_clave": "Bloody Mary (folklore)",
+    "categoria": "leyendas",
+    "interes_wikipedia": 5.12,
+    "titulo_yt": "El oscuro origen de la leyenda de Bloody Mary #BloodyMary #MariaLaSangrienta #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "grabado",
+    "duracion": 36.1,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)",
+      "https://es.wikipedia.org/wiki/Ver%C3%B3nica_(leyenda_urbana)"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
