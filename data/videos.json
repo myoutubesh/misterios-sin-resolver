@@ -8744,17 +8744,17 @@
   },
   {
     "id": "2026-12-05-short-the-hum",
-    "fecha": "2026-12-05T17:49:25+00:00",
+    "fecha": "2026-12-05T20:45:23+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "The Hum",
     "tema_clave": "The Hum",
     "categoria": "fenomenos",
-    "interes_wikipedia": 5.36,
-    "titulo_yt": "El misterioso zumbido que solo el 2 por ciento puede escuchar #TaosHum #NewMexico1990 #Shorts",
-    "estructura": "cronologica",
-    "estilo": "archivo_antiguo",
-    "duracion": 54.5,
+    "interes_wikipedia": 4.33,
+    "titulo_yt": "Tres detalles inquietantes sobre el misterioso Zumbido #ElZumbido #TaosHum #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "grabado",
+    "duracion": 56.3,
     "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -8810,6 +8810,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-kecksburg-ufo-incident",
+    "fecha": "2026-12-05T20:35:51+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Kecksburg UFO incident",
+    "tema_clave": "Kecksburg UFO incident",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.57,
+    "titulo_yt": "El secreto militar del bosque de Kecksburg #Kecksburg1965 #PensilvaniaOVNI #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "luna_fria",
+    "duracion": 47.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Kecksburg_UFO_incident",
+      "https://es.wikipedia.org/wiki/Incidente_ovni_de_Kecksburg"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
