@@ -8744,17 +8744,17 @@
   },
   {
     "id": "2026-12-05-short-the-hum",
-    "fecha": "2026-12-05T20:45:23+00:00",
+    "fecha": "2026-12-05T22:04:39+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "The Hum",
     "tema_clave": "The Hum",
     "categoria": "fenomenos",
-    "interes_wikipedia": 4.33,
-    "titulo_yt": "Tres detalles inquietantes sobre el misterioso Zumbido #ElZumbido #TaosHum #Shorts",
-    "estructura": "tres_detalles",
-    "estilo": "grabado",
-    "duracion": 56.3,
+    "interes_wikipedia": 4.59,
+    "titulo_yt": "El misterio de The Hum: el zumbido que pocos oyen #TheHum #TaosHum #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "noche_turquesa",
+    "duracion": 48.7,
     "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -8767,7 +8767,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -8775,7 +8775,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -8846,6 +8846,48 @@
     "fuentes": [
       "https://en.wikipedia.org/wiki/Kecksburg_UFO_incident",
       "https://es.wikipedia.org/wiki/Incidente_ovni_de_Kecksburg"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-kryptos",
+    "fecha": "2026-12-05T22:14:48+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Kryptos",
+    "tema_clave": "Kryptos",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 1.13,
+    "titulo_yt": "El enigma que la CIA no pudo descifrar | Kryptos #Kryptos #CIA #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 42.8,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Kryptos",
+      "https://es.wikipedia.org/wiki/Kryptos"
     ],
     "costo_usd": 0.0,
     "ia": [
