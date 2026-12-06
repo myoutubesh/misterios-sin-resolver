@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-06 13:03 UTC*
+*Actualizado: 2026-12-06 13:32 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 213 | 36 | 3 | 161 | $0.00 |
+| 53 | 17 080 | 215 | 36 | 3 | 161 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-06 | short | Tres detalles inquietantes del Triángulo de las Bermudas #TrianguloBermudas #BermudaTriangle #Shorts | error_subida | — |
+| 2026-12-06 | short | El misterio sin resolver de D. B. Cooper #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-06 | short | El hombre que sobrevivió a una barra en el cerebro #PhineasGage #Vermont1848 #Shorts | error_subida | — |
 | 2026-12-06 | short | ¿Quién fue el Asesino del Zodiaco? #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 | 2026-12-06 | short | Tres detalles inquietantes del caso Varginha #CasoVarginha #Varginha1996 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-04 | short | El misterio del hombre sin nombre en Somerton #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 | 2026-12-04 | short | La lealtad intacta de Hachikō en Shibuya #Hachiko #EstacionShibuya #Shorts | error_subida | — |
 | 2026-12-04 | short | Tres datos perturbadores del flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
-| 2026-12-04 | short | El enigma de la batería de Bagdad / ExpedienteUmbral #BateriaDeBagdad #PilaDeBagdad #Shorts | error_subida | — |
-| 2026-12-04 | short | El misterio del Zumbido que pocos pueden escuchar / The Hum #TheHum #ZumbidoDeTaos #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-06T13:23 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-06T13:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T12:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T12:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T11:51 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-06T04:48 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1636 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1489 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2026-12-06T03:34 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T23:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T23:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T22:06 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
