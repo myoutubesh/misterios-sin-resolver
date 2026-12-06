@@ -9447,18 +9447,18 @@
   },
   {
     "id": "2026-12-06-short-flying-dutchman",
-    "fecha": "2026-12-06T17:42:48+00:00",
+    "fecha": "2026-12-06T19:21:23+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Flying Dutchman",
     "tema_clave": "Flying Dutchman",
     "categoria": "leyendas",
-    "interes_wikipedia": 5.29,
-    "titulo_yt": "El misterio del barco fantasma más temido del océano #HolandesErrante #FlyingDutchman #Shorts",
-    "estructura": "segunda_persona",
-    "estilo": "carmesi",
-    "duracion": 50.0,
-    "escenas": 9,
+    "interes_wikipedia": 5.42,
+    "titulo_yt": "Los tres enigmas del Holandés Errante #HolandesErrante #FlyingDutchman #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "luna_fria",
+    "duracion": 50.2,
+    "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -9470,7 +9470,15 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.7-flash",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -9512,6 +9520,48 @@
       {
         "proveedor": "pollinations",
         "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-06-short-indus-script",
+    "fecha": "2026-12-06T19:10:33+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Indus script",
+    "tema_clave": "Indus script",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.17,
+    "titulo_yt": "El misterio de los 400 signos que nadie puede leer #IndusScript #MohenjoDaro #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "grabado",
+    "duracion": 43.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Indus_script",
+      "https://es.wikipedia.org/wiki/Escritura_del_Indo"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,

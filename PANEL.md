@@ -1,17 +1,18 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-06 18:03 UTC*
+*Actualizado: 2026-12-06 19:21 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 221 | 36 | 3 | 161 | $0.00 |
+| 53 | 17 080 | 222 | 36 | 3 | 161 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-06 | short | Los tres enigmas del Holandés Errante #HolandesErrante #FlyingDutchman #Shorts | error_subida | — |
+| 2026-12-06 | short | El misterio de los 400 signos que nadie puede leer #IndusScript #MohenjoDaro #Shorts | error_subida | — |
 | 2026-12-06 | short | Desapareció durante un paseo en Malasia / Jim Thompson #JimThompson #CameronHighlands #Shorts | retenido_calidad | — |
-| 2026-12-06 | short | El misterio del barco fantasma más temido del océano #HolandesErrante #FlyingDutchman #Shorts | error_subida | — |
 | 2026-12-06 | short | El enigma de las 17 cabezas olmecas / Cabezas Colosales #CabezasOlmecas #Veracruz #Shorts | error_subida | — |
 | 2026-12-06 | short | El misterio de las luces de Hessdalen #LucesDeHessdalen #HessdalenLights #Shorts | error_subida | — |
 | 2026-12-06 | short | El oscuro origen de Bloody Mary frente al espejo #BloodyMary #MariaSangrienta #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-05 | short | El pollo que vivió sin cabeza durante 18 meses #MikeTheHeadlessChicken #FruitaColorado #Shorts | error_subida | — |
 | 2026-12-05 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-05 | short | El misterio de los diez años de Hachiko en Shibuya #Hachiko #Shibuya1925 #Shorts | error_subida | — |
-| 2026-12-04 | short | El misterio de Roanoke: una colonia entera borrada #RoanokeColony #IslaRoanoke #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-06T19:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-06T18:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T17:44 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
 - 2026-12-06T17:25 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T16:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-06T14:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T13:23 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T13:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-06T12:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-06T12:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
