@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-06 15:14 UTC*
+*Actualizado: 2026-12-06 16:20 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 217 | 36 | 3 | 161 | $0.00 |
+| 53 | 17 080 | 219 | 36 | 3 | 161 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-06 | short | El enigma de las 17 cabezas olmecas / Cabezas Colosales #CabezasOlmecas #Veracruz #Shorts | error_subida | — |
+| 2026-12-06 | short | El misterio de las luces de Hessdalen #LucesDeHessdalen #HessdalenLights #Shorts | error_subida | — |
 | 2026-12-06 | short | El oscuro origen de Bloody Mary frente al espejo #BloodyMary #MariaSangrienta #Shorts | error_subida | — |
 | 2026-12-06 | short | El secreto detrás del Área 51 / Conspiraciones #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-06 | short | Tres detalles inquietantes del Triángulo de las Bermudas #TrianguloBermudas #BermudaTriangle #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-04 | short | El misterio de Roanoke: una colonia entera borrada #RoanokeColony #IslaRoanoke #Shorts | error_subida | — |
 | 2026-12-04 | short | El misterio de las placas de Toynbee en el asfalto #PlacasDeToynbee #Filadelfia1983 #Shorts | error_subida | — |
 | 2026-12-04 | short | El misterio de la plaga del baile de 1518 #Estrasburgo1518 #PlagaDelBaile #Shorts | error_subida | — |
-| 2026-12-04 | short | Los códigos secretos del Asesino del Zodiaco #AsesinoDelZodiaco #SanFrancisco1969 #Shorts | error_subida | — |
-| 2026-12-04 | short | El misterio del hombre sin nombre en Somerton #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-06T16:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-06T15:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T14:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T14:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T13:23 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-06T12:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T11:51 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T11:11 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-06T10:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-06T04:48 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1636 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1489 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
