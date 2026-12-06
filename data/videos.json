@@ -8993,5 +8993,70 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-06-largo-7-fenomenos-inexplicables",
+    "fecha": "2026-12-06T04:43:14+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "7 fenómenos inexplicables",
+    "tema_clave": "lista:fenomenos:Ashen light|Fairy circle (arid grass formation)|Fractional quantum Hall effect|Hollinwell incident|Kentucky meat shower|Min Min light|Naga fireball",
+    "categoria": "lista_fenomenos",
+    "interes_wikipedia": null,
+    "titulo_yt": "7 misterios INEXPLICABLES del mundo que la ciencia no ha resuelto",
+    "estructura": null,
+    "estilo": "luna_fria",
+    "duracion": 822.2,
+    "escenas": 84,
+    "clips_reales": 50,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Naga_fireball",
+      "https://es.wikipedia.org/wiki/Bola_de_fuego_de_Naga",
+      "https://en.wikipedia.org/wiki/Kentucky_meat_shower",
+      "https://es.wikipedia.org/wiki/Lluvia_de_carne_de_Kentucky",
+      "https://en.wikipedia.org/wiki/Fairy_circle_(arid_grass_formation)",
+      "https://es.wikipedia.org/wiki/C%C3%ADrculo_de_hada",
+      "https://en.wikipedia.org/wiki/Min_Min_light",
+      "https://es.wikipedia.org/wiki/Luz_Min_Min",
+      "https://en.wikipedia.org/wiki/Fractional_quantum_Hall_effect",
+      "https://es.wikipedia.org/wiki/Efecto_Hall_cu%C3%A1ntico_fraccionario",
+      "https://en.wikipedia.org/wiki/Hollinwell_incident",
+      "https://en.wikipedia.org/wiki/Ashen_light",
+      "https://es.wikipedia.org/wiki/Luces_Ashen"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false,
+    "tipo_largo": "lista",
+    "miniatura_estilo": "lista",
+    "lista_id": "fenomenos",
+    "casos": [
+      "Naga fireball",
+      "Kentucky meat shower",
+      "Fairy circle (arid grass formation)",
+      "Min Min light",
+      "Fractional quantum Hall effect",
+      "Hollinwell incident",
+      "Ashen light"
+    ]
   }
 ]
