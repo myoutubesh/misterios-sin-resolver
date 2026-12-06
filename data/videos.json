@@ -9268,5 +9268,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-06-short-area-51",
+    "fecha": "2026-12-06T14:49:53+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Area 51",
+    "tema_clave": "Area 51",
+    "categoria": "conspiraciones",
+    "interes_wikipedia": 6.21,
+    "titulo_yt": "El secreto detrás del Área 51 | Conspiraciones #Area51 #GroomLake #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "grabado",
+    "duracion": 52.0,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Area_51",
+      "https://es.wikipedia.org/wiki/%C3%81rea_51"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-06-short-bloody-mary-folklore",
+    "fecha": "2026-12-06T15:14:16+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Bloody Mary (folklore)",
+    "tema_clave": "Bloody Mary (folklore)",
+    "categoria": "leyendas",
+    "interes_wikipedia": 5.35,
+    "titulo_yt": "El oscuro origen de Bloody Mary frente al espejo #BloodyMary #MariaSangrienta #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 51.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)",
+      "https://es.wikipedia.org/wiki/Ver%C3%B3nica_(leyenda_urbana)"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
