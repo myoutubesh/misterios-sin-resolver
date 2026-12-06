@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-06 04:50 UTC*
+*Actualizado: 2026-12-06 11:21 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 210 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 212 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-06 | short | Tres detalles inquietantes del caso Varginha #CasoVarginha #Varginha1996 #Shorts | error_subida | — |
+| 2026-12-06 | short | El misterio de los códigos del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 | 2026-12-06 | largo | 7 misterios INEXPLICABLES del mundo que la ciencia no ha resuelto | error_subida | — |
 | 2026-12-05 | short | El misterio de los 130 niños de Hamelín #Hamelin1284 #FlautistaDeHamelin #Shorts | error_subida | — |
 | 2026-12-05 | short | Tres detalles inquietantes de la caída de Juliane Koepcke #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-04 | short | El enigma de la batería de Bagdad / ExpedienteUmbral #BateriaDeBagdad #PilaDeBagdad #Shorts | error_subida | — |
 | 2026-12-04 | short | El misterio del Zumbido que pocos pueden escuchar / The Hum #TheHum #ZumbidoDeTaos #Shorts | error_subida | — |
 | 2026-12-04 | short | ¿Sobrevivirías si una barra atraviesa tu cerebro? / Phineas Gage #PhineasGage #Vermont1848 #Shorts | error_subida | — |
-| 2026-12-04 | short | El mito del Triángulo de las Bermudas al descubierto #TrianguloDeLasBermudas #BermudaTriangle | error_subida | — |
-| 2026-12-04 | short | El soldado que peleó la Segunda Guerra hasta 1974 #HirooOnoda #SegundaGuerraMundial #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-06T11:11 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-06T10:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T04:48 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1636 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1489 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2026-12-06T03:34 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T23:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-05T21:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T20:37 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T20:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T19:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T18:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
