@@ -9569,5 +9569,39 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-06-short-the-hum",
+    "fecha": "2026-12-06T22:02:01+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The Hum",
+    "tema_clave": "The Hum",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 5.11,
+    "titulo_yt": "El misterio del Zumbido que NADIE puede apagar #ElZumbido #TaosHum #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "carmesi",
+    "duracion": 45.6,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/The_Hum",
+      "https://es.wikipedia.org/wiki/El_Zumbido"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

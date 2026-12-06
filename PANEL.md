@@ -1,15 +1,16 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-06 20:39 UTC*
+*Actualizado: 2026-12-06 22:05 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 222 | 36 | 3 | 162 | $0.00 |
+| 53 | 17 080 | 223 | 36 | 3 | 161 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-06 | short | El misterio del Zumbido que NADIE puede apagar #ElZumbido #TaosHum #Shorts | error_subida | — |
 | 2026-12-06 | short | Los tres enigmas del Holandés Errante #HolandesErrante #FlyingDutchman #Shorts | error_subida | — |
 | 2026-12-06 | short | El misterio de los 400 signos que nadie puede leer #IndusScript #MohenjoDaro #Shorts | error_subida | — |
 | 2026-12-06 | short | Desapareció durante un paseo en Malasia / Jim Thompson #JimThompson #CameronHighlands #Shorts | retenido_calidad | — |
@@ -39,7 +40,6 @@
 | 2026-12-05 | short | El misterio de los 400 símbolos que nadie logra descifrar #IndusScript #Harappa #Shorts | error_subida | — |
 | 2026-12-05 | short | El pollo que vivió sin cabeza durante 18 meses #MikeTheHeadlessChicken #FruitaColorado #Shorts | error_subida | — |
 | 2026-12-05 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
-| 2026-12-05 | short | El misterio de los diez años de Hachiko en Shibuya #Hachiko #Shibuya1925 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-06T22:04 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
+- 2026-12-06T21:55 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T20:34 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 81 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 88 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 char`
 - 2026-12-06T20:28 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 429 RESOURCE_EXHAUSTED. {'err`
 - 2026-12-06T19:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-06T17:25 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T16:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T15:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-06T14:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-06T14:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
