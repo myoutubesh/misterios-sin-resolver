@@ -1,17 +1,18 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-06 11:51 UTC*
+*Actualizado: 2026-12-06 13:03 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 212 | 36 | 3 | 160 | $0.00 |
+| 53 | 17 080 | 213 | 36 | 3 | 161 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-06 | short | El hombre que sobrevivió a una barra en el cerebro #PhineasGage #Vermont1848 #Shorts | error_subida | — |
+| 2026-12-06 | short | ¿Quién fue el Asesino del Zodiaco? #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 | 2026-12-06 | short | Tres detalles inquietantes del caso Varginha #CasoVarginha #Varginha1996 #Shorts | error_subida | — |
-| 2026-12-06 | short | El misterio de los códigos del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 | 2026-12-06 | largo | 7 misterios INEXPLICABLES del mundo que la ciencia no ha resuelto | error_subida | — |
 | 2026-12-05 | short | El misterio de los 130 niños de Hamelín #Hamelin1284 #FlautistaDeHamelin #Shorts | error_subida | — |
 | 2026-12-05 | short | Tres detalles inquietantes de la caída de Juliane Koepcke #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-04 | short | Tres datos perturbadores del flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
 | 2026-12-04 | short | El enigma de la batería de Bagdad / ExpedienteUmbral #BateriaDeBagdad #PilaDeBagdad #Shorts | error_subida | — |
 | 2026-12-04 | short | El misterio del Zumbido que pocos pueden escuchar / The Hum #TheHum #ZumbidoDeTaos #Shorts | error_subida | — |
-| 2026-12-04 | short | ¿Sobrevivirías si una barra atraviesa tu cerebro? / Phineas Gage #PhineasGage #Vermont1848 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-06T12:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-06T12:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T11:51 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T11:11 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-06T10:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-05T23:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T23:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-05T22:06 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T21:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-05T20:37 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

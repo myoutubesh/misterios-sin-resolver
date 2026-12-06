@@ -9061,18 +9061,18 @@
   },
   {
     "id": "2026-12-06-short-zodiac-killer",
-    "fecha": "2026-12-06T11:09:21+00:00",
+    "fecha": "2026-12-06T12:50:03+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Zodiac Killer",
     "tema_clave": "Zodiac Killer",
-    "categoria": "curiosidades",
-    "interes_wikipedia": 5.75,
-    "titulo_yt": "El misterio de los códigos del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts",
-    "estructura": "en_medias_res",
-    "estilo": "noche_turquesa",
-    "duracion": 42.7,
-    "escenas": 8,
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 6.2,
+    "titulo_yt": "¿Quién fue el Asesino del Zodiaco? #AsesinoDelZodiaco #ZodiacKiller #Shorts",
+    "estructura": "pregunta",
+    "estilo": "grabado",
+    "duracion": 51.6,
+    "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -9084,7 +9084,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.5-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -9092,7 +9092,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.7-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -9127,6 +9127,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-06-short-phineas-gage",
+    "fecha": "2026-12-06T13:03:22+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Phineas Gage",
+    "tema_clave": "Phineas Gage",
+    "categoria": "historias",
+    "interes_wikipedia": 5.25,
+    "titulo_yt": "El hombre que sobrevivió a una barra en el cerebro #PhineasGage #Vermont1848 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "carmesi",
+    "duracion": 51.0,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Phineas_Gage",
+      "https://es.wikipedia.org/wiki/Phineas_Gage"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
