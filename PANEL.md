@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-07 16:38 UTC*
+*Actualizado: 2026-12-07 18:05 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 230 | 36 | 3 | 161 | $0.00 |
+| 53 | 17 080 | 232 | 36 | 3 | 161 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-07 | short | Mike sobrevivió 18 meses sin cabeza: ¿cómo? #MikeElPolloSinCabeza #MikeTheHeadlessChicken #Shorts | retenido_calidad | — |
+| 2026-12-07 | short | 7 minutos y desapareció sin dejar rastro / Maura Murray #MauraMurray #NuevoHampshire #Shorts | error_subida | — |
 | 2026-12-07 | short | La aterradora ciudad oculta bajo tierra / Derinkuyu #Derinkuyu #Turquia #Shorts | error_subida | — |
 | 2026-12-07 | short | El misterio de las rocas que se mueven solas #RacetrackPlaya #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-07 | short | Las misteriosas placas de Toynbee pegadas al asfalto #ToynbeeTiles #Filadelfia1983 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-05 | short | El secreto militar del bosque de Kecksburg #Kecksburg1965 #PensilvaniaOVNI #Shorts | error_subida | — |
 | 2026-12-05 | short | El misterio insólito del Mary Celeste / Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-05 | short | El misterio del mecanismo de Anticitera / Computadora analógica #Anticitera #GreciaAntigua #Shorts | error_subida | — |
-| 2026-12-05 | short | El misterio sin resolver de Cicada 3301 #Cicada3301 #Internet2012 #Shorts | error_subida | — |
-| 2026-12-05 | short | El secuestrador que saltó a la nada / D. B. Cooper #DBCooper #Portland1971 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-07T17:52 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
+- 2026-12-07T17:37 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-07T16:37 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-07T16:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-07T15:00 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
@@ -61,5 +63,3 @@
 - 2026-12-07T13:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-07T12:53 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
 - 2026-12-07T12:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-07T12:00 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-07T11:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

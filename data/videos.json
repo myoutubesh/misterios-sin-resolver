@@ -9897,5 +9897,81 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-07-short-disappearance-of-maura-murray",
+    "fecha": "2026-12-07T17:50:35+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Disappearance of Maura Murray",
+    "tema_clave": "Disappearance of Maura Murray",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.1,
+    "titulo_yt": "7 minutos y desapareció sin dejar rastro | Maura Murray #MauraMurray #NuevoHampshire #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "luna_fria",
+    "duracion": 56.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Disappearance_of_Maura_Murray",
+      "https://es.wikipedia.org/wiki/Desaparici%C3%B3n_de_Maura_Murray"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-07-short-mike-the-headless-chicken",
+    "fecha": "2026-12-07T18:05:27+00:00",
+    "formato": "short",
+    "estado": "retenido_calidad",
+    "tema": "Mike the Headless Chicken",
+    "tema_clave": "Mike the Headless Chicken",
+    "categoria": "historias",
+    "interes_wikipedia": 5.55,
+    "titulo_yt": "Mike sobrevivió 18 meses sin cabeza: ¿cómo? #MikeElPolloSinCabeza #MikeTheHeadlessChicken #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "grabado",
+    "duracion": 65.2,
+    "escenas": 10,
+    "clips_reales": 3,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Mike_the_Headless_Chicken",
+      "https://es.wikipedia.org/wiki/Mike,_el_pollo_sin_cabeza"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
