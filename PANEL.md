@@ -1,23 +1,23 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-07 18:05 UTC*
+*Actualizado: 2026-12-07 21:04 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 232 | 36 | 3 | 161 | $0.00 |
+| 53 | 17 080 | 232 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-07 | short | Tres detalles inquietantes del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
+| 2026-12-07 | short | Bloody Mary: el ritual del espejo y la tumba #BloodyMary #LeyendaBloodyMary #Shorts | error_subida | — |
 | 2026-12-07 | short | Mike sobrevivió 18 meses sin cabeza: ¿cómo? #MikeElPolloSinCabeza #MikeTheHeadlessChicken #Shorts | retenido_calidad | — |
 | 2026-12-07 | short | 7 minutos y desapareció sin dejar rastro / Maura Murray #MauraMurray #NuevoHampshire #Shorts | error_subida | — |
 | 2026-12-07 | short | La aterradora ciudad oculta bajo tierra / Derinkuyu #Derinkuyu #Turquia #Shorts | error_subida | — |
 | 2026-12-07 | short | El misterio de las rocas que se mueven solas #RacetrackPlaya #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-07 | short | Las misteriosas placas de Toynbee pegadas al asfalto #ToynbeeTiles #Filadelfia1983 #Shorts | error_subida | — |
 | 2026-12-07 | short | El misterio de la isla abandonada de Hashima #IslaHashima #Japon1974 #Shorts | error_subida | — |
-| 2026-12-07 | short | El ritual del espejo: Bloody Mary #BloodyMary #MaryWorth #Shorts | retenido_calidad | — |
-| 2026-12-07 | short | Tres datos del Asesino del Zodiaco / Caso sin resolver #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-07 | short | Los tres secretos inquietantes de Göbekli Tepe / Turquía #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-06 | short | El misterio del Zumbido que NADIE puede apagar #ElZumbido #TaosHum #Shorts | error_subida | — |
 | 2026-12-06 | short | Los tres enigmas del Holandés Errante #HolandesErrante #FlyingDutchman #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-07T20:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-07T20:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-07T17:52 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
 - 2026-12-07T17:37 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-07T16:37 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
@@ -61,5 +63,3 @@
 - 2026-12-07T14:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-07T13:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-07T13:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-07T12:53 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
-- 2026-12-07T12:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
