@@ -9737,5 +9737,81 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-07-short-hashima-island",
+    "fecha": "2026-12-07T13:39:55+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hashima Island",
+    "tema_clave": "Hashima Island",
+    "categoria": "lugares",
+    "interes_wikipedia": 5.13,
+    "titulo_yt": "El misterio de la isla abandonada de Hashima #IslaHashima #Japon1974 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 50.9,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hashima_Island",
+      "https://es.wikipedia.org/wiki/Hashima"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-07-short-toynbee-tiles",
+    "fecha": "2026-12-07T13:48:58+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Toynbee tiles",
+    "tema_clave": "Toynbee tiles",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 4.7,
+    "titulo_yt": "Las misteriosas placas de Toynbee pegadas al asfalto #ToynbeeTiles #Filadelfia1983 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "noche_turquesa",
+    "duracion": 39.9,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Toynbee_tiles",
+      "https://es.wikipedia.org/wiki/Placas_de_Toynbee"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
