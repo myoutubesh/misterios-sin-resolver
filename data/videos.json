@@ -9855,5 +9855,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-07-short-derinkuyu-underground-city",
+    "fecha": "2026-12-07T16:35:31+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Derinkuyu underground city",
+    "tema_clave": "Derinkuyu underground city",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.44,
+    "titulo_yt": "La aterradora ciudad oculta bajo tierra | Derinkuyu #Derinkuyu #Turquia #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "luna_fria",
+    "duracion": 72.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
+      "https://es.wikipedia.org/wiki/Ciudad_subterr%C3%A1nea_de_Derinkuyu"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
