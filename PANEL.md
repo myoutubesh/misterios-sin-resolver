@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-07 22:31 UTC*
+*Actualizado: 2026-12-07 23:57 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 232 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 233 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-07 | short | El misterio de Göbekli Tepe / El templo más antiguo #GobekliTepe #Turquia #Shorts | error_subida | — |
+| 2026-12-07 | short | El oscuro secreto real tras el Flautista de Hamelín #Hamelin1284 #FlautistaDeHamelin #Shorts | error_subida | — |
 | 2026-12-07 | short | Los tres detalles más inquietantes del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-07 | short | El enigma de las placas de Toynbee en el asfalto #ToynbeeTiles #PlacasDeToynbee #Shorts | error_subida | — |
 | 2026-12-07 | short | Bloody Mary: el ritual del espejo y la tumba #BloodyMary #LeyendaBloodyMary #Shorts | error_subida | — |
@@ -18,7 +20,6 @@
 | 2026-12-07 | short | La aterradora ciudad oculta bajo tierra / Derinkuyu #Derinkuyu #Turquia #Shorts | error_subida | — |
 | 2026-12-07 | short | El misterio de las rocas que se mueven solas #RacetrackPlaya #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-07 | short | El misterio de la isla abandonada de Hashima #IslaHashima #Japon1974 #Shorts | error_subida | — |
-| 2026-12-07 | short | Los tres secretos inquietantes de Göbekli Tepe / Turquía #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-06 | short | El misterio del Zumbido que NADIE puede apagar #ElZumbido #TaosHum #Shorts | error_subida | — |
 | 2026-12-06 | short | Los tres enigmas del Holandés Errante #HolandesErrante #FlyingDutchman #Shorts | error_subida | — |
 | 2026-12-06 | short | El misterio de los 400 signos que nadie puede leer #IndusScript #MohenjoDaro #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-05 | short | El misterio de The Hum: el zumbido que pocos oyen #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-05 | short | El secreto militar del bosque de Kecksburg #Kecksburg1965 #PensilvaniaOVNI #Shorts | error_subida | — |
 | 2026-12-05 | short | El misterio insólito del Mary Celeste / Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
-| 2026-12-05 | short | El misterio del mecanismo de Anticitera / Computadora analógica #Anticitera #GreciaAntigua #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-07T23:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-07T23:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-07T22:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-07T22:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-07T20:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-07T17:37 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-07T16:37 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-07T16:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-07T15:00 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-12-07T14:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
