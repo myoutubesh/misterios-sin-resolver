@@ -9813,5 +9813,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-07-short-sailing-stones",
+    "fecha": "2026-12-07T14:58:48+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Sailing stones",
+    "tema_clave": "Sailing stones",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 4.65,
+    "titulo_yt": "El misterio de las rocas que se mueven solas #RacetrackPlaya #ValleDeLaMuerte #Shorts",
+    "estructura": "pregunta",
+    "estilo": "carmesi",
+    "duracion": 54.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Sailing_stones",
+      "https://es.wikipedia.org/wiki/Piedras_deslizantes"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
