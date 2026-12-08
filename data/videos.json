@@ -10319,5 +10319,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-08-short-naga-fireball",
+    "fecha": "2026-12-08T20:59:03+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Naga fireball",
+    "tema_clave": "Naga fireball",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 4.61,
+    "titulo_yt": "Las luces misteriosas del río Mekong #NagaFireballs #RioMekong #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 52.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Naga_fireball",
+      "https://es.wikipedia.org/wiki/Bola_de_fuego_de_Naga"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
