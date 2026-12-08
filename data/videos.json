@@ -10128,17 +10128,17 @@
   },
   {
     "id": "2026-12-08-short-pied-piper-of-hamelin",
-    "fecha": "2026-12-08T13:11:34+00:00",
+    "fecha": "2026-12-08T15:29:01+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Pied Piper of Hamelin",
     "tema_clave": "Pied Piper of Hamelin",
     "categoria": "leyendas",
-    "interes_wikipedia": 4.9,
-    "titulo_yt": "El oscuro misterio real del Flautista de Hamelín #FlautistadeHamelin #Hameln1284 #Shorts",
+    "interes_wikipedia": 5.27,
+    "titulo_yt": "¿Qué ocurrió realmente con los 130 niños de Hamelín? #Hamelin1284 #FlautistaDeHamelin #Shorts",
     "estructura": "pregunta",
-    "estilo": "noche_turquesa",
-    "duracion": 53.3,
+    "estilo": "carmesi",
+    "duracion": 54.5,
     "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -10151,7 +10151,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.7-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -10159,7 +10159,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.5-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -10191,6 +10191,56 @@
     ],
     "costo_usd": 0.0,
     "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-08-short-roanoke-colony",
+    "fecha": "2026-12-08T15:10:05+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Roanoke Colony",
+    "tema_clave": "Roanoke Colony",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.92,
+    "titulo_yt": "El misterio de los 115 colonos de Roanoke | Colonia Perdida #Roanoke #ColoniaPerdida #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "archivo_antiguo",
+    "duracion": 53.9,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Roanoke_Colony",
+      "https://es.wikipedia.org/wiki/Colonia_de_Roanoke"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
