@@ -1,16 +1,16 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-08 15:29 UTC*
+*Actualizado: 2026-12-08 17:15 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 239 | 36 | 3 | 161 | $0.00 |
+| 53 | 17 080 | 239 | 36 | 3 | 160 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
-| 2026-12-08 | short | ¿Qué ocurrió realmente con los 130 niños de Hamelín? #Hamelin1284 #FlautistaDeHamelin #Shorts | error_subida | — |
+| 2026-12-08 | short | El oscuro origen real del flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
 | 2026-12-08 | short | El misterio de los 115 colonos de Roanoke / Colonia Perdida #Roanoke #ColoniaPerdida #Shorts | error_subida | — |
 | 2026-12-08 | short | El enigma del colapso de Teotihuacán #Teotihuacan #MexicoAntiguo #Shorts | error_subida | — |
 | 2026-12-08 | short | El mito real del Triángulo de las Bermudas #BermudaTriangle #Flight19 #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-08T17:03 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-08T16:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-08T15:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-08T14:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-08T13:45 · short · `GuionNoFiel: el editor detectó que el guion no sale de la fuente: La escena 0 afirma que en 1993 en Taos vecinos desesperados llamaron a la policía y los oficiales investigaron (escena 2), pero la FUENTE solo menciona que se realizó un estudio a principios de los 90`
@@ -61,5 +63,3 @@
 - 2026-12-08T12:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-08T12:06 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-08T11:24 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-08T11:06 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-08T03:45 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
