@@ -9999,5 +9999,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-08-short-axeman-of-new-orleans",
+    "fecha": "2026-12-08T11:22:30+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Axeman of New Orleans",
+    "tema_clave": "Axeman of New Orleans",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 4.6,
+    "titulo_yt": "El asesino de Nueva Orleans que amaba el jazz | El Hachero #AxemanNewOrleans #NuevaOrleans #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 50.7,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Axeman_of_New_Orleans",
+      "https://es.wikipedia.org/wiki/Hachero_de_Nueva_Orleans"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-08-short-zodiac-killer",
+    "fecha": "2026-12-08T11:45:59+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Zodiac Killer",
+    "tema_clave": "Zodiac Killer",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.72,
+    "titulo_yt": "El misterio de los códigos del Asesino del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 57.0,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Zodiac_Killer",
+      "https://es.wikipedia.org/wiki/Asesino_del_Zodiaco"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
