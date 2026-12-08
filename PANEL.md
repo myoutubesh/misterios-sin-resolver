@@ -1,15 +1,16 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-08 13:11 UTC*
+*Actualizado: 2026-12-08 13:47 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 237 | 36 | 3 | 162 | $0.00 |
+| 53 | 17 080 | 238 | 36 | 3 | 162 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-08 | short | El enigma del colapso de Teotihuacán #Teotihuacan #MexicoAntiguo #Shorts | error_subida | — |
 | 2026-12-08 | short | El oscuro misterio real del Flautista de Hamelín #FlautistadeHamelin #Hameln1284 #Shorts | error_subida | — |
 | 2026-12-08 | short | El mito real del Triángulo de las Bermudas #BermudaTriangle #Flight19 #Shorts | error_subida | — |
 | 2026-12-08 | short | El misterio de los códigos del Asesino del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-06 | short | Tres detalles inquietantes del caso Varginha #CasoVarginha #Varginha1996 #Shorts | error_subida | — |
 | 2026-12-06 | largo | 7 misterios INEXPLICABLES del mundo que la ciencia no ha resuelto | error_subida | — |
 | 2026-12-05 | short | El misterio de los 130 niños de Hamelín #Hamelin1284 #FlautistaDeHamelin #Shorts | error_subida | — |
-| 2026-12-05 | short | Tres detalles inquietantes de la caída de Juliane Koepcke #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-08T13:45 · short · `GuionNoFiel: el editor detectó que el guion no sale de la fuente: La escena 0 afirma que en 1993 en Taos vecinos desesperados llamaron a la policía y los oficiales investigaron (escena 2), pero la FUENTE solo menciona que se realizó un estudio a principios de los 90`
+- 2026-12-08T13:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-08T12:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-08T12:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-08T12:06 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-08T03:45 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-08T03:39 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-07T23:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-07T23:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-07T22:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
