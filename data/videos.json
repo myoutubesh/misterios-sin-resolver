@@ -10251,5 +10251,73 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-08-short-hiroo-onoda",
+    "fecha": "2026-12-08T17:44:40+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hiroo Onoda",
+    "tema_clave": "Hiroo Onoda",
+    "categoria": "historias",
+    "interes_wikipedia": 1.12,
+    "titulo_yt": "El soldado que peleó la Segunda Guerra hasta 1974 | Hiroo Onoda #HirooOnoda #SegundaGuerraMundial",
+    "estructura": "tres_detalles",
+    "estilo": "carmesi",
+    "duracion": 58.5,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hiroo_Onoda",
+      "https://es.wikipedia.org/wiki/Hir%C5%8D_Onoda"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-08-short-gobekli-tepe",
+    "fecha": "2026-12-08T17:55:57+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Göbekli Tepe",
+    "tema_clave": "Göbekli Tepe",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.78,
+    "titulo_yt": "El templo de 11500 años levantado antes que las pirámides | Göbekli Tepe #GobekliTepe #Turquia",
+    "estructura": "cronologica",
+    "estilo": "noche_turquesa",
+    "duracion": 64.5,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+      "https://es.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
