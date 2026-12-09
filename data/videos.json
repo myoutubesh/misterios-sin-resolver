@@ -10403,5 +10403,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-mike-the-headless-chicken",
+    "fecha": "2026-12-09T12:08:43+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Mike the Headless Chicken",
+    "tema_clave": "Mike the Headless Chicken",
+    "categoria": "historias",
+    "interes_wikipedia": 5.07,
+    "titulo_yt": "El insólito caso del pollo que vivió sin cabeza #MikeTheChicken #FruitaColorado #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "carmesi",
+    "duracion": 53.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Mike_the_Headless_Chicken",
+      "https://es.wikipedia.org/wiki/Mike,_el_pollo_sin_cabeza"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-rendlesham-forest-incident",
+    "fecha": "2026-12-09T12:21:36+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rendlesham Forest incident",
+    "tema_clave": "Rendlesham Forest incident",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.58,
+    "titulo_yt": "¿Qué cayó en Rendlesham? | El Roswell británico #BosqueRendlesham #Inglaterra1980 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 65.8,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident",
+      "https://es.wikipedia.org/wiki/Incidente_ovni_de_Rendlesham_Forest"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
