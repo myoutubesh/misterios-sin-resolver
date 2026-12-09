@@ -10616,17 +10616,17 @@
   },
   {
     "id": "2026-12-09-short-disappearance-of-maura-murray",
-    "fecha": "2026-12-09T14:09:00+00:00",
+    "fecha": "2026-12-09T18:31:24+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Disappearance of Maura Murray",
     "tema_clave": "Disappearance of Maura Murray",
     "categoria": "desapariciones",
-    "interes_wikipedia": 5.63,
-    "titulo_yt": "El misterio de Maura Murray | Desapariciones #MauraMurray #NuevoHampshire #Shorts",
-    "estructura": "cronologica",
-    "estilo": "luna_fria",
-    "duracion": 48.6,
+    "interes_wikipedia": 5.58,
+    "titulo_yt": "La extraña desaparición de Maura Murray en la nieve #MauraMurray #Woodsville2004 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 49.1,
     "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -10639,7 +10639,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -10647,7 +10647,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.5-flash",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -10824,6 +10824,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-axeman-of-new-orleans",
+    "fecha": "2026-12-09T18:13:09+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Axeman of New Orleans",
+    "tema_clave": "Axeman of New Orleans",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 4.57,
+    "titulo_yt": "El misterio del Hachero de Nueva Orleans #AxemanOfNewOrleans #NuevaOrleans1919 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "carmesi",
+    "duracion": 47.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Axeman_of_New_Orleans",
+      "https://es.wikipedia.org/wiki/Hachero_de_Nueva_Orleans"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
