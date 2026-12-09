@@ -10873,5 +10873,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-solway-firth-spaceman",
+    "fecha": "2026-12-09T19:15:43+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Solway Firth Spaceman",
+    "tema_clave": "Solway Firth Spaceman",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.72,
+    "titulo_yt": "El misterio del astronauta de Solway de 1964 #SolwaySpaceman #JimTempleton #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "carmesi",
+    "duracion": 49.0,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Solway_Firth_Spaceman",
+      "https://es.wikipedia.org/wiki/Solway_Firth_Spaceman"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
