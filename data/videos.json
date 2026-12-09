@@ -11075,5 +11075,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-zodiac-killer",
+    "fecha": "2026-12-09T23:50:44+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Zodiac Killer",
+    "tema_clave": "Zodiac Killer",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 6.39,
+    "titulo_yt": "El asesino del Zodiaco y sus cartas indescifradas #ZodiacKiller #SanFrancisco1969 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "grabado",
+    "duracion": 47.9,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Zodiac_Killer",
+      "https://es.wikipedia.org/wiki/Asesino_del_Zodiaco"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-disappearance-of-frederick-valentich",
+    "fecha": "2026-12-09T23:58:15+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Disappearance of Frederick Valentich",
+    "tema_clave": "Disappearance of Frederick Valentich",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.01,
+    "titulo_yt": "El piloto que avisó: no es un avión #FrederickValentich #EstrechoDeBass #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "archivo_antiguo",
+    "duracion": 44.1,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Disappearance_of_Frederick_Valentich",
+      "https://es.wikipedia.org/wiki/Desaparici%C3%B3n_de_Frederick_Valentich"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
