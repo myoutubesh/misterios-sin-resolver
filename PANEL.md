@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-09 14:09 UTC*
+*Actualizado: 2026-12-09 15:52 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 249 | 36 | 3 | 161 | $0.00 |
+| 53 | 17 080 | 251 | 36 | 3 | 161 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-09 | short | El espía del hambre insaciable #Tarrare #Francia1772 #Shorts | error_subida | — |
+| 2026-12-09 | short | ¿Paul McCartney murió en 1966? #PaulIsDead #TheBeatles #Shorts | error_subida | — |
 | 2026-12-09 | short | El misterio de Maura Murray / Desapariciones #MauraMurray #NuevoHampshire #Shorts | error_subida | — |
 | 2026-12-09 | short | El código de la CIA que nadie puede descifrar / Kryptos #Kryptos #JimSanborn #Shorts | error_subida | — |
 | 2026-12-09 | short | 3 secretos reales sobre el Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-07 | short | El misterio de la isla abandonada de Hashima #IslaHashima #Japon1974 #Shorts | error_subida | — |
 | 2026-12-06 | short | El misterio del Zumbido que NADIE puede apagar #ElZumbido #TaosHum #Shorts | error_subida | — |
 | 2026-12-06 | short | Los tres enigmas del Holandés Errante #HolandesErrante #FlyingDutchman #Shorts | error_subida | — |
-| 2026-12-06 | short | El misterio de los 400 signos que nadie puede leer #IndusScript #MohenjoDaro #Shorts | error_subida | — |
-| 2026-12-06 | short | Desapareció durante un paseo en Malasia / Jim Thompson #JimThompson #CameronHighlands #Shorts | retenido_calidad | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-09T15:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-09T15:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T13:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T13:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T13:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-09T12:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T11:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T04:05 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 43 escenas (esperaba 55-130) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late`
-- 2026-12-09T03:59 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 48 escenas (esperaba 55-130) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the late`
-- 2026-12-08T23:50 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
