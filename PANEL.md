@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-09 12:39 UTC*
+*Actualizado: 2026-12-09 13:37 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 245 | 36 | 3 | 160 | $0.00 |
+| 53 | 17 080 | 247 | 36 | 3 | 160 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-09 | short | 3 secretos reales sobre el Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
+| 2026-12-09 | short | Las rocas que caminan solas en el Valle de la Muerte #SailingStones #RacetrackPlaya #Shorts | error_subida | — |
 | 2026-12-09 | short | ¿Qué cayó en Rendlesham? / El Roswell británico #BosqueRendlesham #Inglaterra1980 #Shorts | error_subida | — |
 | 2026-12-09 | short | El insólito caso del pollo que vivió sin cabeza #MikeTheChicken #FruitaColorado #Shorts | error_subida | — |
 | 2026-12-08 | short | La aterradora leyenda del Holandés Errante #HolandesErrante #FlyingDutchman #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-06 | short | Desapareció durante un paseo en Malasia / Jim Thompson #JimThompson #CameronHighlands #Shorts | retenido_calidad | — |
 | 2026-12-06 | short | El enigma de las 17 cabezas olmecas / Cabezas Colosales #CabezasOlmecas #Veracruz #Shorts | error_subida | — |
 | 2026-12-06 | short | El misterio de las luces de Hessdalen #LucesDeHessdalen #HessdalenLights #Shorts | error_subida | — |
-| 2026-12-06 | short | El oscuro origen de Bloody Mary frente al espejo #BloodyMary #MariaSangrienta #Shorts | error_subida | — |
-| 2026-12-06 | short | El secreto detrás del Área 51 / Conspiraciones #Area51 #GroomLake #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-09T13:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-09T13:04 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T12:39 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T12:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T11:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-08T23:50 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-08T23:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-08T22:06 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-12-08T22:03 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-12-08T20:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
