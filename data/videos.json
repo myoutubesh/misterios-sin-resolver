@@ -10915,5 +10915,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-the-hum",
+    "fecha": "2026-12-09T20:57:27+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The Hum",
+    "tema_clave": "The Hum",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 5.37,
+    "titulo_yt": "El zumbido insoportable que solo el 2% puede oír #TheHum #TaosHum #Shorts",
+    "estructura": "cronologica",
+    "estilo": "archivo_antiguo",
+    "duracion": 49.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/The_Hum",
+      "https://es.wikipedia.org/wiki/El_Zumbido"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-bermuda-triangle",
+    "fecha": "2026-12-09T21:08:28+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Bermuda Triangle",
+    "tema_clave": "Bermuda Triangle",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.8,
+    "titulo_yt": "El misterio del Triángulo de las Bermudas #TrianguloDeLasBermudas #Vuelo19 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 45.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+      "https://es.wikipedia.org/wiki/Tri%C3%A1ngulo_de_las_Bermudas"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
