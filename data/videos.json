@@ -11159,5 +11159,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-10-short-mary-celeste",
+    "fecha": "2026-12-10T12:04:55+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Mary Celeste",
+    "tema_clave": "Mary Celeste",
+    "categoria": "lugares",
+    "interes_wikipedia": 5.45,
+    "titulo_yt": "El enigma del bergantín Mary Celeste | ExpedienteUmbral #MaryCeleste #Azores1872 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 56.0,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Mary_Celeste",
+      "https://es.wikipedia.org/wiki/Mary_Celeste"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
