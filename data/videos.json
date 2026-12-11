@@ -11521,5 +11521,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-disappearance-of-maura-murray",
+    "fecha": "2026-12-11T13:19:57+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Disappearance of Maura Murray",
+    "tema_clave": "Disappearance of Maura Murray",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.12,
+    "titulo_yt": "El inquietante caso de Maura Murray | Caso sin resolver #MauraMurray #NuevoHampshire2004 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "noche_turquesa",
+    "duracion": 71.9,
+    "escenas": 10,
+    "clips_reales": 3,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Disappearance_of_Maura_Murray",
+      "https://es.wikipedia.org/wiki/Desaparici%C3%B3n_de_Maura_Murray"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-mary-celeste",
+    "fecha": "2026-12-11T13:37:50+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Mary Celeste",
+    "tema_clave": "Mary Celeste",
+    "categoria": "lugares",
+    "interes_wikipedia": 4.94,
+    "titulo_yt": "El misterio del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "archivo_antiguo",
+    "duracion": 48.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Mary_Celeste",
+      "https://es.wikipedia.org/wiki/Mary_Celeste"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
