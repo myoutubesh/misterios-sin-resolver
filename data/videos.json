@@ -11941,5 +11941,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-sailing-stones",
+    "fecha": "2026-12-11T22:25:24+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Sailing stones",
+    "tema_clave": "Sailing stones",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 4.58,
+    "titulo_yt": "El misterio de las rocas que se mueven solas #PiedrasNavegantes #ValleDeLaMuerte #Shorts",
+    "estructura": "cronologica",
+    "estilo": "noche_turquesa",
+    "duracion": 52.5,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Sailing_stones",
+      "https://es.wikipedia.org/wiki/Piedras_deslizantes"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-lake-bodom-murders",
+    "fecha": "2026-12-11T22:34:46+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Lake Bodom murders",
+    "tema_clave": "Lake Bodom murders",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 4.6,
+    "titulo_yt": "El sangriento misterio del lago Bodom | Crimen sin resolver #LagoBodom #Finlandia1960 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "archivo_antiguo",
+    "duracion": 49.2,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Lake_Bodom_murders",
+      "https://es.wikipedia.org/wiki/Asesinatos_del_lago_Bodom"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
