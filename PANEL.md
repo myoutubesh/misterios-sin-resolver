@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-11 19:49 UTC*
+*Actualizado: 2026-12-11 21:09 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 279 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 280 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-11 | short | El misterio del Mary Celeste / ¿Qué pasó a bordo? #MaryCeleste #Azores1872 #Shorts | error_subida | — |
+| 2026-12-11 | short | La mortal plaga del baile de 1518 / Estrasburgo #Estrasburgo1518 #PlagaDelBaile #Shorts | error_subida | — |
 | 2026-12-11 | short | El secreto a 85 metros bajo tierra en Turquía #Derinkuyu #Capadocia #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio de los 130 niños de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio de los 115 colonos de Roanoke / La colonia perdida #Roanoke #CarolinaDelNorte #Shorts | error_subida | — |
@@ -18,7 +20,6 @@
 | 2026-12-11 | short | Tres detalles inquietantes del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 | 2026-12-11 | short | El hombre que saltó de un avión con un rescate #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-11 | short | El perro que esperó casi diez años en una estación / Hachikō #Hachiko #Shibuya1925 #Shorts | error_subida | — |
-| 2026-12-11 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-11 | short | El inquietante caso de Maura Murray / Caso sin resolver #MauraMurray #NuevoHampshire2004 #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio de Rendlesham Forest #RendleshamForest #Suffolk1980 #Shorts | error_subida | — |
 | 2026-12-10 | short | El misterio de Göbekli Tepe y sus templos #GobekliTepe #Turquia #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-09 | short | El misterio del Hachero de Nueva Orleans #AxemanOfNewOrleans #NuevaOrleans1919 #Shorts | error_subida | — |
 | 2026-12-09 | short | El oscuro origen tras la leyenda del flautista de Hamelín #Hamelin1284 #FlautistaDeHamelin #Shorts | error_subida | — |
 | 2026-12-09 | short | La aterradora isla de hormigón de Japón / Hashima #Hashima #Japon #Shorts | error_subida | — |
-| 2026-12-09 | short | El espía del hambre insaciable #Tarrare #Francia1772 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-11T20:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-11T20:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T19:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T19:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T18:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-11T16:38 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T15:24 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T15:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-11T14:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-11T13:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
