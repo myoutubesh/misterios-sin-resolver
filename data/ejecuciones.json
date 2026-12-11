@@ -1,23 +1,5 @@
 [
   {
-    "id": "20261116-080347-short",
-    "tipo": "short",
-    "inicio": "2026-11-16T08:03:47+00:00",
-    "estado": "ok",
-    "tema": "Roswell incident",
-    "video": "2026-11-16-short-roswell-incident",
-    "estado_video": "subido",
-    "costo_usd": 0.0,
-    "fin": "2026-11-16T08:25:11+00:00"
-  },
-  {
-    "id": "20261116-115307-estadisticas",
-    "tipo": "estadisticas",
-    "inicio": "2026-11-16T11:53:07+00:00",
-    "estado": "ok",
-    "fin": "2026-11-16T11:53:08+00:00"
-  },
-  {
     "id": "20261116-133152-short",
     "tipo": "short",
     "inicio": "2026-11-16T13:31:52+00:00",
@@ -5000,6 +4982,26 @@
     "estado": "error",
     "tema": "Hachikō",
     "fin": "2026-12-11T14:13:32+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261211-151515-short",
+    "tipo": "short",
+    "inicio": "2026-12-11T15:15:15+00:00",
+    "estado": "error",
+    "tema": "D. B. Cooper",
+    "fin": "2026-12-11T15:22:48+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261211-152449-short",
+    "tipo": "short",
+    "inicio": "2026-12-11T15:24:49+00:00",
+    "estado": "error",
+    "tema": "Zodiac Killer",
+    "fin": "2026-12-11T15:31:04+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
