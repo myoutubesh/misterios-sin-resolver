@@ -11815,5 +11815,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-area-51",
+    "fecha": "2026-12-11T18:12:33+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Area 51",
+    "tema_clave": "Area 51",
+    "categoria": "conspiraciones",
+    "interes_wikipedia": 5.5,
+    "titulo_yt": "El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 51.1,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Area_51",
+      "https://es.wikipedia.org/wiki/%C3%81rea_51"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-roanoke-colony",
+    "fecha": "2026-12-11T18:21:39+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Roanoke Colony",
+    "tema_clave": "Roanoke Colony",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.67,
+    "titulo_yt": "El misterio de los 115 colonos de Roanoke | La colonia perdida #Roanoke #CarolinaDelNorte #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "carmesi",
+    "duracion": 43.6,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Roanoke_Colony",
+      "https://es.wikipedia.org/wiki/Colonia_de_Roanoke"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
