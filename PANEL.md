@@ -1,19 +1,20 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-11 15:31 UTC*
+*Actualizado: 2026-12-11 17:09 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 276 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 277 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-11 | short | El misterio de Derinkuyu la ciudad subterránea / Turquía #Derinkuyu #Turquia #Shorts | error_subida | — |
+| 2026-12-11 | short | El misterio del mecanismo de Anticitera #Anticitera #GreciaAntigua #Shorts | error_subida | — |
 | 2026-12-11 | short | Tres detalles inquietantes del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 | 2026-12-11 | short | El hombre que saltó de un avión con un rescate #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-11 | short | El perro que esperó casi diez años en una estación / Hachikō #Hachiko #Shibuya1925 #Shorts | error_subida | — |
-| 2026-12-11 | short | El misterio del mecanismo de Anticitera / Computadora griega #Anticitera #GreciaAntigua #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-11 | short | El inquietante caso de Maura Murray / Caso sin resolver #MauraMurray #NuevoHampshire2004 #Shorts | error_subida | — |
 | 2026-12-11 | short | El trágico misterio real del Flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-09 | short | El espía del hambre insaciable #Tarrare #Francia1772 #Shorts | error_subida | — |
 | 2026-12-09 | short | ¿Paul McCartney murió en 1966? #PaulIsDead #TheBeatles #Shorts | error_subida | — |
 | 2026-12-09 | short | El código de la CIA que nadie puede descifrar / Kryptos #Kryptos #JimSanborn #Shorts | error_subida | — |
-| 2026-12-09 | short | 3 secretos reales sobre el Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-11T16:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-11T16:38 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T15:24 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T15:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T14:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-11T12:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T12:29 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T11:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-11T11:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-11T04:21 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`

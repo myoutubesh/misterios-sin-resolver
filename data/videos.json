@@ -11608,17 +11608,17 @@
   },
   {
     "id": "2026-12-11-short-antikythera-mechanism",
-    "fecha": "2026-12-11T13:57:59+00:00",
+    "fecha": "2026-12-11T16:47:47+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Antikythera mechanism",
     "tema_clave": "Antikythera mechanism",
     "categoria": "civilizaciones",
-    "interes_wikipedia": 5.38,
-    "titulo_yt": "El misterio del mecanismo de Anticitera | Computadora griega #Anticitera #GreciaAntigua #Shorts",
-    "estructura": "tres_detalles",
-    "estilo": "archivo_antiguo",
-    "duracion": 48.1,
+    "interes_wikipedia": 5.4,
+    "titulo_yt": "El misterio del mecanismo de Anticitera #Anticitera #GreciaAntigua #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 52.3,
     "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -11639,7 +11639,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -11758,6 +11758,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-derinkuyu-underground-city",
+    "fecha": "2026-12-11T17:09:02+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Derinkuyu underground city",
+    "tema_clave": "Derinkuyu underground city",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.74,
+    "titulo_yt": "El misterio de Derinkuyu la ciudad subterránea | Turquía #Derinkuyu #Turquia #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 48.2,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
+      "https://es.wikipedia.org/wiki/Ciudad_subterr%C3%A1nea_de_Derinkuyu"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
