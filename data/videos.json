@@ -11605,5 +11605,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-antikythera-mechanism",
+    "fecha": "2026-12-11T13:57:59+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Antikythera mechanism",
+    "tema_clave": "Antikythera mechanism",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.38,
+    "titulo_yt": "El misterio del mecanismo de Anticitera | Computadora griega #Anticitera #GreciaAntigua #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "archivo_antiguo",
+    "duracion": 48.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "https://es.wikipedia.org/wiki/Mecanismo_de_Anticitera"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-hachiko",
+    "fecha": "2026-12-11T14:13:32+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hachikō",
+    "tema_clave": "Hachikō",
+    "categoria": "historias",
+    "interes_wikipedia": 5.92,
+    "titulo_yt": "El perro que esperó casi diez años en una estación | Hachikō #Hachiko #Shibuya1925 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "carmesi",
+    "duracion": 49.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hachik%C5%8D",
+      "https://es.wikipedia.org/wiki/Hachik%C5%8D"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
