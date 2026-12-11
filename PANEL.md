@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-11 04:22 UTC*
+*Actualizado: 2026-12-11 12:08 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 268 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 270 | 36 | 3 | 156 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-11 | short | El trágico misterio real del Flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
+| 2026-12-11 | short | El misterio de Rendlesham Forest #RendleshamForest #Suffolk1980 #Shorts | error_subida | — |
 | 2026-12-10 | short | El misterio de Göbekli Tepe y sus templos #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-10 | short | El Hachero de Nueva Orleans: ¿Salvarse con jazz? #HacheroNuevaOrleans #NuevaOrleans1919 #Shorts | error_subida | — |
 | 2026-12-10 | short | Cayó desde 3000 metros a la selva y sobrevivió / Vuelo 508 #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-08 | short | La aterradora leyenda del Holandés Errante #HolandesErrante #FlyingDutchman #Shorts | error_subida | — |
 | 2026-12-08 | short | Las luces misteriosas del río Mekong #NagaFireballs #RioMekong #Shorts | error_subida | — |
 | 2026-12-08 | short | El templo de 11500 años levantado antes que las pirámides / Göbekli Tepe #GobekliTepe #Turquia | error_subida | — |
-| 2026-12-08 | short | El soldado que peleó la Segunda Guerra hasta 1974 / Hiroo Onoda #HirooOnoda #SegundaGuerraMundial | error_subida | — |
-| 2026-12-08 | short | El oscuro origen real del flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-11T11:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-11T11:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T04:21 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-11T04:14 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1122 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 47 escenas (esperaba 50-120) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 `
 - 2026-12-10T22:38 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
@@ -61,5 +63,3 @@
 - 2026-12-10T20:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-10T19:45 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-10T19:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-10T18:12 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-12-10T18:07 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
