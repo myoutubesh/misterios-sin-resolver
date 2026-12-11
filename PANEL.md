@@ -1,6 +1,6 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-11 18:21 UTC*
+*Actualizado: 2026-12-11 19:49 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
@@ -10,16 +10,16 @@
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-11 | short | El secreto a 85 metros bajo tierra en Turquía #Derinkuyu #Capadocia #Shorts | error_subida | — |
+| 2026-12-11 | short | El misterio de los 130 niños de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio de los 115 colonos de Roanoke / La colonia perdida #Roanoke #CarolinaDelNorte #Shorts | error_subida | — |
 | 2026-12-11 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
-| 2026-12-11 | short | El misterio de Derinkuyu la ciudad subterránea / Turquía #Derinkuyu #Turquia #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio del mecanismo de Anticitera #Anticitera #GreciaAntigua #Shorts | error_subida | — |
 | 2026-12-11 | short | Tres detalles inquietantes del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 | 2026-12-11 | short | El hombre que saltó de un avión con un rescate #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-11 | short | El perro que esperó casi diez años en una estación / Hachikō #Hachiko #Shibuya1925 #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-11 | short | El inquietante caso de Maura Murray / Caso sin resolver #MauraMurray #NuevoHampshire2004 #Shorts | error_subida | — |
-| 2026-12-11 | short | El trágico misterio real del Flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio de Rendlesham Forest #RendleshamForest #Suffolk1980 #Shorts | error_subida | — |
 | 2026-12-10 | short | El misterio de Göbekli Tepe y sus templos #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-10 | short | El Hachero de Nueva Orleans: ¿Salvarse con jazz? #HacheroNuevaOrleans #NuevaOrleans1919 #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-11T19:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-11T19:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T18:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T18:02 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T16:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-11T15:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T14:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T13:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-11T13:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-11T12:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

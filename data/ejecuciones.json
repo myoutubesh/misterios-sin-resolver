@@ -1,27 +1,5 @@
 [
   {
-    "id": "20261117-045149-short",
-    "tipo": "short",
-    "inicio": "2026-11-17T04:51:49+00:00",
-    "estado": "ok",
-    "tema": "Amelia Earhart",
-    "video": "2026-11-17-short-amelia-earhart",
-    "estado_video": "publicado",
-    "costo_usd": 0.0,
-    "fin": "2026-11-17T05:06:41+00:00"
-  },
-  {
-    "id": "20261117-071616-short",
-    "tipo": "short",
-    "inicio": "2026-11-17T07:16:16+00:00",
-    "estado": "ok",
-    "tema": "Cryptozoology",
-    "video": "2026-11-17-short-cryptozoology",
-    "estado_video": "creado",
-    "costo_usd": 0.0,
-    "fin": "2026-11-17T07:26:56+00:00"
-  },
-  {
     "id": "20261117-080533-short",
     "tipo": "short",
     "inicio": "2026-11-17T08:05:33+00:00",
@@ -4998,6 +4976,26 @@
     "estado": "error",
     "tema": "Roanoke Colony",
     "fin": "2026-12-11T18:21:39+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261211-192820-short",
+    "tipo": "short",
+    "inicio": "2026-12-11T19:28:20+00:00",
+    "estado": "error",
+    "tema": "Pied Piper of Hamelin",
+    "fin": "2026-12-11T19:38:42+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261211-194043-short",
+    "tipo": "short",
+    "inicio": "2026-12-11T19:40:43+00:00",
+    "estado": "error",
+    "tema": "Derinkuyu underground city",
+    "fin": "2026-12-11T19:49:30+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
