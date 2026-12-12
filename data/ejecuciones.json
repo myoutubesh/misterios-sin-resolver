@@ -1,25 +1,5 @@
 [
   {
-    "id": "20261118-143334-short",
-    "tipo": "short",
-    "inicio": "2026-11-18T14:33:34+00:00",
-    "estado": "error",
-    "tema": "Death of Elisa Lam",
-    "fin": "2026-11-18T14:44:56+00:00",
-    "error": "RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 185, in crear_video\n    raise RuntimeError(\"Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. \"\nRuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).\n"
-  },
-  {
-    "id": "20261118-144656-short",
-    "tipo": "short",
-    "inicio": "2026-11-18T14:46:56+00:00",
-    "estado": "error",
-    "tema": "Spring-heeled Jack",
-    "fin": "2026-11-18T14:52:04+00:00",
-    "error": "GuionNoFiel: el editor detectó que el guion no sale de la fuente: El guion incluye numerosos hechos y descripciones que no aparecen en la fuente original, como un león que salta sobre un muro de 3 metros, la frase ‘llego a la gente con garras frías’, la idea de que ",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 121, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 266, in guion_short\n    g = _revisar(g, art, \"YouTube Short de 45 segundos\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 190, in _revisar\n    raise GuionNoFiel(f\"el editor detectó que el guion no sale de la fuente: {resp.get('problema', '')[:200]}\")\npipeline.guion.GuionNoFiel: el editor detectó que el guion no sale de la fuente: El guion incluye numerosos hechos y descripciones que no aparecen en la fuente original, como un león que salta sobre un muro de 3 metros, la frase ‘llego a la gente con garras frías’, la idea de que \n"
-  },
-  {
     "id": "20261118-160439-short",
     "tipo": "short",
     "inicio": "2026-11-18T16:04:39+00:00",
@@ -4991,6 +4971,26 @@
     "estado": "error",
     "tema": "Flannan Isles Lighthouse",
     "fin": "2026-12-12T21:00:01+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261212-222249-short",
+    "tipo": "short",
+    "inicio": "2026-12-12T22:22:49+00:00",
+    "estado": "error",
+    "tema": "Somerton Man",
+    "fin": "2026-12-12T22:31:09+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261212-223309-short",
+    "tipo": "short",
+    "inicio": "2026-12-12T22:33:09+00:00",
+    "estado": "error",
+    "tema": "Hiroo Onoda",
+    "fin": "2026-12-12T22:39:01+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }

@@ -12246,17 +12246,17 @@
   },
   {
     "id": "2026-12-12-short-hiroo-onoda",
-    "fecha": "2026-12-12T12:54:02+00:00",
+    "fecha": "2026-12-12T22:39:01+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Hiroo Onoda",
     "tema_clave": "Hiroo Onoda",
     "categoria": "historias",
-    "interes_wikipedia": 5.33,
-    "titulo_yt": "El soldado que peleó 29 años sin rendirse #HirooOnoda #IslaLubang #Shorts",
-    "estructura": "tres_detalles",
-    "estilo": "luna_fria",
-    "duracion": 51.9,
+    "interes_wikipedia": 5.78,
+    "titulo_yt": "El soldado que peleó la Segunda Guerra hasta 1974 | Hiroo Onoda #HirooOnoda #Japon1944 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "noche_turquesa",
+    "duracion": 46.8,
     "escenas": 7,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -12269,7 +12269,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -12277,7 +12277,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -12699,6 +12699,48 @@
     "fuentes": [
       "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse",
       "https://es.wikipedia.org/wiki/Faro_de_las_islas_Flannan"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-somerton-man",
+    "fecha": "2026-12-12T22:31:09+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Somerton Man",
+    "tema_clave": "Somerton Man",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.52,
+    "titulo_yt": "El enigma del Hombre de Somerton | Caso Tamám Shud #HombreDeSomerton #TamamShud #Shorts",
+    "estructura": "cronologica",
+    "estilo": "noche_turquesa",
+    "duracion": 47.7,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Somerton_Man",
+      "https://es.wikipedia.org/wiki/Caso_Tamam_Shud"
     ],
     "costo_usd": 0.0,
     "ia": [
