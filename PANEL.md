@@ -1,22 +1,23 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-12 15:11 UTC*
+*Actualizado: 2026-12-12 16:33 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 292 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 293 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-12 | short | El misterio de la última llamada de Brandon Swanson #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
+| 2026-12-12 | short | El oscuro origen real del flautista de Hamelín / Leyenda de 1284 #FlautistaDeHamelin #Alemania1284 | error_subida | — |
 | 2026-12-12 | short | El pozo que nadie puede vaciar en Oak Island #OakIsland #NuevaEscocia #Shorts | error_subida | — |
 | 2026-12-12 | short | Las voces secretas en la radio de onda corta / Emisoras de números #EmisorasDeNumeros #GuerraFria | error_subida | — |
 | 2026-12-12 | short | El misterio de The Hum, el sonido que enloquece #TheHum #ZumbidoDeTaos #Shorts | error_subida | — |
 | 2026-12-12 | short | El Ojo del Sahara: el misterio circular en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
 | 2026-12-12 | short | El soldado que peleó 29 años sin rendirse #HirooOnoda #IslaLubang #Shorts | error_subida | — |
 | 2026-12-12 | short | El asesino del hacha que exigió escuchar jazz #HacheroDeNuevaOrleans #NuevaOrleans1919 #Shorts | error_subida | — |
-| 2026-12-12 | short | El oscuro misterio real del flautista de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
 | 2026-12-12 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-12 | short | Cicada 3301: el libro que sigue sin descifrarse #Cicada3301 #Internet2012 #Shorts | error_subida | — |
 | 2026-12-11 | short | El piloto que transmitió su propia desaparición / Valentich #FrederickValentich #Australia1978 | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-10 | short | Cayó desde 3000 metros a la selva y sobrevivió / Vuelo 508 #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
 | 2026-12-10 | short | El misterio de la supuesta muerte de Paul McCartney #PaulMcCartney #TheBeatles #Shorts | error_subida | — |
 | 2026-12-10 | short | ¿Quién era en realidad el Asesino del Zodiaco? #ZodiacKiller #California1969 #Shorts | error_subida | — |
-| 2026-12-10 | short | El misterio de Jack el Saltarín en Londres / Spring Heeled Jack #SpringHeeledJack #Londres1837 | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-12T16:24 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-12T16:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T15:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T14:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T13:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-12T12:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T12:09 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T11:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T11:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T04:14 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1415 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 54 escenas (esperaba 55-130) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 `

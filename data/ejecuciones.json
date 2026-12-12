@@ -1,25 +1,5 @@
 [
   {
-    "id": "20261117-233425-short",
-    "tipo": "short",
-    "inicio": "2026-11-17T23:34:25+00:00",
-    "estado": "error",
-    "tema": "Numbers station",
-    "fin": "2026-11-17T23:39:54+00:00",
-    "error": "GuionNoFiel: el editor detectó que el guion no sale de la fuente: El guion menciona una radio portátil que captó una voz leyendo números en 1998, además de una red caida esa fecha y casos de espionaje que no aparecen en la fuente proporcionada. Estos hechos no están",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 121, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 266, in guion_short\n    g = _revisar(g, art, \"YouTube Short de 45 segundos\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 190, in _revisar\n    raise GuionNoFiel(f\"el editor detectó que el guion no sale de la fuente: {resp.get('problema', '')[:200]}\")\npipeline.guion.GuionNoFiel: el editor detectó que el guion no sale de la fuente: El guion menciona una radio portátil que captó una voz leyendo números en 1998, además de una red caida esa fecha y casos de espionaje que no aparecen en la fuente proporcionada. Estos hechos no están\n"
-  },
-  {
-    "id": "20261117-234154-short",
-    "tipo": "short",
-    "inicio": "2026-11-17T23:41:54+00:00",
-    "estado": "error",
-    "tema": "Hinterkaifeck murders",
-    "fin": "2026-11-17T23:44:56+00:00",
-    "error": "GuionNoFiel: el editor detectó que el guion no sale de la fuente: El guion presenta hechos que no aparecen en la fuente (por ejemplo, la falta de huellas de salida, el hecho de que no se llamó a la policía, y la mención de huellas en la nieve que van solo en una dir",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 121, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 266, in guion_short\n    g = _revisar(g, art, \"YouTube Short de 45 segundos\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 190, in _revisar\n    raise GuionNoFiel(f\"el editor detectó que el guion no sale de la fuente: {resp.get('problema', '')[:200]}\")\npipeline.guion.GuionNoFiel: el editor detectó que el guion no sale de la fuente: El guion presenta hechos que no aparecen en la fuente (por ejemplo, la falta de huellas de salida, el hecho de que no se llamó a la policía, y la mención de huellas en la nieve que van solo en una dir\n"
-  },
-  {
     "id": "20261118-012641-short",
     "tipo": "short",
     "inicio": "2026-11-18T01:26:41+00:00",
@@ -4991,6 +4971,26 @@
     "estado": "error",
     "tema": "Oak Island mystery",
     "fin": "2026-12-12T15:11:33+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261212-161450-short",
+    "tipo": "short",
+    "inicio": "2026-12-12T16:14:50+00:00",
+    "estado": "error",
+    "tema": "Pied Piper of Hamelin",
+    "fin": "2026-12-12T16:22:31+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261212-162432-short",
+    "tipo": "short",
+    "inicio": "2026-12-12T16:24:32+00:00",
+    "estado": "error",
+    "tema": "Disappearance of Brandon Swanson",
+    "fin": "2026-12-12T16:33:59+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
