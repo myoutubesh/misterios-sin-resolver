@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-12 13:45 UTC*
+*Actualizado: 2026-12-12 15:11 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 290 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 292 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-12 | short | El pozo que nadie puede vaciar en Oak Island #OakIsland #NuevaEscocia #Shorts | error_subida | — |
+| 2026-12-12 | short | Las voces secretas en la radio de onda corta / Emisoras de números #EmisorasDeNumeros #GuerraFria | error_subida | — |
 | 2026-12-12 | short | El misterio de The Hum, el sonido que enloquece #TheHum #ZumbidoDeTaos #Shorts | error_subida | — |
 | 2026-12-12 | short | El Ojo del Sahara: el misterio circular en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
 | 2026-12-12 | short | El soldado que peleó 29 años sin rendirse #HirooOnoda #IslaLubang #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-10 | short | El misterio de la supuesta muerte de Paul McCartney #PaulMcCartney #TheBeatles #Shorts | error_subida | — |
 | 2026-12-10 | short | ¿Quién era en realidad el Asesino del Zodiaco? #ZodiacKiller #California1969 #Shorts | error_subida | — |
 | 2026-12-10 | short | El misterio de Jack el Saltarín en Londres / Spring Heeled Jack #SpringHeeledJack #Londres1837 | error_subida | — |
-| 2026-12-10 | short | El enigma del bergantín Mary Celeste / ExpedienteUmbral #MaryCeleste #Azores1872 #Shorts | error_subida | — |
-| 2026-12-09 | short | El piloto que avisó: no es un avión #FrederickValentich #EstrechoDeBass #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-12T15:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-12T14:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T13:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T13:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T12:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-12T11:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T11:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T04:14 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1415 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 54 escenas (esperaba 55-130) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 `
-- 2026-12-12T04:07 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1378 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1440 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
-- 2026-12-11T23:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

@@ -12369,5 +12369,96 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-numbers-station",
+    "fecha": "2026-12-12T14:58:50+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Numbers station",
+    "tema_clave": "Numbers station",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.42,
+    "titulo_yt": "Las voces secretas en la radio de onda corta | Emisoras de números #EmisorasDeNumeros #GuerraFria",
+    "estructura": "cronologica",
+    "estilo": "luna_fria",
+    "duracion": 42.7,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Numbers_station",
+      "https://es.wikipedia.org/wiki/Emisora_de_n%C3%BAmeros"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-oak-island-mystery",
+    "fecha": "2026-12-12T15:11:33+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Oak Island mystery",
+    "tema_clave": "Oak Island mystery",
+    "categoria": "lugares",
+    "interes_wikipedia": 4.92,
+    "titulo_yt": "El pozo que nadie puede vaciar en Oak Island #OakIsland #NuevaEscocia #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "luna_fria",
+    "duracion": 54.5,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Oak_Island_mystery"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
