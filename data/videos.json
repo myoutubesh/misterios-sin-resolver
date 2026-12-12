@@ -12594,5 +12594,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-dancing-plague-of-1518",
+    "fecha": "2026-12-12T19:24:31+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Dancing plague of 1518",
+    "tema_clave": "Dancing plague of 1518",
+    "categoria": "leyendas",
+    "interes_wikipedia": 5.71,
+    "titulo_yt": "La aterradora plaga del baile de 1518 en Estrasburgo #PlagaDelBaile #Estrasburgo1518 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "carmesi",
+    "duracion": 46.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+      "https://es.wikipedia.org/wiki/Epidemia_de_baile_de_1518"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-hinterkaifeck-murders",
+    "fecha": "2026-12-12T19:37:07+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hinterkaifeck murders",
+    "tema_clave": "Hinterkaifeck murders",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 5.44,
+    "titulo_yt": "El caso de la granja de Hinterkaifeck | Alemania 1922 #Hinterkaifeck #Alemania1922 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "luna_fria",
+    "duracion": 50.2,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hinterkaifeck_murders",
+      "https://es.wikipedia.org/wiki/Asesinatos_de_Hinterkaifeck"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
