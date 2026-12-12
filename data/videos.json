@@ -12502,5 +12502,97 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-tarrare",
+    "fecha": "2026-12-12T17:49:32+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Tarrare",
+    "tema_clave": "Tarrare",
+    "categoria": "historias",
+    "interes_wikipedia": 5.48,
+    "titulo_yt": "El hombre con el apetito más insaciable de la historia #Tarrare #Francia1772 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "carmesi",
+    "duracion": 54.6,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Tarrare",
+      "https://es.wikipedia.org/wiki/Tarrare"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-rendlesham-forest-incident",
+    "fecha": "2026-12-12T17:59:30+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rendlesham Forest incident",
+    "tema_clave": "Rendlesham Forest incident",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.38,
+    "titulo_yt": "Tres detalles inquietantes de Rendlesham Forest #RendleshamForest #Inglaterra1980 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "carmesi",
+    "duracion": 54.8,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident",
+      "https://es.wikipedia.org/wiki/Incidente_ovni_de_Rendlesham_Forest"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-12 16:33 UTC*
+*Actualizado: 2026-12-12 17:59 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 293 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 295 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-12 | short | Tres detalles inquietantes de Rendlesham Forest #RendleshamForest #Inglaterra1980 #Shorts | error_subida | — |
+| 2026-12-12 | short | El hombre con el apetito más insaciable de la historia #Tarrare #Francia1772 #Shorts | error_subida | — |
 | 2026-12-12 | short | El misterio de la última llamada de Brandon Swanson #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
 | 2026-12-12 | short | El oscuro origen real del flautista de Hamelín / Leyenda de 1284 #FlautistaDeHamelin #Alemania1284 | error_subida | — |
 | 2026-12-12 | short | El pozo que nadie puede vaciar en Oak Island #OakIsland #NuevaEscocia #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-10 | short | El misterio de Göbekli Tepe y sus templos #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-10 | short | El Hachero de Nueva Orleans: ¿Salvarse con jazz? #HacheroNuevaOrleans #NuevaOrleans1919 #Shorts | error_subida | — |
 | 2026-12-10 | short | Cayó desde 3000 metros a la selva y sobrevivió / Vuelo 508 #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
-| 2026-12-10 | short | El misterio de la supuesta muerte de Paul McCartney #PaulMcCartney #TheBeatles #Shorts | error_subida | — |
-| 2026-12-10 | short | ¿Quién era en realidad el Asesino del Zodiaco? #ZodiacKiller #California1969 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-12T17:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-12T17:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T16:24 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T16:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T15:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-12T13:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T12:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T12:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T12:09 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T11:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
