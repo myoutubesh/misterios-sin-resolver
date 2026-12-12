@@ -12025,5 +12025,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-disappearance-of-frederick-valentich",
+    "fecha": "2026-12-11T23:52:42+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Disappearance of Frederick Valentich",
+    "tema_clave": "Disappearance of Frederick Valentich",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 4.84,
+    "titulo_yt": "El piloto que transmitió su propia desaparición | Valentich #FrederickValentich #Australia1978",
+    "estructura": "tres_detalles",
+    "estilo": "grabado",
+    "duracion": 49.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Disappearance_of_Frederick_Valentich",
+      "https://es.wikipedia.org/wiki/Desaparici%C3%B3n_de_Frederick_Valentich"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-cicada-3301",
+    "fecha": "2026-12-12T00:02:29+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Cicada 3301",
+    "tema_clave": "Cicada 3301",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.86,
+    "titulo_yt": "Cicada 3301: el libro que sigue sin descifrarse #Cicada3301 #Internet2012 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "archivo_antiguo",
+    "duracion": 55.4,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Cicada_3301",
+      "https://es.wikipedia.org/wiki/Cicada_3301"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

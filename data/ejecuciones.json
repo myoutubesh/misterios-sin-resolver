@@ -1,23 +1,5 @@
 [
   {
-    "id": "20261117-115211-estadisticas",
-    "tipo": "estadisticas",
-    "inicio": "2026-11-17T11:52:11+00:00",
-    "estado": "ok",
-    "fin": "2026-11-17T11:52:12+00:00"
-  },
-  {
-    "id": "20261117-131353-short",
-    "tipo": "short",
-    "inicio": "2026-11-17T13:13:53+00:00",
-    "estado": "ok",
-    "tema": "Westall UFO",
-    "video": "2026-11-17-short-westall-ufo",
-    "estado_video": "programado",
-    "costo_usd": 0.0,
-    "fin": "2026-11-17T13:23:45+00:00"
-  },
-  {
     "id": "20261117-144029-short",
     "tipo": "short",
     "inicio": "2026-11-17T14:40:29+00:00",
@@ -4992,6 +4974,26 @@
     "estado": "error",
     "tema": "Lake Bodom murders",
     "fin": "2026-12-11T22:34:47+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261211-234537-short",
+    "tipo": "short",
+    "inicio": "2026-12-11T23:45:37+00:00",
+    "estado": "error",
+    "tema": "Disappearance of Frederick Valentich",
+    "fin": "2026-12-11T23:52:42+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261211-235442-short",
+    "tipo": "short",
+    "inicio": "2026-12-11T23:54:42+00:00",
+    "estado": "error",
+    "tema": "Cicada 3301",
+    "fin": "2026-12-12T00:02:29+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }

@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-11 22:34 UTC*
+*Actualizado: 2026-12-12 00:02 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 282 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 284 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-12 | short | Cicada 3301: el libro que sigue sin descifrarse #Cicada3301 #Internet2012 #Shorts | error_subida | — |
+| 2026-12-11 | short | El piloto que transmitió su propia desaparición / Valentich #FrederickValentich #Australia1978 | error_subida | — |
 | 2026-12-11 | short | El sangriento misterio del lago Bodom / Crimen sin resolver #LagoBodom #Finlandia1960 #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio de las rocas que se mueven solas #PiedrasNavegantes #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio del Mary Celeste / ¿Qué pasó a bordo? #MaryCeleste #Azores1872 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-09 | short | El misterio del Triángulo de las Bermudas #TrianguloDeLasBermudas #Vuelo19 #Shorts | error_subida | — |
 | 2026-12-09 | short | El zumbido insoportable que solo el 2% puede oír #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-09 | short | El misterio del astronauta de Solway de 1964 #SolwaySpaceman #JimTempleton #Shorts | error_subida | — |
-| 2026-12-09 | short | La extraña desaparición de Maura Murray en la nieve #MauraMurray #Woodsville2004 #Shorts | error_subida | — |
-| 2026-12-09 | short | El misterio del Hachero de Nueva Orleans #AxemanOfNewOrleans #NuevaOrleans1919 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-11T23:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-11T23:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T22:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T22:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T20:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-11T19:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T18:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T18:02 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-11T16:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-11T16:38 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
