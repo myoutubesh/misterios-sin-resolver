@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-12 12:09 UTC*
+*Actualizado: 2026-12-12 12:54 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 286 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 288 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-12 | short | El soldado que peleó 29 años sin rendirse #HirooOnoda #IslaLubang #Shorts | error_subida | — |
+| 2026-12-12 | short | El asesino del hacha que exigió escuchar jazz #HacheroDeNuevaOrleans #NuevaOrleans1919 #Shorts | error_subida | — |
 | 2026-12-12 | short | El oscuro misterio real del flautista de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
 | 2026-12-12 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-12 | short | Cicada 3301: el libro que sigue sin descifrarse #Cicada3301 #Internet2012 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-09 | short | El piloto que avisó: no es un avión #FrederickValentich #EstrechoDeBass #Shorts | error_subida | — |
 | 2026-12-09 | short | El asesino del Zodiaco y sus cartas indescifradas #ZodiacKiller #SanFrancisco1969 #Shorts | error_subida | — |
 | 2026-12-09 | short | La extraña plaga que obligó a bailar / Estrasburgo 1518 #PlagaDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
-| 2026-12-09 | short | El hombre que sobrevivió a una barra de hierro / Phineas Gage #PhineasGage #Vermont1848 #Shorts | error_subida | — |
-| 2026-12-09 | short | El misterio del Triángulo de las Bermudas #TrianguloDeLasBermudas #Vuelo19 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-12T12:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-12T12:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T12:09 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T11:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T11:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-11T23:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T23:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T22:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-11T22:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-11T20:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
