@@ -12288,17 +12288,17 @@
   },
   {
     "id": "2026-12-12-short-richat-structure",
-    "fecha": "2026-12-12T13:32:44+00:00",
+    "fecha": "2026-12-12T20:51:12+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Richat Structure",
     "tema_clave": "Richat Structure",
     "categoria": "lugares",
-    "interes_wikipedia": 5.32,
-    "titulo_yt": "El Ojo del Sahara: el misterio circular en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts",
-    "estructura": "segunda_persona",
-    "estilo": "archivo_antiguo",
-    "duracion": 44.1,
+    "interes_wikipedia": 4.94,
+    "titulo_yt": "El misterio del Ojo del Sáhara en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts",
+    "estructura": "cronologica",
+    "estilo": "noche_turquesa",
+    "duracion": 56.2,
     "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -12319,7 +12319,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -12657,6 +12657,48 @@
     "fuentes": [
       "https://en.wikipedia.org/wiki/Hinterkaifeck_murders",
       "https://es.wikipedia.org/wiki/Asesinatos_de_Hinterkaifeck"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-flannan-isles-lighthouse",
+    "fecha": "2026-12-12T21:00:01+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Flannan Isles Lighthouse",
+    "tema_clave": "Flannan Isles Lighthouse",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.09,
+    "titulo_yt": "El misterio de los tres fareros desaparecidos en 1900 #IslasFlannan #Escocia1900 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "noche_turquesa",
+    "duracion": 52.5,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse",
+      "https://es.wikipedia.org/wiki/Faro_de_las_islas_Flannan"
     ],
     "costo_usd": 0.0,
     "ia": [

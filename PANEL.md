@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-12 19:37 UTC*
+*Actualizado: 2026-12-12 21:00 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 297 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 298 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-12 | short | El misterio de los tres fareros desaparecidos en 1900 #IslasFlannan #Escocia1900 #Shorts | error_subida | — |
+| 2026-12-12 | short | El misterio del Ojo del Sáhara en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
 | 2026-12-12 | short | El caso de la granja de Hinterkaifeck / Alemania 1922 #Hinterkaifeck #Alemania1922 #Shorts | error_subida | — |
 | 2026-12-12 | short | La aterradora plaga del baile de 1518 en Estrasburgo #PlagaDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
 | 2026-12-12 | short | Tres detalles inquietantes de Rendlesham Forest #RendleshamForest #Inglaterra1980 #Shorts | error_subida | — |
@@ -19,7 +21,6 @@
 | 2026-12-12 | short | El pozo que nadie puede vaciar en Oak Island #OakIsland #NuevaEscocia #Shorts | error_subida | — |
 | 2026-12-12 | short | Las voces secretas en la radio de onda corta / Emisoras de números #EmisorasDeNumeros #GuerraFria | error_subida | — |
 | 2026-12-12 | short | El misterio de The Hum, el sonido que enloquece #TheHum #ZumbidoDeTaos #Shorts | error_subida | — |
-| 2026-12-12 | short | El Ojo del Sahara: el misterio circular en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
 | 2026-12-12 | short | El soldado que peleó 29 años sin rendirse #HirooOnoda #IslaLubang #Shorts | error_subida | — |
 | 2026-12-12 | short | El asesino del hacha que exigió escuchar jazz #HacheroDeNuevaOrleans #NuevaOrleans1919 #Shorts | error_subida | — |
 | 2026-12-12 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-11 | short | El perro que esperó casi diez años en una estación / Hachikō #Hachiko #Shibuya1925 #Shorts | error_subida | — |
 | 2026-12-11 | short | El inquietante caso de Maura Murray / Caso sin resolver #MauraMurray #NuevoHampshire2004 #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio de Rendlesham Forest #RendleshamForest #Suffolk1980 #Shorts | error_subida | — |
-| 2026-12-10 | short | El misterio de Göbekli Tepe y sus templos #GobekliTepe #Turquia #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-12T20:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-12T20:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T19:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T19:17 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T17:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-12T16:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T15:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T14:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T13:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T13:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
