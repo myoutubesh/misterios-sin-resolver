@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-13 12:07 UTC*
+*Actualizado: 2026-12-13 13:08 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 303 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 305 | 36 | 3 | 156 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-13 | short | El oscuro origen de la leyenda de Bloody Mary #BloodyMary #LeyendaVeronica #Shorts | error_subida | — |
+| 2026-12-13 | short | El enigma sin resolver del Hombre de Somerton #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio sin resolver de Oak Island #OakIsland #MoneyPit #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio de la plaga del baile de 1518 #PlagaDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
 | 2026-12-13 | short | El enigma sin resolver del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-11 | short | El secreto a 85 metros bajo tierra en Turquía #Derinkuyu #Capadocia #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio de los 130 niños de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio de los 115 colonos de Roanoke / La colonia perdida #Roanoke #CarolinaDelNorte #Shorts | error_subida | — |
-| 2026-12-11 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
-| 2026-12-11 | short | El misterio del mecanismo de Anticitera #Anticitera #GreciaAntigua #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-13T12:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-13T12:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T12:07 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T11:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T11:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-12T23:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T23:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T22:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T22:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T20:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
