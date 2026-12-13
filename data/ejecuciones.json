@@ -1,25 +1,5 @@
 [
   {
-    "id": "20261118-233409-short",
-    "tipo": "short",
-    "inicio": "2026-11-18T23:34:09+00:00",
-    "estado": "error",
-    "tema": "Hiroo Onoda",
-    "fin": "2026-11-18T23:43:16+00:00",
-    "error": "GuionNoFiel: el editor detectó que el guion no sale de la fuente: El guión describe hechos que no aparecen en la fuente o los presenta de manera incorrecta: 1) menciona a ‘tres hombres’ pero la fuente indica a tres compañeros con nombres específicos; 2) habla de una",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 121, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 266, in guion_short\n    g = _revisar(g, art, \"YouTube Short de 45 segundos\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 190, in _revisar\n    raise GuionNoFiel(f\"el editor detectó que el guion no sale de la fuente: {resp.get('problema', '')[:200]}\")\npipeline.guion.GuionNoFiel: el editor detectó que el guion no sale de la fuente: El guión describe hechos que no aparecen en la fuente o los presenta de manera incorrecta: 1) menciona a ‘tres hombres’ pero la fuente indica a tres compañeros con nombres específicos; 2) habla de una\n"
-  },
-  {
-    "id": "20261118-234516-short",
-    "tipo": "short",
-    "inicio": "2026-11-18T23:45:16+00:00",
-    "estado": "error",
-    "tema": "Skyquake",
-    "fin": "2026-11-18T23:46:57+00:00",
-    "error": "GuionNoFiel: el editor detectó que el guion no sale de la fuente: El guion menciona un estruendo sobre el lago Michigan en 1959, un evento que no aparece en la fuente proporcionada. Además, incluye detalles sobre artes locales y fechas que no están respaldados por l",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 121, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 266, in guion_short\n    g = _revisar(g, art, \"YouTube Short de 45 segundos\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 190, in _revisar\n    raise GuionNoFiel(f\"el editor detectó que el guion no sale de la fuente: {resp.get('problema', '')[:200]}\")\npipeline.guion.GuionNoFiel: el editor detectó que el guion no sale de la fuente: El guion menciona un estruendo sobre el lago Michigan en 1959, un evento que no aparece en la fuente proporcionada. Además, incluye detalles sobre artes locales y fechas que no están respaldados por l\n"
-  },
-  {
     "id": "20261119-012314-short",
     "tipo": "short",
     "inicio": "2026-11-19T01:23:14+00:00",
@@ -4988,6 +4968,26 @@
     "estado": "error",
     "tema": "Bloody Mary (folklore)",
     "fin": "2026-12-13T13:08:38+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261213-133037-short",
+    "tipo": "short",
+    "inicio": "2026-12-13T13:30:37+00:00",
+    "estado": "error",
+    "tema": "Mary Celeste",
+    "fin": "2026-12-13T13:43:18+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261213-134519-short",
+    "tipo": "short",
+    "inicio": "2026-12-13T13:45:19+00:00",
+    "estado": "error",
+    "tema": "Area 51",
+    "fin": "2026-12-13T13:58:00+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
