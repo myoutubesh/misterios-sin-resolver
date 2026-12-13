@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-12 22:39 UTC*
+*Actualizado: 2026-12-13 00:03 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 299 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 301 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-13 | short | El enigma sin resolver del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
+| 2026-12-12 | short | El enigma de Göbekli Tepe #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-12 | short | El soldado que peleó la Segunda Guerra hasta 1974 / Hiroo Onoda #HirooOnoda #Japon1944 #Shorts | error_subida | — |
 | 2026-12-12 | short | El enigma del Hombre de Somerton / Caso Tamám Shud #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 | 2026-12-12 | short | El misterio de los tres fareros desaparecidos en 1900 #IslasFlannan #Escocia1900 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-11 | short | El misterio del mecanismo de Anticitera #Anticitera #GreciaAntigua #Shorts | error_subida | — |
 | 2026-12-11 | short | Tres detalles inquietantes del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 | 2026-12-11 | short | El hombre que saltó de un avión con un rescate #DBCooper #Vuelo305 #Shorts | error_subida | — |
-| 2026-12-11 | short | El perro que esperó casi diez años en una estación / Hachikō #Hachiko #Shibuya1925 #Shorts | error_subida | — |
-| 2026-12-11 | short | El inquietante caso de Maura Murray / Caso sin resolver #MauraMurray #NuevoHampshire2004 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-12T23:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-12T23:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T22:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T22:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T20:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-12T19:17 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T17:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T17:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T16:24 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T16:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
