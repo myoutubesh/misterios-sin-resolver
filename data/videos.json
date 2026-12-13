@@ -13517,5 +13517,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-roanoke-colony",
+    "fecha": "2026-12-13T22:26:24+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Roanoke Colony",
+    "tema_clave": "Roanoke Colony",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 6.07,
+    "titulo_yt": "¿Qué ocurrió con la colonia perdida de Roanoke? #RoanokeColony #CarolinaDelNorte #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 51.7,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Roanoke_Colony",
+      "https://es.wikipedia.org/wiki/Colonia_de_Roanoke"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-numbers-station",
+    "fecha": "2026-12-13T22:33:57+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Numbers station",
+    "tema_clave": "Numbers station",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.13,
+    "titulo_yt": "El misterio de las emisoras de radio que leen números #AtencionCuba #EmisorasDeNumeros #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 47.0,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Numbers_station",
+      "https://es.wikipedia.org/wiki/Emisora_de_n%C3%BAmeros"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

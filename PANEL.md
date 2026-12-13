@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-13 20:52 UTC*
+*Actualizado: 2026-12-13 22:33 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 317 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 319 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-13 | short | El misterio de las emisoras de radio que leen números #AtencionCuba #EmisorasDeNumeros #Shorts | error_subida | — |
+| 2026-12-13 | short | ¿Qué ocurrió con la colonia perdida de Roanoke? #RoanokeColony #CarolinaDelNorte #Shorts | error_subida | — |
 | 2026-12-13 | short | El hombre que sobrevivió con una barra en el cerebro #PhineasGage #Vermont1848 #Shorts | error_subida | — |
 | 2026-12-13 | short | El enigma de Spring-heeled Jack en Londres #SpringHeeledJack #Londres1837 #Shorts | error_subida | — |
 | 2026-12-13 | short | El enigma de Brandon Swanson y su última llamada #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-12 | short | El hombre con el apetito más insaciable de la historia #Tarrare #Francia1772 #Shorts | error_subida | — |
 | 2026-12-12 | short | El misterio de la última llamada de Brandon Swanson #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
 | 2026-12-12 | short | El oscuro origen real del flautista de Hamelín / Leyenda de 1284 #FlautistaDeHamelin #Alemania1284 | error_subida | — |
-| 2026-12-12 | short | El pozo que nadie puede vaciar en Oak Island #OakIsland #NuevaEscocia #Shorts | error_subida | — |
-| 2026-12-12 | short | Las voces secretas en la radio de onda corta / Emisoras de números #EmisorasDeNumeros #GuerraFria | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-13T22:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-13T22:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T20:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T20:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T19:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-13T17:38 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T16:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T16:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T15:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T14:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
