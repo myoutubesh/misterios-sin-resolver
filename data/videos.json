@@ -13433,5 +13433,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-spring-heeled-jack",
+    "fecha": "2026-12-13T20:43:08+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Spring-heeled Jack",
+    "tema_clave": "Spring-heeled Jack",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.82,
+    "titulo_yt": "El enigma de Spring-heeled Jack en Londres #SpringHeeledJack #Londres1837 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "noche_turquesa",
+    "duracion": 55.7,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Spring-heeled_Jack",
+      "https://es.wikipedia.org/wiki/Spring_Heeled_Jack"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-phineas-gage",
+    "fecha": "2026-12-13T20:52:09+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Phineas Gage",
+    "tema_clave": "Phineas Gage",
+    "categoria": "historias",
+    "interes_wikipedia": 5.24,
+    "titulo_yt": "El hombre que sobrevivió con una barra en el cerebro #PhineasGage #Vermont1848 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 46.9,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Phineas_Gage",
+      "https://es.wikipedia.org/wiki/Phineas_Gage"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

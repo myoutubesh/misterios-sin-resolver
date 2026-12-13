@@ -1,27 +1,5 @@
 [
   {
-    "id": "20261119-215654-short",
-    "tipo": "short",
-    "inicio": "2026-11-19T21:56:54+00:00",
-    "estado": "ok",
-    "tema": "Baltic Sea anomaly",
-    "video": "2026-11-19-short-baltic-sea-anomaly",
-    "estado_video": "programado",
-    "costo_usd": 0.0,
-    "fin": "2026-11-19T22:07:20+00:00"
-  },
-  {
-    "id": "20261120-032657-largo",
-    "tipo": "largo",
-    "inicio": "2026-11-20T03:26:57+00:00",
-    "estado": "ok",
-    "tema": "Bell Witch",
-    "video": "2026-11-20-largo-bell-witch",
-    "estado_video": "subido",
-    "costo_usd": 0.0,
-    "fin": "2026-11-20T04:16:57+00:00"
-  },
-  {
     "id": "20261120-110822-short",
     "tipo": "short",
     "inicio": "2026-11-20T11:08:22+00:00",
@@ -4984,6 +4962,26 @@
     "estado": "error",
     "tema": "Disappearance of Brandon Swanson",
     "fin": "2026-12-13T19:37:48+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261213-203525-short",
+    "tipo": "short",
+    "inicio": "2026-12-13T20:35:25+00:00",
+    "estado": "error",
+    "tema": "Spring-heeled Jack",
+    "fin": "2026-12-13T20:43:08+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261213-204508-short",
+    "tipo": "short",
+    "inicio": "2026-12-13T20:45:08+00:00",
+    "estado": "error",
+    "tema": "Phineas Gage",
+    "fin": "2026-12-13T20:52:09+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
