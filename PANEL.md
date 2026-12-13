@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-13 16:38 UTC*
+*Actualizado: 2026-12-13 18:07 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 311 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 313 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-13 | short | ¿Dónde están los 130 niños de Hamelín? #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
+| 2026-12-13 | short | El misterio de D. B. Cooper #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-13 | short | El soldado que luchó 29 años solo / Hiroo Onoda #HirooOnoda #IslaLubang #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio de Cicada 3301 / ExpedienteUmbral #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
 | 2026-12-13 | short | El enigma de la mujer de Isdal #MujerDeIsdal #Bergen1970 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-12 | short | El asesino del hacha que exigió escuchar jazz #HacheroDeNuevaOrleans #NuevaOrleans1919 #Shorts | error_subida | — |
 | 2026-12-12 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-12 | short | Cicada 3301: el libro que sigue sin descifrarse #Cicada3301 #Internet2012 #Shorts | error_subida | — |
-| 2026-12-11 | short | El piloto que transmitió su propia desaparición / Valentich #FrederickValentich #Australia1978 | error_subida | — |
-| 2026-12-11 | short | El sangriento misterio del lago Bodom / Crimen sin resolver #LagoBodom #Finlandia1960 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-13T17:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-13T17:38 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T16:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T16:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T15:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-13T13:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T12:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T12:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T12:07 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T11:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

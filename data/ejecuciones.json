@@ -1,23 +1,5 @@
 [
   {
-    "id": "20261119-115922-estadisticas",
-    "tipo": "estadisticas",
-    "inicio": "2026-11-19T11:59:22+00:00",
-    "estado": "ok",
-    "fin": "2026-11-19T12:00:02+00:00"
-  },
-  {
-    "id": "20261119-132357-short",
-    "tipo": "short",
-    "inicio": "2026-11-19T13:23:57+00:00",
-    "estado": "ok",
-    "tema": "Green children of Woolpit",
-    "video": "2026-11-19-short-green-children-of-woolpit",
-    "estado_video": "programado",
-    "costo_usd": 0.0,
-    "fin": "2026-11-19T13:45:48+00:00"
-  },
-  {
     "id": "20261119-160453-short",
     "tipo": "short",
     "inicio": "2026-11-19T16:04:53+00:00",
@@ -4984,6 +4966,26 @@
     "estado": "error",
     "tema": "Hiroo Onoda",
     "fin": "2026-12-13T16:38:18+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261213-173859-short",
+    "tipo": "short",
+    "inicio": "2026-12-13T17:38:59+00:00",
+    "estado": "error",
+    "tema": "D. B. Cooper",
+    "fin": "2026-12-13T17:52:50+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261213-175450-short",
+    "tipo": "short",
+    "inicio": "2026-12-13T17:54:50+00:00",
+    "estado": "error",
+    "tema": "Pied Piper of Hamelin",
+    "fin": "2026-12-13T18:07:54+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
