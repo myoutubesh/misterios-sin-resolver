@@ -13181,5 +13181,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-cicada-3301",
+    "fecha": "2026-12-13T16:27:40+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Cicada 3301",
+    "tema_clave": "Cicada 3301",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.09,
+    "titulo_yt": "El misterio de Cicada 3301 | ExpedienteUmbral #Cicada3301 #LiberPrimus #Shorts",
+    "estructura": "cronologica",
+    "estilo": "archivo_antiguo",
+    "duracion": 52.7,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Cicada_3301",
+      "https://es.wikipedia.org/wiki/Cicada_3301"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-hiroo-onoda",
+    "fecha": "2026-12-13T16:38:18+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hiroo Onoda",
+    "tema_clave": "Hiroo Onoda",
+    "categoria": "historias",
+    "interes_wikipedia": 5.77,
+    "titulo_yt": "El soldado que luchó 29 años solo | Hiroo Onoda #HirooOnoda #IslaLubang #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 52.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hiroo_Onoda",
+      "https://es.wikipedia.org/wiki/Hir%C5%8D_Onoda"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
