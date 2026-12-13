@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-13 13:58 UTC*
+*Actualizado: 2026-12-13 15:19 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 307 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 309 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-13 | short | El enigma de la mujer de Isdal #MujerDeIsdal #Bergen1970 #Shorts | error_subida | — |
+| 2026-12-13 | short | El misterio detrás del Triángulo de las Bermudas #TrianguloBermudas #Vuelo19 #Shorts | error_subida | — |
 | 2026-12-13 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio del Mary Celeste: el barco hallado a la deriva #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-13 | short | El oscuro origen de la leyenda de Bloody Mary #BloodyMary #LeyendaVeronica #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-11 | short | El sangriento misterio del lago Bodom / Crimen sin resolver #LagoBodom #Finlandia1960 #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio de las rocas que se mueven solas #PiedrasNavegantes #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-11 | short | El misterio del Mary Celeste / ¿Qué pasó a bordo? #MaryCeleste #Azores1872 #Shorts | error_subida | — |
-| 2026-12-11 | short | La mortal plaga del baile de 1518 / Estrasburgo #Estrasburgo1518 #PlagaDelBaile #Shorts | error_subida | — |
-| 2026-12-11 | short | El secreto a 85 metros bajo tierra en Turquía #Derinkuyu #Capadocia #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-13T15:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-13T14:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T13:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T13:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T12:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-13T11:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T11:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T04:34 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1360 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for th`
-- 2026-12-13T04:25 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1482 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https:/`
-- 2026-12-12T23:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

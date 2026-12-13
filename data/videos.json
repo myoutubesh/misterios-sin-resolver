@@ -13097,5 +13097,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-bermuda-triangle",
+    "fecha": "2026-12-13T15:03:38+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Bermuda Triangle",
+    "tema_clave": "Bermuda Triangle",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.72,
+    "titulo_yt": "El misterio detrás del Triángulo de las Bermudas #TrianguloBermudas #Vuelo19 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "grabado",
+    "duracion": 56.8,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+      "https://es.wikipedia.org/wiki/Tri%C3%A1ngulo_de_las_Bermudas"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-isdal-woman",
+    "fecha": "2026-12-13T15:19:12+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Isdal Woman",
+    "tema_clave": "Isdal Woman",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 4.93,
+    "titulo_yt": "El enigma de la mujer de Isdal #MujerDeIsdal #Bergen1970 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "archivo_antiguo",
+    "duracion": 45.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Isdal_Woman",
+      "https://es.wikipedia.org/wiki/Mujer_de_Isdal"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
