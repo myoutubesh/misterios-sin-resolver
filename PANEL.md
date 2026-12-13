@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-13 22:33 UTC*
+*Actualizado: 2026-12-13 23:55 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 319 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 320 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-13 | short | El misterio insólito del Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
+| 2026-12-13 | short | El misterio de The Hum: el sonido que enloquece #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio de las emisoras de radio que leen números #AtencionCuba #EmisorasDeNumeros #Shorts | error_subida | — |
 | 2026-12-13 | short | ¿Qué ocurrió con la colonia perdida de Roanoke? #RoanokeColony #CarolinaDelNorte #Shorts | error_subida | — |
 | 2026-12-13 | short | El hombre que sobrevivió con una barra en el cerebro #PhineasGage #Vermont1848 #Shorts | error_subida | — |
@@ -23,7 +25,6 @@
 | 2026-12-13 | short | El enigma de la mujer de Isdal #MujerDeIsdal #Bergen1970 #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio detrás del Triángulo de las Bermudas #TrianguloBermudas #Vuelo19 #Shorts | error_subida | — |
 | 2026-12-13 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
-| 2026-12-13 | short | El misterio del Mary Celeste: el barco hallado a la deriva #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-13 | short | El oscuro origen de la leyenda de Bloody Mary #BloodyMary #LeyendaVeronica #Shorts | error_subida | — |
 | 2026-12-13 | short | El enigma sin resolver del Hombre de Somerton #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio sin resolver de Oak Island #OakIsland #MoneyPit #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-12 | short | Tres detalles inquietantes de Rendlesham Forest #RendleshamForest #Inglaterra1980 #Shorts | error_subida | — |
 | 2026-12-12 | short | El hombre con el apetito más insaciable de la historia #Tarrare #Francia1772 #Shorts | error_subida | — |
 | 2026-12-12 | short | El misterio de la última llamada de Brandon Swanson #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
-| 2026-12-12 | short | El oscuro origen real del flautista de Hamelín / Leyenda de 1284 #FlautistaDeHamelin #Alemania1284 | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-13T23:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-13T23:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T22:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T22:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T20:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-13T19:16 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T17:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T17:38 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T16:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T16:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

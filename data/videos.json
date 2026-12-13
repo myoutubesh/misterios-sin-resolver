@@ -13016,17 +13016,17 @@
   },
   {
     "id": "2026-12-13-short-mary-celeste",
-    "fecha": "2026-12-13T13:43:18+00:00",
+    "fecha": "2026-12-13T23:55:32+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Mary Celeste",
     "tema_clave": "Mary Celeste",
     "categoria": "lugares",
-    "interes_wikipedia": 5.65,
-    "titulo_yt": "El misterio del Mary Celeste: el barco hallado a la deriva #MaryCeleste #Azores1872 #Shorts",
+    "interes_wikipedia": 4.99,
+    "titulo_yt": "El misterio insólito del Mary Celeste #MaryCeleste #Azores1872 #Shorts",
     "estructura": "segunda_persona",
-    "estilo": "luna_fria",
-    "duracion": 49.5,
+    "estilo": "archivo_antiguo",
+    "duracion": 42.9,
     "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -13039,7 +13039,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.7-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -13047,7 +13047,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -13594,6 +13594,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-the-hum",
+    "fecha": "2026-12-13T23:47:05+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The Hum",
+    "tema_clave": "The Hum",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 5.07,
+    "titulo_yt": "El misterio de The Hum: el sonido que enloquece #TheHum #TaosHum #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 49.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/The_Hum",
+      "https://es.wikipedia.org/wiki/El_Zumbido"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
