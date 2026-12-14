@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-14 13:41 UTC*
+*Actualizado: 2026-12-14 14:45 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 324 | 36 | 3 | 156 | $0.00 |
+| 53 | 17 080 | 326 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-14 | short | El misterio de The Hum: el sonido que pocos oyen #TheHum #TaosHum #Shorts | error_subida | — |
+| 2026-12-14 | short | El secreto militar que negaron por décadas #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-14 | short | El enigma sin resolver de Cicada 3301 / ExpedienteUmbral #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
 | 2026-12-14 | short | El terror de Jack el Saltarín en Londres #SpringHeeledJack #Londres1838 #Shorts | error_subida | — |
 | 2026-12-14 | short | El hombre que sobrevivió a una barra en el cerebro #PhineasGage #Vermont1848 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-12 | short | El soldado que peleó la Segunda Guerra hasta 1974 / Hiroo Onoda #HirooOnoda #Japon1944 #Shorts | error_subida | — |
 | 2026-12-12 | short | El enigma del Hombre de Somerton / Caso Tamám Shud #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 | 2026-12-12 | short | El misterio de los tres fareros desaparecidos en 1900 #IslasFlannan #Escocia1900 #Shorts | error_subida | — |
-| 2026-12-12 | short | El misterio del Ojo del Sáhara en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
-| 2026-12-12 | short | El caso de la granja de Hinterkaifeck / Alemania 1922 #Hinterkaifeck #Alemania1922 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-14T14:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-14T13:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T13:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T13:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T12:45 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-14T04:29 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1246 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1784 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2026-12-14T04:21 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1551 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1571 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2026-12-13T23:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T23:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T22:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
