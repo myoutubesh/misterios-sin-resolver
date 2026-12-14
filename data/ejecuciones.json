@@ -1,25 +1,5 @@
 [
   {
-    "id": "20261122-032801-largo",
-    "tipo": "largo",
-    "inicio": "2026-11-22T03:28:01+00:00",
-    "estado": "error",
-    "tema": "Teotihuacan",
-    "fin": "2026-11-22T03:30:46+00:00",
-    "error": "RuntimeError: Ninguna IA pudo responder: gemini: 41 escenas (esperaba 50-120) | pollinations: la respuesta no trae JSON | gemini: 1413 palabras (esperaba 1700-3100) | pollinations: 19 escenas (esperaba 50-120)",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 176, in crear_video\n    g = guion.guion_largo(art, prueba=prueba)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 329, in guion_largo\n    g = ia.generar_json(prompt, max_tokens=48000, validar=lambda d: _normalizar(d, *minimos))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/ia.py\", line 225, in generar_json\n    raise RuntimeError(\"Ninguna IA pudo responder: \" + \" | \".join(errores))\nRuntimeError: Ninguna IA pudo responder: gemini: 41 escenas (esperaba 50-120) | pollinations: la respuesta no trae JSON | gemini: 1413 palabras (esperaba 1700-3100) | pollinations: 19 escenas (esperaba 50-120)\n"
-  },
-  {
-    "id": "20261122-033546-largo",
-    "tipo": "largo",
-    "inicio": "2026-11-22T03:35:46+00:00",
-    "estado": "error",
-    "tema": "Area 51",
-    "fin": "2026-11-22T03:38:09+00:00",
-    "error": "RuntimeError: Ninguna IA pudo responder: gemini: 1553 palabras (esperaba 1700-3100) | pollinations: 6 escenas (esperaba 50-120) | gemini: 1662 palabras (esperaba 1700-3100) | pollinations: 16 escenas (esperaba 50-120)",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 176, in crear_video\n    g = guion.guion_largo(art, prueba=prueba)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/guion.py\", line 329, in guion_largo\n    g = ia.generar_json(prompt, max_tokens=48000, validar=lambda d: _normalizar(d, *minimos))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/ia.py\", line 225, in generar_json\n    raise RuntimeError(\"Ninguna IA pudo responder: \" + \" | \".join(errores))\nRuntimeError: Ninguna IA pudo responder: gemini: 1553 palabras (esperaba 1700-3100) | pollinations: 6 escenas (esperaba 50-120) | gemini: 1662 palabras (esperaba 1700-3100) | pollinations: 16 escenas (esperaba 50-120)\n"
-  },
-  {
     "id": "20261122-105150-short",
     "tipo": "short",
     "inicio": "2026-11-22T10:51:50+00:00",
@@ -4974,6 +4954,26 @@
     "estado": "error",
     "tema": "The Hum",
     "fin": "2026-12-14T14:45:22+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261214-153632-short",
+    "tipo": "short",
+    "inicio": "2026-12-14T15:36:32+00:00",
+    "estado": "error",
+    "tema": "Spring-heeled Jack",
+    "fin": "2026-12-14T15:50:23+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261214-155224-short",
+    "tipo": "short",
+    "inicio": "2026-12-14T15:52:24+00:00",
+    "estado": "error",
+    "tema": "Flight 19",
+    "fin": "2026-12-14T16:04:44+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
