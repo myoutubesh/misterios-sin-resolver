@@ -13643,5 +13643,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-14-short-plain-of-jars",
+    "fecha": "2026-12-14T12:20:51+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Plain of Jars",
+    "tema_clave": "Plain of Jars",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 4.92,
+    "titulo_yt": "El enigma de las tinajas de Laos #PlainOfJars #Xiangkhouang #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "luna_fria",
+    "duracion": 47.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Plain_of_Jars",
+      "https://es.wikipedia.org/wiki/P%C3%A1ramo_de_las_tinajas"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-14-short-phineas-gage",
+    "fecha": "2026-12-14T12:32:15+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Phineas Gage",
+    "tema_clave": "Phineas Gage",
+    "categoria": "historias",
+    "interes_wikipedia": 5.17,
+    "titulo_yt": "El hombre que sobrevivió a una barra en el cerebro #PhineasGage #Vermont1848 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "noche_turquesa",
+    "duracion": 47.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Phineas_Gage",
+      "https://es.wikipedia.org/wiki/Phineas_Gage"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

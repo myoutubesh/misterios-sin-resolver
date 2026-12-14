@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-14 04:31 UTC*
+*Actualizado: 2026-12-14 12:32 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 320 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 322 | 36 | 3 | 156 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-14 | short | El hombre que sobrevivió a una barra en el cerebro #PhineasGage #Vermont1848 #Shorts | error_subida | — |
+| 2026-12-14 | short | El enigma de las tinajas de Laos #PlainOfJars #Xiangkhouang #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio insólito del Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio de The Hum: el sonido que enloquece #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio de las emisoras de radio que leen números #AtencionCuba #EmisorasDeNumeros #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-12 | short | El caso de la granja de Hinterkaifeck / Alemania 1922 #Hinterkaifeck #Alemania1922 #Shorts | error_subida | — |
 | 2026-12-12 | short | La aterradora plaga del baile de 1518 en Estrasburgo #PlagaDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
 | 2026-12-12 | short | Tres detalles inquietantes de Rendlesham Forest #RendleshamForest #Inglaterra1980 #Shorts | error_subida | — |
-| 2026-12-12 | short | El hombre con el apetito más insaciable de la historia #Tarrare #Francia1772 #Shorts | error_subida | — |
-| 2026-12-12 | short | El misterio de la última llamada de Brandon Swanson #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-14T12:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-14T11:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T04:29 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1246 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1784 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2026-12-14T04:21 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1551 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1571 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2026-12-13T23:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-13T22:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T20:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T20:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T19:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T19:16 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
