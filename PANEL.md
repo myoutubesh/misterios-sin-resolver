@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-14 12:45 UTC*
+*Actualizado: 2026-12-14 13:41 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 322 | 36 | 3 | 156 | $0.00 |
+| 53 | 17 080 | 324 | 36 | 3 | 156 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-14 | short | El enigma sin resolver de Cicada 3301 / ExpedienteUmbral #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
+| 2026-12-14 | short | El terror de Jack el Saltarín en Londres #SpringHeeledJack #Londres1838 #Shorts | error_subida | — |
 | 2026-12-14 | short | El hombre que sobrevivió a una barra en el cerebro #PhineasGage #Vermont1848 #Shorts | error_subida | — |
 | 2026-12-14 | short | El enigma de las tinajas de Laos #PlainOfJars #Xiangkhouang #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio insólito del Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-12 | short | El misterio de los tres fareros desaparecidos en 1900 #IslasFlannan #Escocia1900 #Shorts | error_subida | — |
 | 2026-12-12 | short | El misterio del Ojo del Sáhara en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
 | 2026-12-12 | short | El caso de la granja de Hinterkaifeck / Alemania 1922 #Hinterkaifeck #Alemania1922 #Shorts | error_subida | — |
-| 2026-12-12 | short | La aterradora plaga del baile de 1518 en Estrasburgo #PlagaDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
-| 2026-12-12 | short | Tres detalles inquietantes de Rendlesham Forest #RendleshamForest #Inglaterra1980 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-14T13:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-14T13:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T12:45 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T12:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T11:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-13T23:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T23:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T22:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T22:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T20:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
