@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-15 04:20 UTC*
+*Actualizado: 2026-12-15 12:18 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 333 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 335 | 36 | 3 | 158 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-15 | short | La aterradora leyenda de El Silbón #ElSilbon #Venezuela #Shorts | error_subida | — |
+| 2026-12-15 | short | El asesino en serie que desafió a Estados Unidos: Zodiaco #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-15 | short | La isla amurallada que Japón abandonó en 1974 / Hashima #HashimaIsland #Nagasaki #Shorts | error_subida | — |
 | 2026-12-15 | short | El misterio del Zumbido que pocos pueden escuchar #ElZumbido #TaosHum #Shorts | error_subida | — |
 | 2026-12-14 | short | El misterio sin resolver de D. B. Cooper #DBCooper #Vuelo305 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-13 | short | El enigma de la mujer de Isdal #MujerDeIsdal #Bergen1970 #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio detrás del Triángulo de las Bermudas #TrianguloBermudas #Vuelo19 #Shorts | error_subida | — |
 | 2026-12-13 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
-| 2026-12-13 | short | El oscuro origen de la leyenda de Bloody Mary #BloodyMary #LeyendaVeronica #Shorts | error_subida | — |
-| 2026-12-13 | short | El enigma sin resolver del Hombre de Somerton #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-15T12:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-15T11:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-15T04:19 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-15T04:11 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1397 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for th`
 - 2026-12-15T00:02 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-14T22:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T21:18 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-14T21:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-14T19:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-14T19:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
