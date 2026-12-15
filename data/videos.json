@@ -14558,5 +14558,39 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-15-short-kryptos",
+    "fecha": "2026-12-15T22:34:04+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Kryptos",
+    "tema_clave": "Kryptos",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.18,
+    "titulo_yt": "Tres detalles inquietantes sobre Kryptos #Kryptos #CIA #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "grabado",
+    "duracion": 49.1,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Kryptos",
+      "https://es.wikipedia.org/wiki/Kryptos"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
