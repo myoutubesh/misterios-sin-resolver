@@ -1,25 +1,5 @@
 [
   {
-    "id": "20261122-232724-short",
-    "tipo": "short",
-    "inicio": "2026-11-22T23:27:24+00:00",
-    "estado": "error",
-    "tema": "Kecksburg UFO incident",
-    "fin": "2026-11-22T23:41:11+00:00",
-    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})\n"
-  },
-  {
-    "id": "20261122-234311-short",
-    "tipo": "short",
-    "inicio": "2026-11-22T23:43:11+00:00",
-    "estado": "error",
-    "tema": "Baghdad Battery",
-    "fin": "2026-11-22T23:51:59+00:00",
-    "error": "RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 252, in crear_video\n    raise RuntimeError(\"Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. \"\nRuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).\n"
-  },
-  {
     "id": "20261123-033538-largo",
     "tipo": "largo",
     "inicio": "2026-11-23T03:35:38+00:00",
@@ -4974,6 +4954,26 @@
     "estado": "error",
     "tema": "D. B. Cooper",
     "fin": "2026-12-14T22:33:19+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261214-235345-short",
+    "tipo": "short",
+    "inicio": "2026-12-14T23:53:45+00:00",
+    "estado": "error",
+    "tema": "The Hum",
+    "fin": "2026-12-15T00:00:21+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261215-000221-short",
+    "tipo": "short",
+    "inicio": "2026-12-15T00:02:21+00:00",
+    "estado": "error",
+    "tema": "Hashima Island",
+    "fin": "2026-12-15T00:09:09+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }

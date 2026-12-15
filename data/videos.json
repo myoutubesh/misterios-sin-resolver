@@ -13864,17 +13864,17 @@
   },
   {
     "id": "2026-12-14-short-the-hum",
-    "fecha": "2026-12-14T14:45:22+00:00",
+    "fecha": "2026-12-15T00:00:20+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "The Hum",
     "tema_clave": "The Hum",
     "categoria": "fenomenos",
-    "interes_wikipedia": 4.99,
-    "titulo_yt": "El misterio de The Hum: el sonido que pocos oyen #TheHum #TaosHum #Shorts",
-    "estructura": "cronologica",
-    "estilo": "archivo_antiguo",
-    "duracion": 50.8,
+    "interes_wikipedia": 5.39,
+    "titulo_yt": "El misterio del Zumbido que pocos pueden escuchar #ElZumbido #TaosHum #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "carmesi",
+    "duracion": 46.6,
     "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -13887,7 +13887,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -14132,6 +14132,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-15-short-hashima-island",
+    "fecha": "2026-12-15T00:09:09+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hashima Island",
+    "tema_clave": "Hashima Island",
+    "categoria": "lugares",
+    "interes_wikipedia": 5.01,
+    "titulo_yt": "La isla amurallada que Japón abandonó en 1974 | Hashima #HashimaIsland #Nagasaki #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 50.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hashima_Island",
+      "https://es.wikipedia.org/wiki/Hashima"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
