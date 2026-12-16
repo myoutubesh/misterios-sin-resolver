@@ -14486,18 +14486,18 @@
   },
   {
     "id": "2026-12-15-short-oak-island-mystery",
-    "fecha": "2026-12-15T21:00:18+00:00",
+    "fecha": "2026-12-16T00:02:25+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Oak Island mystery",
     "tema_clave": "Oak Island mystery",
     "categoria": "lugares",
-    "interes_wikipedia": 4.78,
-    "titulo_yt": "El pozo que nadie ha podido vaciar en Oak Island #OakIsland #MoneyPit #Shorts",
+    "interes_wikipedia": 5.23,
+    "titulo_yt": "El pozo del dinero de Oak Island y su maldición #OakIsland #Canada1795 #Shorts",
     "estructura": "segunda_persona",
-    "estilo": "grabado",
-    "duracion": 46.6,
-    "escenas": 9,
+    "estilo": "noche_turquesa",
+    "duracion": 50.5,
+    "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -14508,7 +14508,15 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -14582,6 +14590,48 @@
     ],
     "costo_usd": 0.0,
     "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-16-short-spring-heeled-jack",
+    "fecha": "2026-12-16T00:14:49+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Spring-heeled Jack",
+    "tema_clave": "Spring-heeled Jack",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.6,
+    "titulo_yt": "El atacante que escupía fuego en 1838 | Spring Heeled Jack #SpringHeeledJack #Londres1838 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "carmesi",
+    "duracion": 49.7,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Spring-heeled_Jack",
+      "https://es.wikipedia.org/wiki/Spring_Heeled_Jack"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.5-flash",
