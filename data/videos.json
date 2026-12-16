@@ -14852,5 +14852,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-16-short-kecksburg-ufo-incident",
+    "fecha": "2026-12-16T16:05:30+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Kecksburg UFO incident",
+    "tema_clave": "Kecksburg UFO incident",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.68,
+    "titulo_yt": "El misterio del ovni de Kecksburg en 1965 #Kecksburg1965 #UFOIncident #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 49.0,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Kecksburg_UFO_incident",
+      "https://es.wikipedia.org/wiki/Incidente_ovni_de_Kecksburg"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-16-short-cicada-3301",
+    "fecha": "2026-12-16T16:29:23+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Cicada 3301",
+    "tema_clave": "Cicada 3301",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.36,
+    "titulo_yt": "¿Quién creó el enigma más difícil de internet? | Cicada 3301 #Cicada3301 #LiberPrimus #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 51.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Cicada_3301",
+      "https://es.wikipedia.org/wiki/Cicada_3301"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
