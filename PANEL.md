@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-16 16:29 UTC*
+*Actualizado: 2026-12-16 17:41 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 351 | 36 | 3 | 161 | $0.00 |
+| 53 | 17 080 | 353 | 36 | 3 | 161 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-16 | short | El misterio sin resolver de D. B. Cooper #DBCooper #Vuelo305 #Shorts | error_subida | — |
+| 2026-12-16 | short | Tres secretos reales sobre el Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-16 | short | ¿Quién creó el enigma más difícil de internet? / Cicada 3301 #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
 | 2026-12-16 | short | El misterio del ovni de Kecksburg en 1965 #Kecksburg1965 #UFOIncident #Shorts | error_subida | — |
 | 2026-12-16 | short | El atacante victoriano que escupía fuego / Spring Heeled Jack #SpringHeeledJack #Londres1838 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-14 | short | El misterio de las rocas que caminan solas #SailingStones #DeathValley #Shorts | error_subida | — |
 | 2026-12-14 | short | El misterio del vuelo 19 en el Triángulo de las Bermudas #Vuelo19 #TrianguloDeLasBermudas #Shorts | error_subida | — |
 | 2026-12-14 | short | El aterrador atacante victoriano que saltaba muros #SpringHeeledJack #LondresVictoriano #Shorts | error_subida | — |
-| 2026-12-14 | short | El secreto militar que negaron por décadas #Area51 #GroomLake #Shorts | error_subida | — |
-| 2026-12-14 | short | El enigma sin resolver de Cicada 3301 / ExpedienteUmbral #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-16T17:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-16T17:16 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T16:07 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T15:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T14:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-16T13:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T12:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T12:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-16T11:46 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-16T11:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
