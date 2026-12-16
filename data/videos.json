@@ -14726,5 +14726,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-16-short-pied-piper-of-hamelin",
+    "fecha": "2026-12-16T12:33:32+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Pied Piper of Hamelin",
+    "tema_clave": "Pied Piper of Hamelin",
+    "categoria": "leyendas",
+    "interes_wikipedia": 5.41,
+    "titulo_yt": "El oscuro misterio real del Flautista de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "archivo_antiguo",
+    "duracion": 55.0,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+      "https://es.wikipedia.org/wiki/El_flautista_de_Hamel%C3%ADn"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-16-short-sodder-children-disappearance",
+    "fecha": "2026-12-16T12:47:45+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Sodder children disappearance",
+    "tema_clave": "Sodder children disappearance",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.36,
+    "titulo_yt": "El misterio de los niños Sodder: ¿tragedia o secuestro? #NinosSodder #Fayetteville1945 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "noche_turquesa",
+    "duracion": 54.1,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Sodder_children_disappearance",
+      "https://es.wikipedia.org/wiki/Desaparici%C3%B3n_de_los_ni%C3%B1os_Sodder"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
