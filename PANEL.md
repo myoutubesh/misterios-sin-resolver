@@ -1,15 +1,16 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-16 12:47 UTC*
+*Actualizado: 2026-12-16 13:24 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 348 | 36 | 3 | 161 | $0.00 |
+| 53 | 17 080 | 349 | 36 | 3 | 162 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-16 | short | El enigma indescifrable del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 | 2026-12-16 | short | El misterio de los niños Sodder: ¿tragedia o secuestro? #NinosSodder #Fayetteville1945 #Shorts | error_subida | — |
 | 2026-12-16 | short | El oscuro misterio real del Flautista de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
 | 2026-12-16 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #OceanoAtlantico #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-14 | short | El enigma sin resolver de Cicada 3301 / ExpedienteUmbral #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
 | 2026-12-14 | short | El enigma de las tinajas de Laos #PlainOfJars #Xiangkhouang #Shorts | error_subida | — |
 | 2026-12-13 | short | El misterio insólito del Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
-| 2026-12-13 | short | El misterio de The Hum: el sonido que enloquece #TheHum #TaosHum #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-16T13:17 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-16T13:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T12:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T12:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T11:46 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-16T03:26 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1463 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for th`
 - 2026-12-16T03:19 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1511 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1349 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2026-12-16T00:04 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-15T23:55 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-15T22:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
