@@ -15141,18 +15141,18 @@
   },
   {
     "id": "2026-12-17-short-zodiac-killer",
-    "fecha": "2026-12-17T16:57:39+00:00",
+    "fecha": "2026-12-17T17:30:09+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Zodiac Killer",
     "tema_clave": "Zodiac Killer",
-    "categoria": "curiosidades",
-    "interes_wikipedia": 6.1,
-    "titulo_yt": "El asesino que envió cuatro cartas cifradas #AsesinoDelZodiaco #ZodiacKiller #Shorts",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 5.73,
+    "titulo_yt": "El mensaje cifrado del Asesino del Zodiaco | Caso real #ZodiacKiller #California1969 #Shorts",
     "estructura": "cronologica",
-    "estilo": "archivo_antiguo",
-    "duracion": 47.8,
-    "escenas": 8,
+    "estilo": "grabado",
+    "duracion": 61.2,
+    "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -15164,15 +15164,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
-        "entrada": 0,
-        "salida": 0,
-        "busquedas": 0,
-        "usd": 0.0
-      },
-      {
-        "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -15251,6 +15243,48 @@
     "fuentes": [
       "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
       "https://es.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-17-short-spring-heeled-jack",
+    "fecha": "2026-12-17T17:41:17+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Spring-heeled Jack",
+    "tema_clave": "Spring-heeled Jack",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.85,
+    "titulo_yt": "El aterrador atacante que escupía fuego azul en Londres #SpringHeeledJack #Londres1837 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "luna_fria",
+    "duracion": 49.2,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Spring-heeled_Jack",
+      "https://es.wikipedia.org/wiki/Spring_Heeled_Jack"
     ],
     "costo_usd": 0.0,
     "ia": [
