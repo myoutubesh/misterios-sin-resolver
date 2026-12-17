@@ -1,19 +1,19 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-17 02:05 UTC*
+*Actualizado: 2026-12-17 03:09 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 358 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 358 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-17 | short | El avistamiento real del Holandés Errante / El velero fantasma #HolandesErrante #FlyingDutchman | error_subida | — |
 | 2026-12-17 | short | Los enigmas sin resolver del Asesino del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-17 | short | El extraño zumbido que solo el 2% logra escuchar #ElZumbido #TaosHum #Shorts | error_subida | — |
 | 2026-12-17 | short | La verdad detrás del Triángulo de las Bermudas #TrianguloDeLasBermudas #Flight19 #Shorts | error_subida | — |
-| 2026-12-17 | short | ¿Qué vio el futuro rey de Inglaterra? / El Holandés Errante #HolandesErrante #MarDeAustralia #Shorts | error_subida | — |
 | 2026-12-17 | short | El misterio del Ojo del Sáhara en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
 | 2026-12-16 | short | El misterio sin resolver de D. B. Cooper #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-16 | short | Tres secretos reales sobre el Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-17T02:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-17T02:51 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 81 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aist`
 - 2026-12-17T01:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T01:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T01:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-16T23:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T17:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T17:16 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-16T16:07 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-16T15:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

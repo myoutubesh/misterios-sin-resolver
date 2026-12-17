@@ -15065,17 +15065,17 @@
   },
   {
     "id": "2026-12-17-short-flying-dutchman",
-    "fecha": "2026-12-17T00:18:31+00:00",
+    "fecha": "2026-12-17T03:09:42+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Flying Dutchman",
     "tema_clave": "Flying Dutchman",
     "categoria": "leyendas",
-    "interes_wikipedia": 4.92,
-    "titulo_yt": "¿Qué vio el futuro rey de Inglaterra? | El Holandés Errante #HolandesErrante #MarDeAustralia #Shorts",
-    "estructura": "pregunta",
-    "estilo": "luna_fria",
-    "duracion": 42.3,
+    "interes_wikipedia": 5.29,
+    "titulo_yt": "El avistamiento real del Holandés Errante | El velero fantasma #HolandesErrante #FlyingDutchman",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 55.5,
     "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -15086,14 +15086,6 @@
     ],
     "costo_usd": 0.0,
     "ia": [
-      {
-        "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
-        "entrada": 0,
-        "salida": 0,
-        "busquedas": 0,
-        "usd": 0.0
-      },
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
