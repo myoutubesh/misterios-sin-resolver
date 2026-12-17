@@ -15149,17 +15149,17 @@
   },
   {
     "id": "2026-12-17-short-zodiac-killer",
-    "fecha": "2026-12-17T01:22:08+00:00",
+    "fecha": "2026-12-17T02:05:26+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Zodiac Killer",
     "tema_clave": "Zodiac Killer",
-    "categoria": "curiosidades",
-    "interes_wikipedia": 6.46,
-    "titulo_yt": "Las cartas cifradas del asesino del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts",
-    "estructura": "segunda_persona",
-    "estilo": "carmesi",
-    "duracion": 53.1,
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 5.21,
+    "titulo_yt": "Los enigmas sin resolver del Asesino del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "grabado",
+    "duracion": 50.1,
     "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -15181,6 +15181,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-17-short-the-hum",
+    "fecha": "2026-12-17T01:54:18+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The Hum",
+    "tema_clave": "The Hum",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 4.73,
+    "titulo_yt": "El extraño zumbido que solo el 2% logra escuchar #ElZumbido #TaosHum #Shorts",
+    "estructura": "cronologica",
+    "estilo": "luna_fria",
+    "duracion": 53.1,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/The_Hum",
+      "https://es.wikipedia.org/wiki/El_Zumbido"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,

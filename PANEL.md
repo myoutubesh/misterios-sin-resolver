@@ -1,16 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-17 01:22 UTC*
+*Actualizado: 2026-12-17 02:05 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 357 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 358 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
-| 2026-12-17 | short | Las cartas cifradas del asesino del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
+| 2026-12-17 | short | Los enigmas sin resolver del Asesino del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
+| 2026-12-17 | short | El extraño zumbido que solo el 2% logra escuchar #ElZumbido #TaosHum #Shorts | error_subida | — |
 | 2026-12-17 | short | La verdad detrás del Triángulo de las Bermudas #TrianguloDeLasBermudas #Flight19 #Shorts | error_subida | — |
 | 2026-12-17 | short | ¿Qué vio el futuro rey de Inglaterra? / El Holandés Errante #HolandesErrante #MarDeAustralia #Shorts | error_subida | — |
 | 2026-12-17 | short | El misterio del Ojo del Sáhara en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-14 | short | El misterio sin resolver de D. B. Cooper #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-14 | short | Sobrevivió con una barra de hierro en el cerebro / Phineas Gage #PhineasGage #Vermont1848 #Shorts | error_subida | — |
 | 2026-12-14 | short | El oscuro misterio real del Flautista de Hamelín #Hamelin1284 #FlautistaDeHamelin #Shorts | error_subida | — |
-| 2026-12-14 | short | El mito del Triángulo de las Bermudas explicado / Misterio #TriangulodelasBermudas #Vuelo19 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-17T01:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-17T01:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T01:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T01:02 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T00:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-16T17:16 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T16:07 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T15:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-16T14:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-16T14:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
