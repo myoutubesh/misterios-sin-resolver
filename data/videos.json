@@ -15141,18 +15141,18 @@
   },
   {
     "id": "2026-12-17-short-zodiac-killer",
-    "fecha": "2026-12-17T02:05:26+00:00",
+    "fecha": "2026-12-17T16:57:39+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Zodiac Killer",
     "tema_clave": "Zodiac Killer",
-    "categoria": "casos_sin_resolver",
-    "interes_wikipedia": 5.21,
-    "titulo_yt": "Los enigmas sin resolver del Asesino del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts",
-    "estructura": "tres_detalles",
-    "estilo": "grabado",
-    "duracion": 50.1,
-    "escenas": 9,
+    "categoria": "curiosidades",
+    "interes_wikipedia": 6.1,
+    "titulo_yt": "El asesino que envió cuatro cartas cifradas #AsesinoDelZodiaco #ZodiacKiller #Shorts",
+    "estructura": "cronologica",
+    "estilo": "archivo_antiguo",
+    "duracion": 47.8,
+    "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -15164,7 +15164,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.5-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -15172,7 +15172,15 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.5-flash",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -15215,6 +15223,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-17-short-gobekli-tepe",
+    "fecha": "2026-12-17T16:41:01+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Göbekli Tepe",
+    "tema_clave": "Göbekli Tepe",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.16,
+    "titulo_yt": "Tres detalles inquietantes de Göbekli Tepe #GobekliTepe #Turquia #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "luna_fria",
+    "duracion": 47.7,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+      "https://es.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,

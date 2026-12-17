@@ -1,17 +1,18 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-17 09:07 UTC*
+*Actualizado: 2026-12-17 16:57 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 358 | 36 | 3 | 159 | $0.00 |
+| 53 | 17 080 | 359 | 36 | 3 | 151 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-17 | short | El asesino que envió cuatro cartas cifradas #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
+| 2026-12-17 | short | Tres detalles inquietantes de Göbekli Tepe #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-17 | short | El avistamiento real del Holandés Errante / El velero fantasma #HolandesErrante #FlyingDutchman | error_subida | — |
-| 2026-12-17 | short | Los enigmas sin resolver del Asesino del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-17 | short | El extraño zumbido que solo el 2% logra escuchar #ElZumbido #TaosHum #Shorts | error_subida | — |
 | 2026-12-17 | short | La verdad detrás del Triángulo de las Bermudas #TrianguloDeLasBermudas #Flight19 #Shorts | error_subida | — |
 | 2026-12-17 | short | El misterio del Ojo del Sáhara en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-15 | short | El misterio del Zumbido que pocos pueden escuchar #ElZumbido #TaosHum #Shorts | error_subida | — |
 | 2026-12-14 | short | El misterio sin resolver de D. B. Cooper #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-14 | short | Sobrevivió con una barra de hierro en el cerebro / Phineas Gage #PhineasGage #Vermont1848 #Shorts | error_subida | — |
-| 2026-12-14 | short | El oscuro misterio real del Flautista de Hamelín #Hamelin1284 #FlautistaDeHamelin #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-17T16:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-17T16:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T09:02 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1424 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1107 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2026-12-17T08:50 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 34 escenas (esperaba 55-130) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 34 escenas (esperaba 55-130) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 charac`
 - 2026-12-17T02:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-17T01:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T01:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T01:02 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-17T00:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-16T23:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
