@@ -15020,5 +15020,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-17-short-richat-structure",
+    "fecha": "2026-12-17T00:07:03+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Richat Structure",
+    "tema_clave": "Richat Structure",
+    "categoria": "lugares",
+    "interes_wikipedia": 5.35,
+    "titulo_yt": "El misterio del Ojo del Sáhara en Mauritania #EstructuraDeRichat #OjoDelSahara #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "carmesi",
+    "duracion": 62.5,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Richat_Structure",
+      "https://es.wikipedia.org/wiki/Estructura_de_Richat"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-17-short-flying-dutchman",
+    "fecha": "2026-12-17T00:18:31+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Flying Dutchman",
+    "tema_clave": "Flying Dutchman",
+    "categoria": "leyendas",
+    "interes_wikipedia": 4.92,
+    "titulo_yt": "¿Qué vio el futuro rey de Inglaterra? | El Holandés Errante #HolandesErrante #MarDeAustralia #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 42.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Flying_Dutchman",
+      "https://es.wikipedia.org/wiki/El_holand%C3%A9s_errante_(leyenda)"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
