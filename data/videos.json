@@ -15099,18 +15099,18 @@
   },
   {
     "id": "2026-12-17-short-bermuda-triangle",
-    "fecha": "2026-12-17T01:11:08+00:00",
+    "fecha": "2026-12-17T18:14:14+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Bermuda Triangle",
     "tema_clave": "Bermuda Triangle",
     "categoria": "desapariciones",
-    "interes_wikipedia": 5.82,
-    "titulo_yt": "La verdad detrás del Triángulo de las Bermudas #TrianguloDeLasBermudas #Flight19 #Shorts",
+    "interes_wikipedia": 5.91,
+    "titulo_yt": "Tres detalles inquietantes del Triángulo de las Bermudas #TrianguloDeLasBermudas #Vuelo19 #Shorts",
     "estructura": "tres_detalles",
-    "estilo": "grabado",
-    "duracion": 42.2,
-    "escenas": 6,
+    "estilo": "carmesi",
+    "duracion": 52.4,
+    "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -15299,6 +15299,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-17-short-somerton-man",
+    "fecha": "2026-12-17T18:29:35+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Somerton Man",
+    "tema_clave": "Somerton Man",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.04,
+    "titulo_yt": "El caso del Hombre de Somerton y su mensaje cifrado #HombreDeSomerton #TamamShud #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "grabado",
+    "duracion": 45.4,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Somerton_Man",
+      "https://es.wikipedia.org/wiki/Caso_Tamam_Shud"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
