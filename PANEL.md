@@ -1,21 +1,22 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-17 20:01 UTC*
+*Actualizado: 2026-12-17 21:04 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 364 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 365 | 36 | 3 | 156 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-17 | short | El monstruo que escupía fuego en Londres #SpringHeeledJack #Londres1838 #Shorts | error_subida | — |
+| 2026-12-17 | short | El misterio de los niños Sodder: ¿desaparecidos o calcinados? #NinosSodder #Sodder1945 #Shorts | error_subida | — |
 | 2026-12-17 | short | El misterio sin resolver de D. B. Cooper #DBCooper #Washington1971 #Shorts | error_subida | — |
 | 2026-12-17 | short | El pollo decapitado que sobrevivió 18 meses #MikeTheHeadlessChicken #FruitaColorado #Shorts | error_subida | — |
 | 2026-12-17 | short | El oscuro misterio del Flautista de Hamelín #FlautistaDeHamelin #Hameln1284 #Shorts | error_subida | — |
 | 2026-12-17 | short | El mito real tras el Triángulo de las Bermudas #BermudaTriangle #Vuelo19 #Shorts | error_subida | — |
 | 2026-12-17 | short | El caso del Hombre de Somerton y su mensaje cifrado #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
-| 2026-12-17 | short | El aterrador atacante que escupía fuego azul en Londres #SpringHeeledJack #Londres1837 #Shorts | error_subida | — |
 | 2026-12-17 | short | El mensaje cifrado del Asesino del Zodiaco / Caso real #ZodiacKiller #California1969 #Shorts | error_subida | — |
 | 2026-12-17 | short | Tres detalles inquietantes de Göbekli Tepe #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-17 | short | El avistamiento real del Holandés Errante / El velero fantasma #HolandesErrante #FlyingDutchman | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-15 | short | El secreto de la isla abandonada en Japón: Hashima #IslaHashima #Gunkanjima #Shorts | error_subida | — |
 | 2026-12-15 | short | ¿Quién construyó Teotihuacán? El misterio del origen #Teotihuacan #Mexico #Shorts | error_subida | — |
 | 2026-12-15 | short | ¿Quién era el asesino del Zodiaco? #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
-| 2026-12-15 | short | La lealtad de Hachiko: diez años de espera #Hachiko #EstacionShibuya #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-17T20:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-17T20:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T19:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T19:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T18:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-17T17:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T17:32 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T17:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-17T17:11 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-17T16:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

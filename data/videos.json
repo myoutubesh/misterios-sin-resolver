@@ -15267,18 +15267,18 @@
   },
   {
     "id": "2026-12-17-short-spring-heeled-jack",
-    "fecha": "2026-12-17T17:41:17+00:00",
+    "fecha": "2026-12-17T21:04:46+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Spring-heeled Jack",
     "tema_clave": "Spring-heeled Jack",
     "categoria": "paranormal",
-    "interes_wikipedia": 4.85,
-    "titulo_yt": "El aterrador atacante que escupía fuego azul en Londres #SpringHeeledJack #Londres1837 #Shorts",
-    "estructura": "cronologica",
-    "estilo": "luna_fria",
-    "duracion": 49.2,
-    "escenas": 7,
+    "interes_wikipedia": 5.07,
+    "titulo_yt": "El monstruo que escupía fuego en Londres #SpringHeeledJack #Londres1838 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "carmesi",
+    "duracion": 46.7,
+    "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -15298,7 +15298,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.7-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -15467,6 +15467,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-17-short-sodder-children-disappearance",
+    "fecha": "2026-12-17T20:55:19+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Sodder children disappearance",
+    "tema_clave": "Sodder children disappearance",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.15,
+    "titulo_yt": "El misterio de los niños Sodder: ¿desaparecidos o calcinados? #NinosSodder #Sodder1945 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "carmesi",
+    "duracion": 50.7,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Sodder_children_disappearance",
+      "https://es.wikipedia.org/wiki/Desaparici%C3%B3n_de_los_ni%C3%B1os_Sodder"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
