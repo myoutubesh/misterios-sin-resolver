@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-18 18:44 UTC*
+*Actualizado: 2026-12-18 20:05 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 377 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 379 | 36 | 3 | 155 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-18 | short | El enigma milenario de Göbekli Tepe #GobekliTepe #Turquia #Shorts | error_subida | — |
+| 2026-12-18 | short | La verdadera historia de Hachikō / El perro que esperó 10 años #Hachiko #Shibuya1925 #Shorts | error_subida | — |
 | 2026-12-18 | short | El secuestrador que saltó de un avión hacia la nada #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-18 | short | La computadora analógica de 2000 años / Anticitera #MecanismoDeAnticitera #GreciaAntigua #Shorts | error_subida | — |
 | 2026-12-18 | short | El misterio del Asesino del Zodiaco y sus criptogramas #ZodiacKiller #SanFrancisco1969 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-16 | short | Tres secretos reales sobre el Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-16 | short | ¿Quién creó el enigma más difícil de internet? / Cicada 3301 #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
 | 2026-12-16 | short | El misterio del ovni de Kecksburg en 1965 #Kecksburg1965 #UFOIncident #Shorts | error_subida | — |
-| 2026-12-16 | short | El atacante victoriano que escupía fuego / Spring Heeled Jack #SpringHeeledJack #Londres1838 #Shorts | error_subida | — |
-| 2026-12-16 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-18T19:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-18T19:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T18:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T18:23 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 81 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 87 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 char`
 - 2026-12-18T17:55 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-18T16:55 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T16:51 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T08:55 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1219 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1316 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
-- 2026-12-18T08:44 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1411 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1227 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
-- 2026-12-18T02:01 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
