@@ -16154,5 +16154,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-18-short-toynbee-tiles",
+    "fecha": "2026-12-18T22:07:26+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Toynbee tiles",
+    "tema_clave": "Toynbee tiles",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 4.72,
+    "titulo_yt": "El misterio de las placas de Toynbee incrustadas en el asfalto #ToynbeeTiles #Filadelfia1983 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "noche_turquesa",
+    "duracion": 51.0,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Toynbee_tiles",
+      "https://es.wikipedia.org/wiki/Placas_de_Toynbee"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
