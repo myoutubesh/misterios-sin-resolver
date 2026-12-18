@@ -15650,5 +15650,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-18-short-bloody-mary-folklore",
+    "fecha": "2026-12-18T01:59:47+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Bloody Mary (folklore)",
+    "tema_clave": "Bloody Mary (folklore)",
+    "categoria": "leyendas",
+    "interes_wikipedia": 5.41,
+    "titulo_yt": "El ritual de Bloody Mary: Leyenda del espejo #BloodyMary #LeyendaBloodyMary #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 51.8,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)",
+      "https://es.wikipedia.org/wiki/Ver%C3%B3nica_(leyenda_urbana)"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-18-short-sailing-stones",
+    "fecha": "2026-12-18T02:16:38+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Sailing stones",
+    "tema_clave": "Sailing stones",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 4.43,
+    "titulo_yt": "El enigma de las rocas que avanzan solas #SailingStones #DeathValley #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "noche_turquesa",
+    "duracion": 45.5,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Sailing_stones",
+      "https://es.wikipedia.org/wiki/Piedras_deslizantes"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
