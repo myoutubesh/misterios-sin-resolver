@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-18 20:05 UTC*
+*Actualizado: 2026-12-18 21:21 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 379 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 380 | 36 | 3 | 155 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-18 | short | La extraña epidemia de baile de 1518 / Plaga de Estrasburgo #PlagaDeBaile1518 #Estrasburgo #Shorts | error_subida | — |
+| 2026-12-18 | short | El misterio de Brandon Swanson / Silencio en la llamada #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
 | 2026-12-18 | short | El enigma milenario de Göbekli Tepe #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-18 | short | La verdadera historia de Hachikō / El perro que esperó 10 años #Hachiko #Shibuya1925 #Shorts | error_subida | — |
 | 2026-12-18 | short | El secuestrador que saltó de un avión hacia la nada #DBCooper #Vuelo305 #Shorts | error_subida | — |
@@ -17,7 +19,6 @@
 | 2026-12-18 | short | El misterio del Asesino del Zodiaco y sus criptogramas #ZodiacKiller #SanFrancisco1969 #Shorts | error_subida | — |
 | 2026-12-18 | short | El misterio del Ojo del Sáhara en Mauritania #EstructuraDeRichat #Mauritania #Shorts | error_subida | — |
 | 2026-12-18 | short | El extraño ser de Varginha que aterrorizó a Brasil #IncidenteVarginha #Brasil1996 #Shorts | error_subida | — |
-| 2026-12-18 | short | La misteriosa plaga del baile de 1518 #PlagaDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
 | 2026-12-18 | short | El desastre oculto en las entrañas del aeropuerto de Denver #AeropuertoDenver #Denver1995 #Shorts | error_subida | — |
 | 2026-12-18 | short | El enigma de las rocas que avanzan solas #SailingStones #DeathValley #Shorts | error_subida | — |
 | 2026-12-18 | short | El ritual de Bloody Mary: Leyenda del espejo #BloodyMary #LeyendaBloodyMary #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-16 | short | El misterio sin resolver de D. B. Cooper #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-16 | short | Tres secretos reales sobre el Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-16 | short | ¿Quién creó el enigma más difícil de internet? / Cicada 3301 #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
-| 2026-12-16 | short | El misterio del ovni de Kecksburg en 1965 #Kecksburg1965 #UFOIncident #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-18T21:03 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-18T20:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T19:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T19:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T18:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-18T17:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T17:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T16:55 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-18T16:51 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-18T08:55 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1219 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1316 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
