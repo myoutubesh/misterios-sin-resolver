@@ -1,15 +1,16 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-17 23:34 UTC*
+*Actualizado: 2026-12-18 00:42 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 367 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 368 | 36 | 3 | 159 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-18 | short | El misterio de Cicada 3301 / El enigma de internet #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
 | 2026-12-17 | short | El misterio de Gunkanjima, la isla fantasma / Hashima #HashimaIsland #Gunkanjima #Shorts | error_subida | — |
 | 2026-12-17 | short | El misterio de las piedras que se mueven solas / Racetrack #RacetrackPlaya #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-17 | short | El misterio de Göbekli Tepe / ExpedienteUmbral #GobekliTepe #Turquia #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-15 | short | Tres detalles inquietantes de la Colonia de Roanoke / Misterio #Roanoke #ColoniaPerdida #Shorts | error_subida | — |
 | 2026-12-15 | short | D.B. Cooper: 3 detalles inquietantes de su escape #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-15 | short | La verdad detrás del Triángulo de las Bermudas #TrianguloDeLasBermudas #Vuelo19 #Shorts | error_subida | — |
-| 2026-12-15 | short | El secreto de la isla abandonada en Japón: Hashima #IslaHashima #Gunkanjima #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-18T00:41 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
+- 2026-12-18T00:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T23:23 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T23:03 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T22:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-17T20:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T19:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T19:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-17T18:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-17T18:38 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
