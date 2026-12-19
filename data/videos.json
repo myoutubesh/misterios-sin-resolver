@@ -16280,5 +16280,39 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-19-short-hachiko",
+    "fecha": "2026-12-19T01:51:03+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hachikō",
+    "tema_clave": "Hachikō",
+    "categoria": "historias",
+    "interes_wikipedia": 5.7,
+    "titulo_yt": "El enigma detrás de los diez años de Hachikō #Hachiko #EstacionShibuya #Shorts",
+    "estructura": "pregunta",
+    "estilo": "grabado",
+    "duracion": 45.7,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hachik%C5%8D",
+      "https://es.wikipedia.org/wiki/Hachik%C5%8D"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
