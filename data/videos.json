@@ -16314,5 +16314,97 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-19-short-teotihuacan",
+    "fecha": "2026-12-19T15:40:29+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Teotihuacan",
+    "tema_clave": "Teotihuacan",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.9,
+    "titulo_yt": "El misterio de quién construyó Teotihuacan #Teotihuacan #PiramidedelSol #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 48.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Teotihuacan",
+      "https://es.wikipedia.org/wiki/Teotihuac%C3%A1n"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-19-short-bloody-mary-folklore",
+    "fecha": "2026-12-19T15:53:12+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Bloody Mary (folklore)",
+    "tema_clave": "Bloody Mary (folklore)",
+    "categoria": "leyendas",
+    "interes_wikipedia": 4.53,
+    "titulo_yt": "El oscuro origen de Bloody Mary frente al espejo #BloodyMary #MariaLaSangrienta #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 44.2,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)",
+      "https://es.wikipedia.org/wiki/Ver%C3%B3nica_(leyenda_urbana)"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
