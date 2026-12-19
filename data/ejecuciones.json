@@ -1,25 +1,5 @@
 [
   {
-    "id": "20261127-143704-short",
-    "tipo": "short",
-    "inicio": "2026-11-27T14:37:04+00:00",
-    "estado": "error",
-    "tema": "Teotihuacan",
-    "fin": "2026-11-27T14:50:34+00:00",
-    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})\n"
-  },
-  {
-    "id": "20261127-145234-short",
-    "tipo": "short",
-    "inicio": "2026-11-27T14:52:34+00:00",
-    "estado": "error",
-    "tema": "Spring-heeled Jack",
-    "fin": "2026-11-27T15:07:06+00:00",
-    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})\n"
-  },
-  {
     "id": "20261127-160951-short",
     "tipo": "short",
     "inicio": "2026-11-27T16:09:51+00:00",
@@ -4974,6 +4954,26 @@
     "estado": "error",
     "tema": "Area 51",
     "fin": "2026-12-19T19:34:17+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261219-195733-short",
+    "tipo": "short",
+    "inicio": "2026-12-19T19:57:33+00:00",
+    "estado": "error",
+    "tema": "Naga fireball",
+    "fin": "2026-12-19T20:07:03+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261219-200903-short",
+    "tipo": "short",
+    "inicio": "2026-12-19T20:09:03+00:00",
+    "estado": "error",
+    "tema": "Bermuda Triangle",
+    "fin": "2026-12-19T20:19:44+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }

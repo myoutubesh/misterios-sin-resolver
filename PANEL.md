@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-19 19:34 UTC*
+*Actualizado: 2026-12-19 20:19 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 391 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 393 | 36 | 3 | 155 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-19 | short | El misterio del Triángulo de las Bermudas #TrianguloBermudas #Vuelo19 #Shorts | error_subida | — |
+| 2026-12-19 | short | El misterio de las bolas de fuego del río Mekong #NagaFireballs #RioMekong #Shorts | error_subida | — |
 | 2026-12-19 | short | El misterio del Área 51 en Nevada #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-19 | short | 3 datos perturbadores sobre la espera de Hachiko #Hachiko #Shibuya1925 #Shorts | error_subida | — |
 | 2026-12-19 | short | ¿Quién erigió el templo más antiguo antes de la agricultura? #GobekliTepe #Turquia #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-17 | short | El misterio de las piedras que se mueven solas / Racetrack #RacetrackPlaya #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-17 | short | El misterio de Göbekli Tepe / ExpedienteUmbral #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-17 | short | El misterio sin resolver del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
-| 2026-12-17 | short | El monstruo que escupía fuego en Londres #SpringHeeledJack #Londres1838 #Shorts | error_subida | — |
-| 2026-12-17 | short | El misterio de los niños Sodder: ¿desaparecidos o calcinados? #NinosSodder #Sodder1945 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-19T20:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-19T19:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T19:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T19:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T18:04 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-19T16:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T16:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T16:02 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-19T15:53 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-19T08:44 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1550 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1297 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`

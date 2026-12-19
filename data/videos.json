@@ -16624,5 +16624,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-19-short-naga-fireball",
+    "fecha": "2026-12-19T20:07:03+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Naga fireball",
+    "tema_clave": "Naga fireball",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 4.36,
+    "titulo_yt": "El misterio de las bolas de fuego del río Mekong #NagaFireballs #RioMekong #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 50.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Naga_fireball",
+      "https://es.wikipedia.org/wiki/Bola_de_fuego_de_Naga"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-19-short-bermuda-triangle",
+    "fecha": "2026-12-19T20:19:44+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Bermuda Triangle",
+    "tema_clave": "Bermuda Triangle",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 6.0,
+    "titulo_yt": "El misterio del Triángulo de las Bermudas #TrianguloBermudas #Vuelo19 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "grabado",
+    "duracion": 64.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+      "https://es.wikipedia.org/wiki/Tri%C3%A1ngulo_de_las_Bermudas"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
