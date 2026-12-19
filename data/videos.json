@@ -16199,18 +16199,18 @@
   },
   {
     "id": "2026-12-19-short-zodiac-killer",
-    "fecha": "2026-12-19T00:33:49+00:00",
+    "fecha": "2026-12-19T16:16:21+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Zodiac Killer",
     "tema_clave": "Zodiac Killer",
     "categoria": "casos_sin_resolver",
-    "interes_wikipedia": 5.47,
-    "titulo_yt": "El misterio de las cartas del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts",
-    "estructura": "pregunta",
-    "estilo": "luna_fria",
-    "duracion": 42.9,
-    "escenas": 7,
+    "interes_wikipedia": 5.73,
+    "titulo_yt": "El misterio sin resolver del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "grabado",
+    "duracion": 47.9,
+    "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -16220,6 +16220,14 @@
     ],
     "costo_usd": 0.0,
     "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.8-flash",
@@ -16399,6 +16407,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-19-short-paul-is-dead",
+    "fecha": "2026-12-19T16:27:26+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Paul is dead",
+    "tema_clave": "Paul is dead",
+    "categoria": "conspiraciones",
+    "interes_wikipedia": 5.54,
+    "titulo_yt": "Tres detalles inquietantes de la muerte de Paul McCartney #PaulIsDead #Beatles1966 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "archivo_antiguo",
+    "duracion": 47.5,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Paul_is_dead",
+      "https://es.wikipedia.org/wiki/Paul_est%C3%A1_muerto"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
