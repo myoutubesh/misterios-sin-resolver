@@ -16291,18 +16291,18 @@
   },
   {
     "id": "2026-12-19-short-hachiko",
-    "fecha": "2026-12-19T01:51:03+00:00",
+    "fecha": "2026-12-19T19:18:22+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Hachikō",
     "tema_clave": "Hachikō",
     "categoria": "historias",
-    "interes_wikipedia": 5.7,
-    "titulo_yt": "El enigma detrás de los diez años de Hachikō #Hachiko #EstacionShibuya #Shorts",
-    "estructura": "pregunta",
-    "estilo": "grabado",
-    "duracion": 45.7,
-    "escenas": 8,
+    "interes_wikipedia": 5.84,
+    "titulo_yt": "3 datos perturbadores sobre la espera de Hachiko #Hachiko #Shibuya1925 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "noche_turquesa",
+    "duracion": 42.9,
+    "escenas": 7,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -16314,7 +16314,15 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.7-flash",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -16559,6 +16567,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-19-short-area-51",
+    "fecha": "2026-12-19T19:34:16+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Area 51",
+    "tema_clave": "Area 51",
+    "categoria": "conspiraciones",
+    "interes_wikipedia": 5.82,
+    "titulo_yt": "El misterio del Área 51 en Nevada #Area51 #GroomLake #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "noche_turquesa",
+    "duracion": 46.9,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Area_51",
+      "https://es.wikipedia.org/wiki/%C3%81rea_51"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
