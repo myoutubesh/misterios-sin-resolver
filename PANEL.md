@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-19 21:27 UTC*
+*Actualizado: 2026-12-19 22:53 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 395 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 397 | 36 | 3 | 155 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-19 | short | El hombre que saltó de un avión con un botín / D. B. Cooper #DBCooper #Washington1971 #Shorts | error_subida | — |
+| 2026-12-19 | short | El enigma de las luces de Brown Mountain #BrownMountain #CarolinaDelNorte #Shorts | error_subida | — |
 | 2026-12-19 | short | El misterio del pozo de Oak Island #OakIsland #MoneyPit #Shorts | error_subida | — |
 | 2026-12-19 | short | El misterio del barco fantasma más temido #HolandesErrante #FlyingDutchman #Shorts | error_subida | — |
 | 2026-12-19 | short | El misterio del Triángulo de las Bermudas #TrianguloBermudas #Vuelo19 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-18 | short | El enigma de las rocas que avanzan solas #SailingStones #DeathValley #Shorts | error_subida | — |
 | 2026-12-18 | short | El ritual de Bloody Mary: Leyenda del espejo #BloodyMary #LeyendaBloodyMary #Shorts | error_subida | — |
 | 2026-12-18 | short | El misterio de Cicada 3301 / El enigma de internet #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
-| 2026-12-17 | short | El misterio de Gunkanjima, la isla fantasma / Hashima #HashimaIsland #Gunkanjima #Shorts | error_subida | — |
-| 2026-12-17 | short | El misterio de las piedras que se mueven solas / Racetrack #RacetrackPlaya #ValleDeLaMuerte #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-19T22:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-19T22:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T21:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T21:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T20:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-19T19:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T18:04 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T17:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-19T17:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-19T16:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
