@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-20 17:38 UTC*
+*Actualizado: 2026-12-20 18:19 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 406 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 407 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-20 | short | El misterio de The Hum: el zumbido constante #TheHum #TaosHum #Shorts | error_subida | — |
+| 2026-12-20 | short | El ritual del espejo que aterrorizó a todos / Bloody Mary #BloodyMary #MaryWorth #Shorts | error_subida | — |
 | 2026-12-20 | short | El misterio de la colonia perdida de Roanoke #IslaRoanoke #CarolinaDelNorte #Shorts | error_subida | — |
 | 2026-12-20 | short | El enigma de Cicada 3301 / ExpedienteUmbral #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
 | 2026-12-20 | short | El enigma del Mary Celeste: hallado a la deriva #MaryCeleste #Azores1872 #Shorts | error_subida | — |
@@ -17,7 +19,6 @@
 | 2026-12-20 | short | ¿Qué oculta realmente el Área 51? #Area51 #Nevada1955 #Shorts | error_subida | — |
 | 2026-12-20 | short | La chica que cayó de 3000 metros y sobrevivió #JulianeKoepcke #LANSA508 #Shorts | error_subida | — |
 | 2026-12-20 | short | El oscuro origen del Flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
-| 2026-12-20 | short | El misterioso zumbido que solo el 2% puede oír / The Hum #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-20 | short | El mito del Triángulo de las Bermudas / Caso real #TriangulodelasBermudas #BermudaTriangle #Shorts | error_subida | — |
 | 2026-12-19 | short | El hombre que saltó de un avión con un botín / D. B. Cooper #DBCooper #Washington1971 #Shorts | error_subida | — |
 | 2026-12-19 | short | El enigma de las luces de Brown Mountain #BrownMountain #CarolinaDelNorte #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-18 | short | La extraña epidemia de baile de 1518 / Plaga de Estrasburgo #PlagaDeBaile1518 #Estrasburgo #Shorts | error_subida | — |
 | 2026-12-18 | short | El misterio de Brandon Swanson / Silencio en la llamada #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
 | 2026-12-18 | short | El enigma milenario de Göbekli Tepe #GobekliTepe #Turquia #Shorts | error_subida | — |
-| 2026-12-18 | short | La verdadera historia de Hachikō / El perro que esperó 10 años #Hachiko #Shibuya1925 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-20T18:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-20T17:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T17:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T17:16 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T16:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-20T15:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T15:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T08:54 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1322 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1367 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
-- 2026-12-20T08:43 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1232 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1193 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
-- 2026-12-20T01:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
