@@ -17294,5 +17294,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-20-short-somerton-man",
+    "fecha": "2026-12-20T19:24:20+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Somerton Man",
+    "tema_clave": "Somerton Man",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.32,
+    "titulo_yt": "El misterio de Tamam Shud: El hombre de Somerton #SomertonMan #TamamShud #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "carmesi",
+    "duracion": 47.7,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Somerton_Man",
+      "https://es.wikipedia.org/wiki/Caso_Tamam_Shud"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

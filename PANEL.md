@@ -1,15 +1,16 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-20 18:19 UTC*
+*Actualizado: 2026-12-20 19:33 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 407 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 408 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-20 | short | El misterio de Tamam Shud: El hombre de Somerton #SomertonMan #TamamShud #Shorts | error_subida | — |
 | 2026-12-20 | short | El misterio de The Hum: el zumbido constante #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-20 | short | El ritual del espejo que aterrorizó a todos / Bloody Mary #BloodyMary #MaryWorth #Shorts | error_subida | — |
 | 2026-12-20 | short | El misterio de la colonia perdida de Roanoke #IslaRoanoke #CarolinaDelNorte #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-18 | short | El misterio de las placas de Toynbee incrustadas en el asfalto #ToynbeeTiles #Filadelfia1983 #Shorts | error_subida | — |
 | 2026-12-18 | short | La extraña epidemia de baile de 1518 / Plaga de Estrasburgo #PlagaDeBaile1518 #Estrasburgo #Shorts | error_subida | — |
 | 2026-12-18 | short | El misterio de Brandon Swanson / Silencio en la llamada #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
-| 2026-12-18 | short | El enigma milenario de Göbekli Tepe #GobekliTepe #Turquia #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-20T19:26 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
+- 2026-12-20T19:17 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T18:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T17:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T17:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-20T16:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T16:03 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T15:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-20T15:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-20T08:54 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1322 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1367 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
