@@ -17336,5 +17336,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-20-short-rongorongo",
+    "fecha": "2026-12-20T20:23:26+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rongorongo",
+    "tema_clave": "Rongorongo",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 4.71,
+    "titulo_yt": "El misterio sin descifrar de Rongorongo #Rongorongo #IslaDePascua #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "archivo_antiguo",
+    "duracion": 48.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Rongorongo",
+      "https://es.wikipedia.org/wiki/Rongo_rongo"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
