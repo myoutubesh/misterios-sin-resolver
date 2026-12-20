@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-20 16:03 UTC*
+*Actualizado: 2026-12-20 16:44 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 402 | 36 | 3 | 151 | $0.00 |
+| 53 | 17 080 | 404 | 36 | 3 | 151 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-20 | short | El enigma del Mary Celeste: hallado a la deriva #MaryCeleste #Azores1872 #Shorts | error_subida | — |
+| 2026-12-20 | short | El piloto que desapareció tras ver un ovni / Caso Valentich #FrederickValentich #Australia1978 | error_subida | — |
 | 2026-12-20 | short | ¿Qué oculta realmente el Área 51? #Area51 #Nevada1955 #Shorts | error_subida | — |
 | 2026-12-20 | short | La chica que cayó de 3000 metros y sobrevivió #JulianeKoepcke #LANSA508 #Shorts | error_subida | — |
 | 2026-12-20 | short | El oscuro origen del Flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-18 | short | La verdadera historia de Hachikō / El perro que esperó 10 años #Hachiko #Shibuya1925 #Shorts | error_subida | — |
 | 2026-12-18 | short | El secuestrador que saltó de un avión hacia la nada #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-18 | short | La computadora analógica de 2000 años / Anticitera #MecanismoDeAnticitera #GreciaAntigua #Shorts | error_subida | — |
-| 2026-12-18 | short | El misterio del Asesino del Zodiaco y sus criptogramas #ZodiacKiller #SanFrancisco1969 #Shorts | error_subida | — |
-| 2026-12-18 | short | El misterio del Ojo del Sáhara en Mauritania #EstructuraDeRichat #Mauritania #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-20T16:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-20T16:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T16:03 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T15:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T15:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-20T01:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T01:28 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-20T00:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-19T23:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-19T22:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
