@@ -17705,5 +17705,39 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-21-short-denver-international-airport",
+    "fecha": "2026-12-21T20:38:26+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Denver International Airport",
+    "tema_clave": "Denver International Airport",
+    "categoria": "conspiraciones",
+    "interes_wikipedia": 5.29,
+    "titulo_yt": "El misterio de los túneles del aeropuerto de Denver #AeropuertoDenver #DenverAirport #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 52.8,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Denver_International_Airport",
+      "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Denver"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
