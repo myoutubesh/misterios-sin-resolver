@@ -17629,5 +17629,81 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-21-short-zodiac-killer",
+    "fecha": "2026-12-21T19:56:43+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Zodiac Killer",
+    "tema_clave": "Zodiac Killer",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 6.14,
+    "titulo_yt": "El misterio de los mensajes cifrados del Asesino del Zodiaco #ZodiacKiller #California1969 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "luna_fria",
+    "duracion": 42.2,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Zodiac_Killer",
+      "https://es.wikipedia.org/wiki/Asesino_del_Zodiaco"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-21-short-antikythera-mechanism",
+    "fecha": "2026-12-21T20:12:45+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Antikythera mechanism",
+    "tema_clave": "Antikythera mechanism",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.81,
+    "titulo_yt": "El misterio del mecanismo de Anticitera | Computadora griega #Anticitera #GreciaAntigua #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "luna_fria",
+    "duracion": 49.9,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "https://es.wikipedia.org/wiki/Mecanismo_de_Anticitera"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-21 10:05 UTC*
+*Actualizado: 2026-12-21 20:12 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 415 | 36 | 3 | 157 | $0.00 |
+| 53 | 17 080 | 417 | 36 | 3 | 144 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-21 | short | El misterio del mecanismo de Anticitera / Computadora griega #Anticitera #GreciaAntigua #Shorts | error_subida | — |
+| 2026-12-21 | short | El misterio de los mensajes cifrados del Asesino del Zodiaco #ZodiacKiller #California1969 #Shorts | error_subida | — |
 | 2026-12-21 | short | Tres detalles inquietantes del misterioso secuestro de D. B. Cooper #DBCooper #Washington1971 | error_subida | — |
 | 2026-12-21 | short | El misterio de las luces de Brown Mountain / Carolina del Norte #BrownMountain #CarolinaDelNorte | error_subida | — |
 | 2026-12-20 | short | El misterio de las luces de Rendlesham Forest #RendleshamForest #Suffolk1980 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-19 | short | 3 datos perturbadores sobre la espera de Hachiko #Hachiko #Shibuya1925 #Shorts | error_subida | — |
 | 2026-12-19 | short | ¿Quién erigió el templo más antiguo antes de la agricultura? #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-19 | short | El inquietante enigma de la caída de Teotihuacan #Teotihuacan #PiramidedelSol #Shorts | error_subida | — |
-| 2026-12-19 | short | El enigma del Ojo del Sahara en Mauritania #EstructuraDeRichat #Mauritania #Shorts | error_subida | — |
-| 2026-12-19 | short | El misterio de los 19 minutos de Maura Murray #MauraMurray #NuevoHampshire #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-21T19:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-21T19:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-21T09:52 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1651 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILAB`
 - 2026-12-21T09:37 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1623 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1623 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2026-12-21T01:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-21T00:23 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-20T22:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T22:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-20T21:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-20T21:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
