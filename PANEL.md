@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-21 00:27 UTC*
+*Actualizado: 2026-12-21 01:52 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 413 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 415 | 36 | 3 | 157 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-21 | short | Tres detalles inquietantes del misterioso secuestro de D. B. Cooper #DBCooper #Washington1971 | error_subida | — |
+| 2026-12-21 | short | El misterio de las luces de Brown Mountain / Carolina del Norte #BrownMountain #CarolinaDelNorte | error_subida | — |
 | 2026-12-20 | short | El misterio de las luces de Rendlesham Forest #RendleshamForest #Suffolk1980 #Shorts | error_subida | — |
 | 2026-12-20 | short | El misterio del escritor que desapareció en México #AmbroseBierce #Mexico1913 #Shorts | error_subida | — |
 | 2026-12-20 | short | El asesino del Zodiaco y sus cartas sin descifrar #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-19 | short | El inquietante enigma de la caída de Teotihuacan #Teotihuacan #PiramidedelSol #Shorts | error_subida | — |
 | 2026-12-19 | short | El enigma del Ojo del Sahara en Mauritania #EstructuraDeRichat #Mauritania #Shorts | error_subida | — |
 | 2026-12-19 | short | El misterio de los 19 minutos de Maura Murray #MauraMurray #NuevoHampshire #Shorts | error_subida | — |
-| 2026-12-19 | short | Tres detalles inquietantes de la muerte de Paul McCartney #PaulIsDead #Beatles1966 #Shorts | error_subida | — |
-| 2026-12-19 | short | El misterio sin resolver del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-21T01:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-21T01:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-21T00:26 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-21T00:23 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-20T22:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-20T21:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T20:25 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-20T20:28:5 | gemini: None | pollinations: Po`
 - 2026-12-20T20:17 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-20T19:26 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-12-20T19:17 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
