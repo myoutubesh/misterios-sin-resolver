@@ -17739,5 +17739,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-21-short-el-silbon",
+    "fecha": "2026-12-21T21:08:23+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "El Silbón",
+    "tema_clave": "El Silbón",
+    "categoria": "leyendas",
+    "interes_wikipedia": 5.28,
+    "titulo_yt": "El aterrador silbido que anuncia tu destino #ElSilbon #Guanarito #Shorts",
+    "estructura": "pregunta",
+    "estilo": "grabado",
+    "duracion": 44.8,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/El_Silb%C3%B3n",
+      "https://es.wikipedia.org/wiki/El_Silb%C3%B3n"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
