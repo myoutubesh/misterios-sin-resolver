@@ -17590,19 +17590,19 @@
   },
   {
     "id": "2026-12-21-short-d-b-cooper",
-    "fecha": "2026-12-21T01:52:41+00:00",
+    "fecha": "2026-12-21T22:58:33+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "D. B. Cooper",
     "tema_clave": "D. B. Cooper",
     "categoria": "casos_sin_resolver",
-    "interes_wikipedia": 6.05,
-    "titulo_yt": "Tres detalles inquietantes del misterioso secuestro de D. B. Cooper #DBCooper #Washington1971",
+    "interes_wikipedia": 5.63,
+    "titulo_yt": "D.B. Cooper: 3 detalles perturbadores del salto #DBCooper #Vuelo305 #Shorts",
     "estructura": "tres_detalles",
-    "estilo": "grabado",
-    "duracion": 52.6,
-    "escenas": 8,
-    "clips_reales": 2,
+    "estilo": "noche_turquesa",
+    "duracion": 57.7,
+    "escenas": 11,
+    "clips_reales": 3,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
     "fuentes": [
@@ -17613,7 +17613,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -17621,7 +17621,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.5-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -17774,6 +17774,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-21-short-mary-celeste",
+    "fecha": "2026-12-21T22:44:25+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Mary Celeste",
+    "tema_clave": "Mary Celeste",
+    "categoria": "lugares",
+    "interes_wikipedia": 5.51,
+    "titulo_yt": "El misterio del barco fantasma Mary Celeste #MaryCeleste #IslasAzores #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "luna_fria",
+    "duracion": 48.0,
+    "escenas": 6,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Mary_Celeste",
+      "https://es.wikipedia.org/wiki/Mary_Celeste"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
