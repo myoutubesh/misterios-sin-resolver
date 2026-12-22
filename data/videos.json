@@ -18117,5 +18117,39 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-22-short-ambrose-bierce",
+    "fecha": "2026-12-22T21:02:18+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Ambrose Bierce",
+    "tema_clave": "Ambrose Bierce",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.21,
+    "titulo_yt": "El misterio de Ambrose Bierce | Desaparición en México #AmbroseBierce #Mexico1913 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "noche_turquesa",
+    "duracion": 57.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Ambrose_Bierce",
+      "https://es.wikipedia.org/wiki/Ambrose_Bierce"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
