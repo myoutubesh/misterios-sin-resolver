@@ -1,21 +1,21 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-22 18:36 UTC*
+*Actualizado: 2026-12-22 19:28 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 426 | 36 | 3 | 145 | $0.00 |
+| 53 | 17 080 | 426 | 36 | 3 | 147 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-22 | short | Los tres misterios de Göbekli Tepe #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-22 | short | Cayó 3000 metros a la selva y vivió / Vuelo 508 #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
 | 2026-12-22 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-22 | short | El fraude de Majestic 12 / Ovnis y desinformación #Majestic12 #Roswell1947 #Shorts | error_subida | — |
 | 2026-12-22 | short | El enigma de la mujer de Isdal #MujerdeIsdal #Bergen1970 #Shorts | error_subida | — |
 | 2026-12-22 | short | El misterio de los códigos sin resolver del Zodiaco #ZodiacKiller #California1968 #Shorts | error_subida | — |
-| 2026-12-22 | short | El enigma de Göbekli Tepe: ¿el primer templo? #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-21 | short | D.B. Cooper: 3 detalles perturbadores del salto #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-21 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #IslasAzores #Shorts | error_subida | — |
 | 2026-12-21 | short | El aterrador silbido que anuncia tu destino #ElSilbon #Guanarito #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-22T19:25 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
+- 2026-12-22T19:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-22T18:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-22T18:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-22T17:57 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-22T03:35 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-22T03:32 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-22T02:58 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-12-22T02:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-22T02:02 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
