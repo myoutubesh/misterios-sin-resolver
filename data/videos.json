@@ -17907,5 +17907,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-22-short-isdal-woman",
+    "fecha": "2026-12-22T17:43:39+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Isdal Woman",
+    "tema_clave": "Isdal Woman",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 5.33,
+    "titulo_yt": "El enigma de la mujer de Isdal #MujerdeIsdal #Bergen1970 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "carmesi",
+    "duracion": 43.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Isdal_Woman",
+      "https://es.wikipedia.org/wiki/Mujer_de_Isdal"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-22-short-majestic-12",
+    "fecha": "2026-12-22T17:56:54+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Majestic 12",
+    "tema_clave": "Majestic 12",
+    "categoria": "conspiraciones",
+    "interes_wikipedia": 5.12,
+    "titulo_yt": "El fraude de Majestic 12 | Ovnis y desinformación #Majestic12 #Roswell1947 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "noche_turquesa",
+    "duracion": 54.9,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Majestic_12",
+      "https://es.wikipedia.org/wiki/Majestic_12"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
