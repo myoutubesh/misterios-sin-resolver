@@ -18269,5 +18269,39 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-23-short-majestic-12",
+    "fecha": "2026-12-23T01:34:05+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Majestic 12",
+    "tema_clave": "Majestic 12",
+    "categoria": "conspiraciones",
+    "interes_wikipedia": 5.19,
+    "titulo_yt": "El fraude del Majestic 12 y los ovnis #Majestic12 #Roswell1947 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "carmesi",
+    "duracion": 53.7,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Majestic_12",
+      "https://es.wikipedia.org/wiki/Majestic_12"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
