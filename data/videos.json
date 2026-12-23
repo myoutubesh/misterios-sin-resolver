@@ -18337,5 +18337,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-23-short-hashima-island",
+    "fecha": "2026-12-23T17:26:09+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hashima Island",
+    "tema_clave": "Hashima Island",
+    "categoria": "lugares",
+    "interes_wikipedia": 5.12,
+    "titulo_yt": "El secreto de Hashima, la isla acorazada de Japón #Hashima #Gunkanjima #Shorts",
+    "estructura": "cronologica",
+    "estilo": "luna_fria",
+    "duracion": 51.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hashima_Island",
+      "https://es.wikipedia.org/wiki/Hashima"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-23-short-antikythera-mechanism",
+    "fecha": "2026-12-23T17:35:12+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Antikythera mechanism",
+    "tema_clave": "Antikythera mechanism",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.34,
+    "titulo_yt": "El misterioso engranaje de 2000 años bajo el mar | Anticitera #Anticitera #GreciaAntigua #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "grabado",
+    "duracion": 50.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "https://es.wikipedia.org/wiki/Mecanismo_de_Anticitera"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
