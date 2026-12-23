@@ -18531,5 +18531,39 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-23-short-rongorongo",
+    "fecha": "2026-12-23T19:56:39+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rongorongo",
+    "tema_clave": "Rongorongo",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.07,
+    "titulo_yt": "El misterio sin descifrar de Rapa Nui #Rongorongo #IsladePascua #Shorts",
+    "estructura": "pregunta",
+    "estilo": "carmesi",
+    "duracion": 46.9,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Rongorongo",
+      "https://es.wikipedia.org/wiki/Rongo_rongo"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
