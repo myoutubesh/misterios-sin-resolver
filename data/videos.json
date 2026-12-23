@@ -18565,5 +18565,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-23-short-juliane-koepcke",
+    "fecha": "2026-12-23T20:51:02+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Juliane Koepcke",
+    "tema_clave": "Juliane Koepcke",
+    "categoria": "historias",
+    "interes_wikipedia": 5.69,
+    "titulo_yt": "Cayó de 3000 metros en la selva y sobrevivió | Vuelo 508 #JulianeKoepcke #Vuelo508 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "carmesi",
+    "duracion": 56.1,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Juliane_Koepcke",
+      "https://es.wikipedia.org/wiki/Juliane_Koepcke"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
