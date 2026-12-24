@@ -18996,18 +18996,18 @@
   },
   {
     "id": "2026-12-24-short-yuba-county-five",
-    "fecha": "2026-12-24T20:22:50+00:00",
+    "fecha": "2026-12-24T21:42:57+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Yuba County Five",
     "tema_clave": "Yuba County Five",
     "categoria": "desapariciones",
-    "interes_wikipedia": 5.29,
-    "titulo_yt": "El enigma de los Cinco de Yuba #YubaCountyFive #California1978 #Shorts",
-    "estructura": "segunda_persona",
-    "estilo": "archivo_antiguo",
-    "duracion": 56.4,
-    "escenas": 8,
+    "interes_wikipedia": 5.13,
+    "titulo_yt": "El misterio de los 5 de Yuba | ExpedienteUmbral #YubaCountyFive #California1978 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "noche_turquesa",
+    "duracion": 50.2,
+    "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -19019,7 +19019,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -19027,7 +19027,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.5-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -19112,6 +19112,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-24-short-richat-structure",
+    "fecha": "2026-12-24T21:53:40+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Richat Structure",
+    "tema_clave": "Richat Structure",
+    "categoria": "lugares",
+    "interes_wikipedia": 5.32,
+    "titulo_yt": "Tres datos inquietantes del Ojo del Sáhara | Estructura de Richat #EstructuraDeRichat #Mauritania",
+    "estructura": "tres_detalles",
+    "estilo": "luna_fria",
+    "duracion": 50.7,
+    "escenas": 6,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Richat_Structure",
+      "https://es.wikipedia.org/wiki/Estructura_de_Richat"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,

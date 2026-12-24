@@ -1,18 +1,19 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-24 20:54 UTC*
+*Actualizado: 2026-12-24 21:53 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 452 | 36 | 3 | 152 | $0.00 |
+| 53 | 17 080 | 453 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-24 | short | Tres datos inquietantes del Ojo del Sáhara / Estructura de Richat #EstructuraDeRichat #Mauritania | error_subida | — |
+| 2026-12-24 | short | El misterio de los 5 de Yuba / ExpedienteUmbral #YubaCountyFive #California1978 #Shorts | error_subida | — |
 | 2026-12-24 | short | El enigma de El Hum: el zumbido que nadie puede apagar #TaosHum #WindsorHum #Shorts | error_subida | — |
 | 2026-12-24 | short | El insólito pollo que sobrevivió 18 meses sin cabeza / Caso Mike #MikeTheChicken #FruitaColorado | error_subida | — |
-| 2026-12-24 | short | El enigma de los Cinco de Yuba #YubaCountyFive #California1978 #Shorts | error_subida | — |
 | 2026-12-24 | short | El enigma de Kecksburg: ¿satélite o nave? #Kecksburg #OvniKecksburg #Shorts | error_subida | — |
 | 2026-12-24 | short | El misterio de las rocas que se mueven solas #RacetrackPlaya #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-24 | short | El misterio de los criptogramas del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-22 | short | Los tres misterios de Göbekli Tepe #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-22 | short | Cayó 3000 metros a la selva y vivió / Vuelo 508 #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
 | 2026-12-22 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
-| 2026-12-22 | short | El fraude de Majestic 12 / Ovnis y desinformación #Majestic12 #Roswell1947 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-24T21:44 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-24T21:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T20:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T20:37 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T20:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-24T18:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T18:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T17:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-24T17:40 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-24T17:24 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
