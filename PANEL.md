@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-24 19:03 UTC*
+*Actualizado: 2026-12-24 20:22 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 448 | 36 | 3 | 151 | $0.00 |
+| 53 | 17 080 | 450 | 36 | 3 | 151 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-24 | short | El enigma de los Cinco de Yuba #YubaCountyFive #California1978 #Shorts | error_subida | — |
+| 2026-12-24 | short | El enigma de Kecksburg: ¿satélite o nave? #Kecksburg #OvniKecksburg #Shorts | error_subida | — |
 | 2026-12-24 | short | El misterio de las rocas que se mueven solas #RacetrackPlaya #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-24 | short | El misterio de los criptogramas del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-24 | short | 3 detalles inquietantes del caso Varginha #CasoVarginha #Varginha1996 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-22 | short | El fraude de Majestic 12 / Ovnis y desinformación #Majestic12 #Roswell1947 #Shorts | error_subida | — |
 | 2026-12-22 | short | El enigma de la mujer de Isdal #MujerdeIsdal #Bergen1970 #Shorts | error_subida | — |
 | 2026-12-22 | short | El misterio de los códigos sin resolver del Zodiaco #ZodiacKiller #California1968 #Shorts | error_subida | — |
-| 2026-12-21 | short | D.B. Cooper: 3 detalles perturbadores del salto #DBCooper #Vuelo305 #Shorts | error_subida | — |
-| 2026-12-21 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #IslasAzores #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-24T20:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-24T19:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T18:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T18:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T18:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-24T17:24 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T17:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T09:32 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 50 escenas (esperaba 55-130) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1370 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 `
-- 2026-12-24T09:18 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1537 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1600 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
-- 2026-12-24T02:59 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`

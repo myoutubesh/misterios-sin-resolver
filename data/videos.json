@@ -18943,5 +18943,97 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-24-short-kecksburg-ufo-incident",
+    "fecha": "2026-12-24T20:10:08+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Kecksburg UFO incident",
+    "tema_clave": "Kecksburg UFO incident",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.9,
+    "titulo_yt": "El enigma de Kecksburg: ¿satélite o nave? #Kecksburg #OvniKecksburg #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "luna_fria",
+    "duracion": 43.5,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Kecksburg_UFO_incident",
+      "https://es.wikipedia.org/wiki/Incidente_ovni_de_Kecksburg"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-24-short-yuba-county-five",
+    "fecha": "2026-12-24T20:22:50+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Yuba County Five",
+    "tema_clave": "Yuba County Five",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.29,
+    "titulo_yt": "El enigma de los Cinco de Yuba #YubaCountyFive #California1978 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "archivo_antiguo",
+    "duracion": 56.4,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Yuba_County_Five",
+      "https://es.wikipedia.org/wiki/Cinco_de_Yuba"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
