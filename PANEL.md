@@ -1,22 +1,22 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-24 21:53 UTC*
+*Actualizado: 2026-12-24 23:16 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 453 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 453 | 36 | 3 | 152 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-24 | short | El misterio del Asesino del Zodiaco / Casos sin resolver #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-24 | short | Tres datos inquietantes del Ojo del Sáhara / Estructura de Richat #EstructuraDeRichat #Mauritania | error_subida | — |
 | 2026-12-24 | short | El misterio de los 5 de Yuba / ExpedienteUmbral #YubaCountyFive #California1978 #Shorts | error_subida | — |
 | 2026-12-24 | short | El enigma de El Hum: el zumbido que nadie puede apagar #TaosHum #WindsorHum #Shorts | error_subida | — |
 | 2026-12-24 | short | El insólito pollo que sobrevivió 18 meses sin cabeza / Caso Mike #MikeTheChicken #FruitaColorado | error_subida | — |
 | 2026-12-24 | short | El enigma de Kecksburg: ¿satélite o nave? #Kecksburg #OvniKecksburg #Shorts | error_subida | — |
 | 2026-12-24 | short | El misterio de las rocas que se mueven solas #RacetrackPlaya #ValleDeLaMuerte #Shorts | error_subida | — |
-| 2026-12-24 | short | El misterio de los criptogramas del Zodiaco #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-24 | short | 3 detalles inquietantes del caso Varginha #CasoVarginha #Varginha1996 #Shorts | error_subida | — |
 | 2026-12-24 | short | Tres detalles inquietantes del Triángulo de las Bermudas #TrianguloDeLasBermudas #Vuelo19 #Shorts | error_subida | — |
 | 2026-12-24 | short | El trágico misterio real del Flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-24T23:05 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 402: {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 100 replies a day per network. It resets at 00:00 UTC, in 1 hour. Get unlimited replies with | gemini: None | pollinations: Po`
+- 2026-12-24T22:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T21:44 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T21:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T20:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-24T19:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T18:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T18:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-24T18:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-24T17:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
