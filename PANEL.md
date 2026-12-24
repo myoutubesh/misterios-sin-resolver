@@ -1,15 +1,16 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-23 23:07 UTC*
+*Actualizado: 2026-12-24 00:03 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 441 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 441 | 36 | 3 | 156 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-24 | short | El oscuro origen del Flautista de Hamelín / Leyenda de 1284 #FlautistaDeHamelin #Hameln1284 #Shorts | error_subida | — |
 | 2026-12-23 | short | El misterio de The Hum: el zumbido que pocos oyen #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-23 | short | El caso de la colonia perdida de Roanoke #IslaRoanoke #Roanoke1587 #Shorts | error_subida | — |
 | 2026-12-23 | short | Cayó de 3000 metros en la selva y sobrevivió / Vuelo 508 #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
@@ -19,7 +20,6 @@
 | 2026-12-23 | short | La verdad tras el Triángulo de las Bermudas #BermudaTriangle #Flight19 #Shorts | error_subida | — |
 | 2026-12-23 | short | El misterioso engranaje de 2000 años bajo el mar / Anticitera #Anticitera #GreciaAntigua #Shorts | error_subida | — |
 | 2026-12-23 | short | El secreto de Hashima, la isla acorazada de Japón #Hashima #Gunkanjima #Shorts | error_subida | — |
-| 2026-12-23 | short | La oscura verdad del Flautista de Hamelín #FlautistaDeHamlin #Hameln1284 #Shorts | error_subida | — |
 | 2026-12-23 | short | El fraude del Majestic 12 y los ovnis #Majestic12 #Roswell1947 #Shorts | error_subida | — |
 | 2026-12-22 | short | El misterio de Spring-heeled Jack en Londres #SpringHeeledJack #Londres1837 #Shorts | error_subida | — |
 | 2026-12-22 | short | El misterio de The Hum: el sonido que enloquece #TheHum #TaosHum #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-23T23:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-23T23:51 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-23T23:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-23T22:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-23T21:50 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
@@ -61,5 +63,3 @@
 - 2026-12-23T20:38 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-23T19:58 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-23T19:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-23T19:06 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-23T18:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
