@@ -18775,5 +18775,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-24-short-bermuda-triangle",
+    "fecha": "2026-12-24T18:03:44+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Bermuda Triangle",
+    "tema_clave": "Bermuda Triangle",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 6.0,
+    "titulo_yt": "Tres detalles inquietantes del Triángulo de las Bermudas #TrianguloDeLasBermudas #Vuelo19 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "luna_fria",
+    "duracion": 45.3,
+    "escenas": 6,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+      "https://es.wikipedia.org/wiki/Tri%C3%A1ngulo_de_las_Bermudas"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-24-short-varginha-ufo-incident",
+    "fecha": "2026-12-24T18:14:02+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Varginha UFO incident",
+    "tema_clave": "Varginha UFO incident",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.81,
+    "titulo_yt": "3 detalles inquietantes del caso Varginha #CasoVarginha #Varginha1996 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "archivo_antiguo",
+    "duracion": 50.1,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Varginha_UFO_incident",
+      "https://es.wikipedia.org/wiki/Incidente_ovni_de_Varginha"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
