@@ -19035,5 +19035,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-24-short-mike-the-headless-chicken",
+    "fecha": "2026-12-24T20:45:09+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Mike the Headless Chicken",
+    "tema_clave": "Mike the Headless Chicken",
+    "categoria": "historias",
+    "interes_wikipedia": 5.09,
+    "titulo_yt": "El insólito pollo que sobrevivió 18 meses sin cabeza | Caso Mike #MikeTheChicken #FruitaColorado",
+    "estructura": "tres_detalles",
+    "estilo": "archivo_antiguo",
+    "duracion": 50.4,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Mike_the_Headless_Chicken",
+      "https://es.wikipedia.org/wiki/Mike,_el_pollo_sin_cabeza"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-24-short-the-hum",
+    "fecha": "2026-12-24T20:54:39+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The Hum",
+    "tema_clave": "The Hum",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 4.8,
+    "titulo_yt": "El enigma de El Hum: el zumbido que nadie puede apagar #TaosHum #WindsorHum #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "carmesi",
+    "duracion": 46.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/The_Hum",
+      "https://es.wikipedia.org/wiki/El_Zumbido"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
