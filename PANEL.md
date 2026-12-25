@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-25 19:02 UTC*
+*Actualizado: 2026-12-25 19:52 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 462 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 464 | 36 | 3 | 154 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-25 | short | El enigma del faro de las islas Flannan #IslasFlannan #EileanMor #Shorts | error_subida | — |
+| 2026-12-25 | short | El secreto de Groom Lake y el Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-25 | short | El misterio de The Hum: el zumbido que pocos oyen #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-25 | short | El misterio del hombre sin nombre en Somerton #HombreDeSomerton #SomertonBeach #Shorts | error_subida | — |
 | 2026-12-25 | short | El misterio del Vuelo 19 en el Triángulo de las Bermudas #Vuelo19 #BermudaTriangle #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-23 | short | El misterio sin descifrar de Rapa Nui #Rongorongo #IsladePascua #Shorts | error_subida | — |
 | 2026-12-23 | short | El secreto militar de Groom Lake y Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-23 | short | El enigma del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
-| 2026-12-23 | short | La verdad tras el Triángulo de las Bermudas #BermudaTriangle #Flight19 #Shorts | error_subida | — |
-| 2026-12-23 | short | El misterioso engranaje de 2000 años bajo el mar / Anticitera #Anticitera #GreciaAntigua #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-25T19:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-25T19:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T18:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T18:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T18:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-25T17:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T17:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T09:37 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T09:28 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 54 escenas (esperaba 55-130) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1375 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 `
-- 2026-12-25T02:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
