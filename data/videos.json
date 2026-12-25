@@ -19717,5 +19717,97 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-25-short-disappearance-of-brandon-swanson",
+    "fecha": "2026-12-25T22:55:58+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Disappearance of Brandon Swanson",
+    "tema_clave": "Disappearance of Brandon Swanson",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.55,
+    "titulo_yt": "El misterio de Brandon Swanson #BrandonSwanson #Minnesota2008 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "luna_fria",
+    "duracion": 44.9,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Disappearance_of_Brandon_Swanson",
+      "https://es.wikipedia.org/wiki/Desaparici%C3%B3n_de_Brandon_Swanson"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-25-short-zodiac-killer",
+    "fecha": "2026-12-25T23:04:42+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Zodiac Killer",
+    "tema_clave": "Zodiac Killer",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 6.09,
+    "titulo_yt": "¿Quién envió la camisa ensangrentada a San Francisco? #AsesinoDelZodiaco #ZodiacKiller #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "grabado",
+    "duracion": 47.0,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Zodiac_Killer",
+      "https://es.wikipedia.org/wiki/Asesino_del_Zodiaco"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
