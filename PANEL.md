@@ -1,6 +1,6 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-25 19:52 UTC*
+*Actualizado: 2026-12-25 20:56 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
@@ -10,13 +10,13 @@
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-25 | short | El misterio real tras el flautista de Hamelín #FlautistaDeHamelin #Hameln1284 #Shorts | error_subida | — |
+| 2026-12-25 | short | El secreto de las emisoras de números #NumbersStation #GuerraFria #Shorts | error_subida | — |
 | 2026-12-25 | short | El enigma del faro de las islas Flannan #IslasFlannan #EileanMor #Shorts | error_subida | — |
 | 2026-12-25 | short | El secreto de Groom Lake y el Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-25 | short | El misterio de The Hum: el zumbido que pocos oyen #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-25 | short | El misterio del hombre sin nombre en Somerton #HombreDeSomerton #SomertonBeach #Shorts | error_subida | — |
 | 2026-12-25 | short | El misterio del Vuelo 19 en el Triángulo de las Bermudas #Vuelo19 #BermudaTriangle #Shorts | error_subida | — |
-| 2026-12-25 | short | El oscuro misterio de los 130 niños de Hamelín #Hamelin1284 #FlautistaDeHamelin #Shorts | error_subida | — |
-| 2026-12-25 | short | El secreto de las emisoras de números: radios espía #EmisorasDeNumeros #GuerraFria #Shorts | error_subida | — |
 | 2026-12-25 | largo | El misterio del Holandés Errante: Historia real y mito naval | error_subida | — |
 | 2026-12-25 | short | El hachero de Nueva Orleans que exigió jazz #AxemanNewOrleans #NuevaOrleans1919 #Shorts | error_subida | — |
 | 2026-12-25 | short | El misterio de los 5 niños Sodder desaparecidos en Navidad #SodderChildren #Fayetteville1945 #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-25T20:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-25T20:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T19:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T19:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T18:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-25T17:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T17:38 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T17:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T17:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T09:37 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
