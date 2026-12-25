@@ -1,15 +1,16 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-25 01:34 UTC*
+*Actualizado: 2026-12-25 03:03 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 456 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 457 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-25 | short | ¿Quién envía estos mensajes secretos? / Emisoras de números #EmisorasDeNumeros #AtencionCuba #Shorts | error_subida | — |
 | 2026-12-25 | short | El hachero de Nueva Orleans que exigió jazz #AxemanNewOrleans #NuevaOrleans1919 #Shorts | error_subida | — |
 | 2026-12-25 | short | El misterio de los 5 niños Sodder desaparecidos en Navidad #SodderChildren #Fayetteville1945 #Shorts | error_subida | — |
 | 2026-12-24 | short | El misterio del hombre de Somerton de 1948 #HombreDeSomerton #SomertonMan #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-22 | short | El misterio de Spring-heeled Jack en Londres #SpringHeeledJack #Londres1837 #Shorts | error_subida | — |
 | 2026-12-22 | short | El misterio de The Hum: el sonido que enloquece #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-22 | short | El misterio de Ambrose Bierce / Desaparición en México #AmbroseBierce #Mexico1913 #Shorts | error_subida | — |
-| 2026-12-22 | short | Tres datos clave sobre el Holandés Errante #HolandesErrante #CaboDeBuenaEsperanza #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-25T02:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-25T02:47 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-25T01:31 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-25T01:17 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T23:55 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-24T22:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T21:44 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T21:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-24T20:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-24T20:37 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
