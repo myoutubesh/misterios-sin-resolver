@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-24 23:16 UTC*
+*Actualizado: 2026-12-25 00:06 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 453 | 36 | 3 | 152 | $0.00 |
+| 53 | 17 080 | 455 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-25 | short | El misterio de los 5 niños Sodder desaparecidos en Navidad #SodderChildren #Fayetteville1945 #Shorts | error_subida | — |
+| 2026-12-24 | short | El misterio del hombre de Somerton de 1948 #HombreDeSomerton #SomertonMan #Shorts | error_subida | — |
 | 2026-12-24 | short | El misterio del Asesino del Zodiaco / Casos sin resolver #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-24 | short | Tres datos inquietantes del Ojo del Sáhara / Estructura de Richat #EstructuraDeRichat #Mauritania | error_subida | — |
 | 2026-12-24 | short | El misterio de los 5 de Yuba / ExpedienteUmbral #YubaCountyFive #California1978 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-22 | short | El misterio de Ambrose Bierce / Desaparición en México #AmbroseBierce #Mexico1913 #Shorts | error_subida | — |
 | 2026-12-22 | short | Tres datos clave sobre el Holandés Errante #HolandesErrante #CaboDeBuenaEsperanza #Shorts | error_subida | — |
 | 2026-12-22 | short | Los tres misterios de Göbekli Tepe #GobekliTepe #Turquia #Shorts | error_subida | — |
-| 2026-12-22 | short | Cayó 3000 metros a la selva y vivió / Vuelo 508 #JulianeKoepcke #Vuelo508 #Shorts | error_subida | — |
-| 2026-12-22 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-24T23:55 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-24T23:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T23:05 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 402: {"status":402,"success":false,"error":{"code":"FREE_LIMIT","message":"Free limit reached: 100 replies a day per network. It resets at 00:00 UTC, in 1 hour. Get unlimited replies with | gemini: None | pollinations: Po`
 - 2026-12-24T22:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T21:44 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-24T20:37 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T20:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T19:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-24T18:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-24T18:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

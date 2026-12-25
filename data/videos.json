@@ -19153,5 +19153,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-24-short-somerton-man",
+    "fecha": "2026-12-24T23:53:21+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Somerton Man",
+    "tema_clave": "Somerton Man",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.48,
+    "titulo_yt": "El misterio del hombre de Somerton de 1948 #HombreDeSomerton #SomertonMan #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "carmesi",
+    "duracion": 55.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Somerton_Man",
+      "https://es.wikipedia.org/wiki/Caso_Tamam_Shud"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-25-short-sodder-children-disappearance",
+    "fecha": "2026-12-25T00:06:50+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Sodder children disappearance",
+    "tema_clave": "Sodder children disappearance",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.56,
+    "titulo_yt": "El misterio de los 5 niños Sodder desaparecidos en Navidad #SodderChildren #Fayetteville1945 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "noche_turquesa",
+    "duracion": 40.5,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Sodder_children_disappearance",
+      "https://es.wikipedia.org/wiki/Desaparici%C3%B3n_de_los_ni%C3%B1os_Sodder"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
