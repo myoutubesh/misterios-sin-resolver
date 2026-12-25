@@ -19809,5 +19809,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-25-short-gobekli-tepe",
+    "fecha": "2026-12-25T23:43:21+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Göbekli Tepe",
+    "tema_clave": "Göbekli Tepe",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.09,
+    "titulo_yt": "El misterio de Göbekli Tepe y su origen imposible #GobekliTepe #Turquia #Shorts",
+    "estructura": "cronologica",
+    "estilo": "noche_turquesa",
+    "duracion": 45.4,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+      "https://es.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-25-short-bloody-mary-folklore",
+    "fecha": "2026-12-25T23:54:37+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Bloody Mary (folklore)",
+    "tema_clave": "Bloody Mary (folklore)",
+    "categoria": "leyendas",
+    "interes_wikipedia": 4.57,
+    "titulo_yt": "El oscuro origen del ritual de Bloody Mary #BloodyMary #MariaSangrienta #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "luna_fria",
+    "duracion": 42.5,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)",
+      "https://es.wikipedia.org/wiki/Ver%C3%B3nica_(leyenda_urbana)"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

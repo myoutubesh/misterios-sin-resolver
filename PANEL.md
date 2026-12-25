@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-25 23:04 UTC*
+*Actualizado: 2026-12-25 23:54 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 468 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 470 | 36 | 3 | 155 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-25 | short | El oscuro origen del ritual de Bloody Mary #BloodyMary #MariaSangrienta #Shorts | error_subida | — |
+| 2026-12-25 | short | El misterio de Göbekli Tepe y su origen imposible #GobekliTepe #Turquia #Shorts | error_subida | — |
 | 2026-12-25 | short | ¿Quién envió la camisa ensangrentada a San Francisco? #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 | 2026-12-25 | short | El misterio de Brandon Swanson #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
 | 2026-12-25 | short | La extraña epidemia que obligó a un pueblo a bailar / 1518 #Estrasburgo1518 #FrauTroffea #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-24 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-24 | short | Tres detalles inquietantes de Derinkuyu #Derinkuyu #Capadocia #Shorts | error_subida | — |
 | 2026-12-24 | short | El oscuro origen del Flautista de Hamelín / Leyenda de 1284 #FlautistaDeHamelin #Hameln1284 #Shorts | error_subida | — |
-| 2026-12-23 | short | El misterio de The Hum: el zumbido que pocos oyen #TheHum #TaosHum #Shorts | error_subida | — |
-| 2026-12-23 | short | El caso de la colonia perdida de Roanoke #IslaRoanoke #Roanoke1587 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-25T23:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-25T23:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T22:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T22:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T21:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-25T20:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T19:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T19:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T18:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T18:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
