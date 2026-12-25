@@ -19368,18 +19368,18 @@
   },
   {
     "id": "2026-12-25-short-the-hum",
-    "fecha": "2026-12-25T17:25:21+00:00",
+    "fecha": "2026-12-25T19:02:34+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "The Hum",
     "tema_clave": "The Hum",
     "categoria": "fenomenos",
-    "interes_wikipedia": 4.87,
-    "titulo_yt": "El misterio de The Hum: el zumbido inexplicable #TheHum #TaosHum #Shorts",
-    "estructura": "en_medias_res",
-    "estilo": "carmesi",
-    "duracion": 43.4,
-    "escenas": 8,
+    "interes_wikipedia": 4.93,
+    "titulo_yt": "El misterio de The Hum: el zumbido que pocos oyen #TheHum #TaosHum #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "noche_turquesa",
+    "duracion": 58.2,
+    "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -19399,7 +19399,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -19484,6 +19484,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-25-short-somerton-man",
+    "fecha": "2026-12-25T18:52:46+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Somerton Man",
+    "tema_clave": "Somerton Man",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 4.48,
+    "titulo_yt": "El misterio del hombre sin nombre en Somerton #HombreDeSomerton #SomertonBeach #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 45.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Somerton_Man",
+      "https://es.wikipedia.org/wiki/Caso_Tamam_Shud"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
