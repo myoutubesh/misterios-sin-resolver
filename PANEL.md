@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-26 01:25 UTC*
+*Actualizado: 2026-12-26 03:02 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 472 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 474 | 36 | 3 | 155 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-26 | short | El oscuro ritual de Bloody Mary frente al espejo #BloodyMary #MaryWorth #Shorts | error_subida | — |
+| 2026-12-26 | short | El terrible enigma del lago Bodom en Finlandia #LagoBodom #Finlandia1960 #Shorts | error_subida | — |
 | 2026-12-26 | short | El misterio del Zumbido que pocos pueden oír / The Hum #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-26 | short | El mito del Triángulo de las Bermudas / ExpedienteUmbral #TriangulodelasBermudas #BermudaTriangle | error_subida | — |
 | 2026-12-25 | short | El oscuro origen del ritual de Bloody Mary #BloodyMary #MariaSangrienta #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-24 | short | El misterio de las rocas que se mueven solas #RacetrackPlaya #ValleDeLaMuerte #Shorts | error_subida | — |
 | 2026-12-24 | short | 3 detalles inquietantes del caso Varginha #CasoVarginha #Varginha1996 #Shorts | error_subida | — |
 | 2026-12-24 | short | Tres detalles inquietantes del Triángulo de las Bermudas #TrianguloDeLasBermudas #Vuelo19 #Shorts | error_subida | — |
-| 2026-12-24 | short | El trágico misterio real del Flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
-| 2026-12-24 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-26T02:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-26T02:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T01:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T01:08 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T23:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-25T22:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T21:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T21:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T20:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T20:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
