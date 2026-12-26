@@ -1,19 +1,20 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-26 17:33 UTC*
+*Actualizado: 2026-12-26 17:58 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 480 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 481 | 36 | 3 | 154 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-26 | short | El artefacto imposible de Anticitera #Anticitera #GreciaAntigua #Shorts | error_subida | — |
+| 2026-12-26 | short | El misterio sin resolver de D. B. Cooper #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-26 | short | El enigma del barco fantasma Mary Celeste / Casos sin resolver #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-26 | short | El aterrador misterio de Jack el Saltarín #JackElSaltarin #Londres1837 #Shorts | error_subida | — |
 | 2026-12-26 | short | El caso Tamám Shud: El misterioso cadáver de la playa de Somerton #SomertonMan #TamamShud #Shorts | error_subida | — |
-| 2026-12-26 | short | El único secuestro aéreo sin resolver de la historia / D. B. Cooper #DBCooper #Portland1971 #Shorts | error_subida | — |
 | 2026-12-26 | largo | El misterio del barco fantasma: La leyenda del Holandés Errante | error_subida | — |
 | 2026-12-26 | largo | El enigma de los cinco de Yuba County: Desaparición en la nieve | error_subida | — |
 | 2026-12-26 | short | El oscuro ritual de Bloody Mary frente al espejo #BloodyMary #MaryWorth #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-24 | short | El misterio del hombre de Somerton de 1948 #HombreDeSomerton #SomertonMan #Shorts | error_subida | — |
 | 2026-12-24 | short | El misterio del Asesino del Zodiaco / Casos sin resolver #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-24 | short | Tres datos inquietantes del Ojo del Sáhara / Estructura de Richat #EstructuraDeRichat #Mauritania | error_subida | — |
-| 2026-12-24 | short | El misterio de los 5 de Yuba / ExpedienteUmbral #YubaCountyFive #California1978 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-26T17:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-26T17:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T17:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T16:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T16:56 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-26T02:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T02:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T01:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-26T01:08 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T23:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

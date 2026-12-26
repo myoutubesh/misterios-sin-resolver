@@ -20152,17 +20152,17 @@
   },
   {
     "id": "2026-12-26-short-d-b-cooper",
-    "fecha": "2026-12-26T16:38:58+00:00",
+    "fecha": "2026-12-26T17:47:28+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "D. B. Cooper",
     "tema_clave": "D. B. Cooper",
     "categoria": "casos_sin_resolver",
-    "interes_wikipedia": 6.35,
-    "titulo_yt": "El único secuestro aéreo sin resolver de la historia | D. B. Cooper #DBCooper #Portland1971 #Shorts",
-    "estructura": "en_medias_res",
+    "interes_wikipedia": 5.92,
+    "titulo_yt": "El misterio sin resolver de D. B. Cooper #DBCooper #Vuelo305 #Shorts",
+    "estructura": "pregunta",
     "estilo": "luna_fria",
-    "duracion": 68.6,
+    "duracion": 51.1,
     "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -20175,7 +20175,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -20183,7 +20183,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.7-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -20299,6 +20299,48 @@
     ],
     "costo_usd": 0.0,
     "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-26-short-antikythera-mechanism",
+    "fecha": "2026-12-26T17:58:26+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Antikythera mechanism",
+    "tema_clave": "Antikythera mechanism",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.91,
+    "titulo_yt": "El artefacto imposible de Anticitera #Anticitera #GreciaAntigua #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "archivo_antiguo",
+    "duracion": 60.4,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "https://es.wikipedia.org/wiki/Mecanismo_de_Anticitera"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.5-flash",
