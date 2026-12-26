@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-26 16:56 UTC*
+*Actualizado: 2026-12-26 17:33 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 476 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 480 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-26 | short | El enigma del barco fantasma Mary Celeste / Casos sin resolver #MaryCeleste #Azores1872 #Shorts | error_subida | — |
+| 2026-12-26 | short | El aterrador misterio de Jack el Saltarín #JackElSaltarin #Londres1837 #Shorts | error_subida | — |
 | 2026-12-26 | short | El caso Tamám Shud: El misterioso cadáver de la playa de Somerton #SomertonMan #TamamShud #Shorts | error_subida | — |
 | 2026-12-26 | short | El único secuestro aéreo sin resolver de la historia / D. B. Cooper #DBCooper #Portland1971 #Shorts | error_subida | — |
 | 2026-12-26 | largo | El misterio del barco fantasma: La leyenda del Holandés Errante | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-24 | short | El misterio del Asesino del Zodiaco / Casos sin resolver #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-24 | short | Tres datos inquietantes del Ojo del Sáhara / Estructura de Richat #EstructuraDeRichat #Mauritania | error_subida | — |
 | 2026-12-24 | short | El misterio de los 5 de Yuba / ExpedienteUmbral #YubaCountyFive #California1978 #Shorts | error_subida | — |
-| 2026-12-24 | short | El enigma de El Hum: el zumbido que nadie puede apagar #TaosHum #WindsorHum #Shorts | error_subida | — |
-| 2026-12-24 | short | El insólito pollo que sobrevivió 18 meses sin cabeza / Caso Mike #MikeTheChicken #FruitaColorado | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-26T17:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-26T16:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T16:56 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T10:06 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T09:00 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-26T01:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T01:08 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T23:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T23:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T22:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
