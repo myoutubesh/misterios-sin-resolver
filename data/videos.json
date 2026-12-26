@@ -20053,5 +20053,101 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-26-largo-yuba-county-five",
+    "fecha": "2026-12-26T10:01:29+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "Yuba County Five",
+    "tema_clave": "Yuba County Five",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.49,
+    "titulo_yt": "El enigma de los cinco de Yuba County: Desaparición en la nieve",
+    "estructura": null,
+    "estilo": "grabado",
+    "duracion": 753.3,
+    "escenas": 90,
+    "clips_reales": 53,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Yuba_County_Five",
+      "https://es.wikipedia.org/wiki/Cinco_de_Yuba"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false,
+    "tipo_largo": "caso",
+    "miniatura_estilo": "vhs"
+  },
+  {
+    "id": "2026-12-26-largo-flying-dutchman",
+    "fecha": "2026-12-26T11:01:03+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "Flying Dutchman",
+    "tema_clave": "Flying Dutchman",
+    "categoria": "leyendas",
+    "interes_wikipedia": 5.31,
+    "titulo_yt": "El misterio del barco fantasma: La leyenda del Holandés Errante",
+    "estructura": null,
+    "estilo": "noche_turquesa",
+    "duracion": 820.3,
+    "escenas": 76,
+    "clips_reales": 45,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Flying_Dutchman",
+      "https://es.wikipedia.org/wiki/El_holand%C3%A9s_errante_(leyenda)"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false,
+    "tipo_largo": "caso",
+    "miniatura_estilo": "clasico"
   }
 ]
