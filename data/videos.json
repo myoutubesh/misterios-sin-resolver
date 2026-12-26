@@ -20236,18 +20236,18 @@
   },
   {
     "id": "2026-12-26-short-spring-heeled-jack",
-    "fecha": "2026-12-26T17:12:19+00:00",
+    "fecha": "2026-12-26T19:34:38+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Spring-heeled Jack",
     "tema_clave": "Spring-heeled Jack",
     "categoria": "paranormal",
-    "interes_wikipedia": 5.18,
-    "titulo_yt": "El aterrador misterio de Jack el Saltarín #JackElSaltarin #Londres1837 #Shorts",
-    "estructura": "cronologica",
-    "estilo": "noche_turquesa",
-    "duracion": 52.3,
-    "escenas": 9,
+    "interes_wikipedia": 4.98,
+    "titulo_yt": "El misterio de Jack el saltarín de Londres #SpringHeeledJack #Londres1837 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "grabado",
+    "duracion": 50.4,
+    "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -20259,7 +20259,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -20386,6 +20386,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-26-short-sodder-children-disappearance",
+    "fecha": "2026-12-26T19:44:12+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Sodder children disappearance",
+    "tema_clave": "Sodder children disappearance",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.33,
+    "titulo_yt": "¿Sobrevivieron los 5 niños Sodder al incendio de 1945? #NinosSodder #Fayetteville1945 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "archivo_antiguo",
+    "duracion": 58.2,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Sodder_children_disappearance",
+      "https://es.wikipedia.org/wiki/Desaparici%C3%B3n_de_los_ni%C3%B1os_Sodder"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
