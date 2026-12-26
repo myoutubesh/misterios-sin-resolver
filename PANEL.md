@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-26 11:01 UTC*
+*Actualizado: 2026-12-26 16:56 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 476 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 478 | 36 | 3 | 154 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-26 | short | El caso Tamám Shud: El misterioso cadáver de la playa de Somerton #SomertonMan #TamamShud #Shorts | error_subida | — |
+| 2026-12-26 | short | El único secuestro aéreo sin resolver de la historia / D. B. Cooper #DBCooper #Portland1971 #Shorts | error_subida | — |
 | 2026-12-26 | largo | El misterio del barco fantasma: La leyenda del Holandés Errante | error_subida | — |
 | 2026-12-26 | largo | El enigma de los cinco de Yuba County: Desaparición en la nieve | error_subida | — |
 | 2026-12-26 | short | El oscuro ritual de Bloody Mary frente al espejo #BloodyMary #MaryWorth #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-24 | short | El misterio de los 5 de Yuba / ExpedienteUmbral #YubaCountyFive #California1978 #Shorts | error_subida | — |
 | 2026-12-24 | short | El enigma de El Hum: el zumbido que nadie puede apagar #TaosHum #WindsorHum #Shorts | error_subida | — |
 | 2026-12-24 | short | El insólito pollo que sobrevivió 18 meses sin cabeza / Caso Mike #MikeTheChicken #FruitaColorado | error_subida | — |
-| 2026-12-24 | short | El enigma de Kecksburg: ¿satélite o nave? #Kecksburg #OvniKecksburg #Shorts | error_subida | — |
-| 2026-12-24 | short | El misterio de las rocas que se mueven solas #RacetrackPlaya #ValleDeLaMuerte #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-26T16:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-26T16:19 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T10:06 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T09:00 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T02:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-26T01:08 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T23:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T23:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T22:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T22:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
