@@ -1,6 +1,6 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-27 18:36 UTC*
+*Actualizado: 2026-12-27 18:56 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
@@ -10,8 +10,8 @@
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
-| 2026-12-27 | short | El secreto de Hashima: la isla más densa del mundo #HashimaIsland #Gunkanjima #Shorts | error_subida | — |
-| 2026-12-27 | short | El enigma de la plaga del baile de 1518 #PlagaDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
+| 2026-12-27 | short | ¿Paul McCartney murió en 1966? / Leyenda de The Beatles #PaulMcCartney #TheBeatles #Shorts | error_subida | — |
+| 2026-12-27 | short | El enigma del Hombre de Somerton / Caso Tamam Shud #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 | 2026-12-27 | short | El oscuro origen real del Flautista de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
 | 2026-12-27 | short | El misterio de los Cinco de Yuba / ExpedienteUmbral #CincoDeYuba #California1978 #Shorts | error_subida | — |
 | 2026-12-27 | short | El misterio del extraterrestre de Varginha #Varginha1996 #ETdeVarginha #Shorts | error_subida | — |
@@ -53,8 +53,8 @@
 
 ## Errores recientes
 
-- 2026-12-27T18:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-27T18:01 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-27T18:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-27T18:37 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T17:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T17:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T17:25 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
