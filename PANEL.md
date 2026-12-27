@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-27 20:09 UTC*
+*Actualizado: 2026-12-27 21:15 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 493 | 36 | 3 | 151 | $0.00 |
+| 53 | 17 080 | 494 | 36 | 3 | 151 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-27 | short | El misterio de Göbekli Tepe #GobekliTepe #TurquiaArqueologia #Shorts | error_subida | — |
+| 2026-12-27 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-27 | short | El oscuro enigma de los cinco de Yuba #CincoDeYuba #YubaCountyFive #Shorts | error_subida | — |
 | 2026-12-27 | short | El asesino que vivió con sus víctimas / Hinterkaifeck 1922 #Hinterkaifeck #Alemania1922 #Shorts | error_subida | — |
 | 2026-12-27 | short | ¿Paul McCartney murió en 1966? / Leyenda de The Beatles #PaulMcCartney #TheBeatles #Shorts | error_subida | — |
@@ -17,7 +19,6 @@
 | 2026-12-27 | short | El oscuro origen real del Flautista de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
 | 2026-12-27 | short | El misterio del extraterrestre de Varginha #Varginha1996 #ETdeVarginha #Shorts | error_subida | — |
 | 2026-12-27 | largo | 7 LEYENDAS del Perú y misterios andinos que estremecen | error_subida | — |
-| 2026-12-27 | short | El misterio del barco Mary Celeste / Caso real de 1872 #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-26 | short | Göbekli Tepe y sus tres secretos ocultos #GobekliTepe #TurquiaArqueologia #Shorts | error_subida | — |
 | 2026-12-26 | short | La teoría del reemplazo de Paul McCartney / Paul is Dead #PaulIsDead #Beatles #Shorts | error_subida | — |
 | 2026-12-26 | short | ¿Sobrevivieron los 5 niños Sodder al incendio de 1945? #NinosSodder #Fayetteville1945 #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-25 | short | El misterio de Brandon Swanson #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
 | 2026-12-25 | short | La extraña epidemia que obligó a un pueblo a bailar / 1518 #Estrasburgo1518 #FrauTroffea #Shorts | error_subida | — |
 | 2026-12-25 | short | El único secuestro aéreo sin resolver de la historia / D. B. Cooper #DBCooper #Seattle1971 #Shorts | error_subida | — |
-| 2026-12-25 | short | El misterio real tras el flautista de Hamelín #FlautistaDeHamelin #Hameln1284 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-27T21:08 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-27T20:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T19:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T19:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T18:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-27T17:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T17:25 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T09:35 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-27T09:24 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1316 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1280 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
-- 2026-12-27T01:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

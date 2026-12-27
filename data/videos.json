@@ -20506,17 +20506,17 @@
   },
   {
     "id": "2026-12-27-short-mary-celeste",
-    "fecha": "2026-12-27T02:06:28+00:00",
+    "fecha": "2026-12-27T21:06:06+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Mary Celeste",
     "tema_clave": "Mary Celeste",
     "categoria": "lugares",
-    "interes_wikipedia": 5.62,
-    "titulo_yt": "El misterio del barco Mary Celeste | Caso real de 1872 #MaryCeleste #Azores1872 #Shorts",
-    "estructura": "cronologica",
+    "interes_wikipedia": 5.78,
+    "titulo_yt": "El misterio del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts",
+    "estructura": "en_medias_res",
     "estilo": "grabado",
-    "duracion": 54.8,
+    "duracion": 53.7,
     "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -20529,7 +20529,15 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.5-flash",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -20849,6 +20857,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-27-short-gobekli-tepe",
+    "fecha": "2026-12-27T21:15:20+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Göbekli Tepe",
+    "tema_clave": "Göbekli Tepe",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.73,
+    "titulo_yt": "El misterio de Göbekli Tepe #GobekliTepe #TurquiaArqueologia #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "grabado",
+    "duracion": 36.1,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+      "https://es.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
