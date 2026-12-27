@@ -20503,5 +20503,39 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-27-short-mary-celeste",
+    "fecha": "2026-12-27T02:06:28+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Mary Celeste",
+    "tema_clave": "Mary Celeste",
+    "categoria": "lugares",
+    "interes_wikipedia": 5.62,
+    "titulo_yt": "El misterio del barco Mary Celeste | Caso real de 1872 #MaryCeleste #Azores1872 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 54.8,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Mary_Celeste",
+      "https://es.wikipedia.org/wiki/Mary_Celeste"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
