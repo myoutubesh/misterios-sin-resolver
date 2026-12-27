@@ -20537,5 +20537,64 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-27-largo-7-leyendas-del-peru",
+    "fecha": "2026-12-27T10:36:14+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "7 leyendas del Perú",
+    "tema_clave": "lista:leyendas_peru:Cadejo|Casa Matusita|Chullachaqui|Chupacabras|Llorona|Muqui (mitología)|Pishtaco",
+    "categoria": "lista_leyendas_peru",
+    "interes_wikipedia": null,
+    "titulo_yt": "7 LEYENDAS del Perú y misterios andinos que estremecen",
+    "estructura": null,
+    "estilo": "luna_fria",
+    "duracion": 833.7,
+    "escenas": 64,
+    "clips_reales": 38,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://es.wikipedia.org/wiki/Llorona",
+      "https://es.wikipedia.org/wiki/Cadejo",
+      "https://es.wikipedia.org/wiki/Chupacabras",
+      "https://es.wikipedia.org/wiki/Chullachaqui",
+      "https://es.wikipedia.org/wiki/Casa_Matusita",
+      "https://es.wikipedia.org/wiki/Muqui_(mitolog%C3%ADa)",
+      "https://es.wikipedia.org/wiki/Pishtaco"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false,
+    "tipo_largo": "lista",
+    "miniatura_estilo": "lista",
+    "lista_id": "leyendas_peru",
+    "casos": [
+      "Llorona",
+      "Cadejo",
+      "Chupacabras",
+      "Chullachaqui",
+      "Casa Matusita",
+      "Muqui (mitología)",
+      "Pishtaco"
+    ]
   }
 ]
