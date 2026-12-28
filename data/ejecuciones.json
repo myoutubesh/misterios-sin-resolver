@@ -1,25 +1,5 @@
 [
   {
-    "id": "20261205-172732-short",
-    "tipo": "short",
-    "inicio": "2026-12-05T17:27:32+00:00",
-    "estado": "error",
-    "tema": "Cicada 3301",
-    "fin": "2026-12-05T17:38:07+00:00",
-    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
-  },
-  {
-    "id": "20261205-174008-short",
-    "tipo": "short",
-    "inicio": "2026-12-05T17:40:08+00:00",
-    "estado": "error",
-    "tema": "The Hum",
-    "fin": "2026-12-05T17:49:26+00:00",
-    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
-    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
-  },
-  {
     "id": "20261205-185737-short",
     "tipo": "short",
     "inicio": "2026-12-05T18:57:37+00:00",
@@ -4976,5 +4956,25 @@
     "fin": "2026-12-28T11:17:42+00:00",
     "error": "HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 208, in crear_video\n    info = montaje.montar(escenas, total_voz, trabajo, video, vertical, estilo,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/montaje.py\", line 197, in montar\n    asegurar_fuentes(carpeta / \"fonts\")\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/montaje.py\", line 38, in asegurar_fuentes\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf\n"
+  },
+  {
+    "id": "20261228-204748-short",
+    "tipo": "short",
+    "inicio": "2026-12-28T20:47:48+00:00",
+    "estado": "error",
+    "tema": "El Silbón",
+    "fin": "2026-12-28T20:53:51+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261228-205551-short",
+    "tipo": "short",
+    "inicio": "2026-12-28T20:55:51+00:00",
+    "estado": "error",
+    "tema": "Juliane Koepcke",
+    "fin": "2026-12-28T21:02:15+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/misterios-sin-resolver/misterios-sin-resolver/pipeline/main.py\", line 276, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]

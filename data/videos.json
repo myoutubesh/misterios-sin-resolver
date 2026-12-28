@@ -21092,5 +21092,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-28-short-el-silbon",
+    "fecha": "2026-12-28T20:53:50+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "El Silbón",
+    "tema_clave": "El Silbón",
+    "categoria": "leyendas",
+    "interes_wikipedia": 4.84,
+    "titulo_yt": "El misterio de El Silbón en los Llanos #ElSilbon #LlanosVenezolanos #Shorts",
+    "estructura": "cronologica",
+    "estilo": "carmesi",
+    "duracion": 39.4,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/El_Silb%C3%B3n",
+      "https://es.wikipedia.org/wiki/El_Silb%C3%B3n"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-28-short-juliane-koepcke",
+    "fecha": "2026-12-28T21:02:15+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Juliane Koepcke",
+    "tema_clave": "Juliane Koepcke",
+    "categoria": "historias",
+    "interes_wikipedia": 5.67,
+    "titulo_yt": "La joven que cayó de 3000 metros | LANSA 508 #JulianeKoepcke #LANSA508 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "noche_turquesa",
+    "duracion": 43.6,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Juliane_Koepcke",
+      "https://es.wikipedia.org/wiki/Juliane_Koepcke"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
