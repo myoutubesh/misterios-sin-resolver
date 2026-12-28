@@ -21024,5 +21024,73 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-28-short-disappearance-of-maura-murray",
+    "fecha": "2026-12-28T01:16:23+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Disappearance of Maura Murray",
+    "tema_clave": "Disappearance of Maura Murray",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.31,
+    "titulo_yt": "La extraña desaparición de Maura Murray en Nuevo Hampshire #MauraMurray #NuevoHampshire2004 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "noche_turquesa",
+    "duracion": 63.7,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Disappearance_of_Maura_Murray",
+      "https://es.wikipedia.org/wiki/Desaparici%C3%B3n_de_Maura_Murray"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-28-short-rongorongo",
+    "fecha": "2026-12-28T01:26:00+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rongorongo",
+    "tema_clave": "Rongorongo",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 5.08,
+    "titulo_yt": "El misterio de las tablillas que nadie puede leer #Rongorongo #IslaDePascua #Shorts",
+    "estructura": "cronologica",
+    "estilo": "carmesi",
+    "duracion": 58.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Rongorongo",
+      "https://es.wikipedia.org/wiki/Rongo_rongo"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
