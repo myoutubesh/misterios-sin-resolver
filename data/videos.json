@@ -22058,18 +22058,18 @@
   },
   {
     "id": "2026-12-29-short-kryptos",
-    "fecha": "2026-12-29T20:05:30+00:00",
+    "fecha": "2026-12-29T22:11:26+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Kryptos",
     "tema_clave": "Kryptos",
     "categoria": "curiosidades",
-    "interes_wikipedia": 4.9,
-    "titulo_yt": "El misterio del código K4 de Kryptos en la CIA #Kryptos #JimSanborn #Shorts",
+    "interes_wikipedia": 5.16,
+    "titulo_yt": "El secreto de la CIA que nadie ha podido resolver #Kryptos #CIA #Shorts",
     "estructura": "segunda_persona",
-    "estilo": "carmesi",
-    "duracion": 45.2,
-    "escenas": 7,
+    "estilo": "luna_fria",
+    "duracion": 52.8,
+    "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -22081,7 +22081,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.5-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -22089,7 +22089,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.5-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -22166,6 +22166,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-29-short-d-b-cooper",
+    "fecha": "2026-12-29T21:56:41+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "D. B. Cooper",
+    "tema_clave": "D. B. Cooper",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 6.33,
+    "titulo_yt": "El único secuestro aéreo sin resolver de la historia #DBCooper #Vuelo305 #Shorts",
+    "estructura": "cronologica",
+    "estilo": "grabado",
+    "duracion": 53.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/D._B._Cooper",
+      "https://es.wikipedia.org/wiki/D._B._Cooper"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
