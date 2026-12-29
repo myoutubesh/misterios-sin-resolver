@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-29 18:44 UTC*
+*Actualizado: 2026-12-29 19:30 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 519 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 521 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-29 | short | La computadora de 2.000 años: el mecanismo de Anticitera #Anticitera #Grecia #Shorts | error_subida | — |
+| 2026-12-29 | short | Tres secretos reales sobre Área 51 #Area51 #NevadaTestSite #Shorts | error_subida | — |
 | 2026-12-29 | short | Por qué NUNCA debes nombrar a Bloody Mary #BloodyMary #MaryWorth #Shorts | error_subida | — |
 | 2026-12-29 | short | La chica que sobrevivió a una caída libre de 3000 metros #JulianeKoepcke #Lansa508 #Shorts | error_subida | — |
 | 2026-12-29 | largo | El hombre que saltó al vacío y desapareció: El misterio de D. B. Cooper | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-27 | short | El misterio de Göbekli Tepe #GobekliTepe #TurquiaArqueologia #Shorts | error_subida | — |
 | 2026-12-27 | short | El misterio del barco fantasma Mary Celeste #MaryCeleste #Azores1872 #Shorts | error_subida | — |
 | 2026-12-27 | short | El oscuro enigma de los cinco de Yuba #CincoDeYuba #YubaCountyFive #Shorts | error_subida | — |
-| 2026-12-27 | short | El asesino que vivió con sus víctimas / Hinterkaifeck 1922 #Hinterkaifeck #Alemania1922 #Shorts | error_subida | — |
-| 2026-12-27 | short | ¿Paul McCartney murió en 1966? / Leyenda de The Beatles #PaulMcCartney #TheBeatles #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-29T19:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-29T19:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T18:44 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T18:08 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T17:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-29T04:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T04:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T03:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T03:41 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 82 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 87 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 char`
-- 2026-12-29T02:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
