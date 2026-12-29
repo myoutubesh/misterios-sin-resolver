@@ -1,16 +1,16 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-29 22:11 UTC*
+*Actualizado: 2026-12-29 22:34 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 525 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 525 | 36 | 3 | 155 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
-| 2026-12-29 | short | El secreto de la CIA que nadie ha podido resolver #Kryptos #CIA #Shorts | error_subida | — |
+| 2026-12-29 | short | El enigma que la CIA no pudo resolver / Kryptos #Kryptos #JimSanborn #Shorts | error_subida | — |
 | 2026-12-29 | short | El único secuestro aéreo sin resolver de la historia #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-29 | short | El escalofriante RITO de Bloody Mary y el espejo #BloodyMary #MariaLaSangrienta #Shorts | error_subida | — |
 | 2026-12-29 | short | El misterio del Triángulo de las Bermudas #BermudaTriangle #Flight19 #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-29T22:33 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
+- 2026-12-29T22:23 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T21:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T21:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T21:07 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-29T19:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T19:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T19:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T18:44 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T18:08 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
