@@ -1,22 +1,22 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-29 03:57 UTC*
+*Actualizado: 2026-12-29 04:48 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 515 | 36 | 3 | 151 | $0.00 |
+| 53 | 17 080 | 515 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-29 | short | El secreto de la isla abandonada de Hashima / Japón #HashimaIsland #Japon1959 #Shorts | error_subida | — |
+| 2026-12-29 | short | El oscuro origen real del Flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
 | 2026-12-29 | short | El misterio del hombre de Somerton / Caso Tamam Shud #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 | 2026-12-29 | short | El astronauta misterioso de Solway Firth / Caso de 1964 #SolwaySpaceman #JimTempleton #Shorts | error_subida | — |
 | 2026-12-29 | short | El misterio de la colonia perdida de Roanoke #Roanoke #ColoniaPerdida #Shorts | error_subida | — |
-| 2026-12-29 | short | La oscura historia real del flautista de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
 | 2026-12-29 | short | ¿Quién hackeó la televisión en 1987? / Incidente Max Headroom #MaxHeadroom #Chicago1987 #Shorts | error_subida | — |
 | 2026-12-29 | short | La misteriosa desaparición de Ambrose Bierce en 1913 #AmbroseBierce #Mexico1913 #Shorts | error_subida | — |
-| 2026-12-29 | short | El misterio de la isla colmena abandonada de Hashima #HashimaIsland #Gunkanjima #Shorts | error_subida | — |
 | 2026-12-29 | short | El asesino del Zodiaco y sus cartas sin descifrar #ZodiacKiller #California1969 #Shorts | error_subida | — |
 | 2026-12-28 | short | El misterio del Holandés Errante / El barco fantasma #HolandesErrante #BarcoFantasma #Shorts | error_subida | — |
 | 2026-12-28 | short | El misterio de Göbekli Tepe: El templo más antiguo #GobekliTepe #TurquiaArqueologia #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-29T04:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-29T04:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T03:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T03:41 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 82 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 87 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 char`
 - 2026-12-29T02:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-29T01:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T00:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T00:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T00:19 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T00:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
