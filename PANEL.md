@@ -1,20 +1,21 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-29 20:17 UTC*
+*Actualizado: 2026-12-29 21:15 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 523 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 524 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-29 | short | El escalofriante RITO de Bloody Mary y el espejo #BloodyMary #MariaLaSangrienta #Shorts | error_subida | — |
+| 2026-12-29 | short | El misterio del Triángulo de las Bermudas #BermudaTriangle #Flight19 #Shorts | error_subida | — |
 | 2026-12-29 | short | El misterio de The Hum: el sonido que casi nadie escucha #TheHum #TaosHum #Shorts | error_subida | — |
 | 2026-12-29 | short | El misterio del código K4 de Kryptos en la CIA #Kryptos #JimSanborn #Shorts | error_subida | — |
 | 2026-12-29 | short | La computadora de 2.000 años: el mecanismo de Anticitera #Anticitera #Grecia #Shorts | error_subida | — |
 | 2026-12-29 | short | Tres secretos reales sobre Área 51 #Area51 #NevadaTestSite #Shorts | error_subida | — |
-| 2026-12-29 | short | Por qué NUNCA debes nombrar a Bloody Mary #BloodyMary #MaryWorth #Shorts | error_subida | — |
 | 2026-12-29 | short | La chica que sobrevivió a una caída libre de 3000 metros #JulianeKoepcke #Lansa508 #Shorts | error_subida | — |
 | 2026-12-29 | largo | El hombre que saltó al vacío y desapareció: El misterio de D. B. Cooper | error_subida | — |
 | 2026-12-29 | largo | 7 misteriosas DESAPARICIONES que nadie ha podido explicar jamás | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-27 | short | El misterio del Zumbido que solo el 2% puede escuchar / The Hum #ZumbidoTaos #AucklandHum #Shorts | error_subida | — |
 | 2026-12-27 | short | El secreto militar detrás del Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-27 | short | La verdad detrás del Triángulo de las Bermudas #TrianguloDeLasBermudas #Vuelo19 #Shorts | error_subida | — |
-| 2026-12-27 | short | El misterio de Göbekli Tepe #GobekliTepe #TurquiaArqueologia #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-29T21:07 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-29T20:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T20:07 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T19:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T19:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-29T18:08 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T17:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T11:06 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T09:59 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T04:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
