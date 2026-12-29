@@ -1,6 +1,6 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-29 22:34 UTC*
+*Actualizado: 2026-12-29 23:56 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
@@ -10,6 +10,8 @@
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-29 | short | El misterio del Hombre de Somerton / Caso Tamam Shud #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
+| 2026-12-29 | short | El enigma sin resolver del asesino del Zodiaco #ZodiacKiller #California1969 #Shorts | error_subida | — |
 | 2026-12-29 | short | El enigma que la CIA no pudo resolver / Kryptos #Kryptos #JimSanborn #Shorts | error_subida | — |
 | 2026-12-29 | short | El único secuestro aéreo sin resolver de la historia #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-29 | short | El escalofriante RITO de Bloody Mary y el espejo #BloodyMary #MariaLaSangrienta #Shorts | error_subida | — |
@@ -22,12 +24,10 @@
 | 2026-12-29 | largo | 7 misteriosas DESAPARICIONES que nadie ha podido explicar jamás | error_subida | — |
 | 2026-12-29 | short | El secreto de la isla abandonada de Hashima / Japón #HashimaIsland #Japon1959 #Shorts | error_subida | — |
 | 2026-12-29 | short | El oscuro origen real del Flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
-| 2026-12-29 | short | El misterio del hombre de Somerton / Caso Tamam Shud #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 | 2026-12-29 | short | El astronauta misterioso de Solway Firth / Caso de 1964 #SolwaySpaceman #JimTempleton #Shorts | error_subida | — |
 | 2026-12-29 | short | El misterio de la colonia perdida de Roanoke #Roanoke #ColoniaPerdida #Shorts | error_subida | — |
 | 2026-12-29 | short | ¿Quién hackeó la televisión en 1987? / Incidente Max Headroom #MaxHeadroom #Chicago1987 #Shorts | error_subida | — |
 | 2026-12-29 | short | La misteriosa desaparición de Ambrose Bierce en 1913 #AmbroseBierce #Mexico1913 #Shorts | error_subida | — |
-| 2026-12-29 | short | El asesino del Zodiaco y sus cartas sin descifrar #ZodiacKiller #California1969 #Shorts | error_subida | — |
 | 2026-12-28 | short | El misterio del Holandés Errante / El barco fantasma #HolandesErrante #BarcoFantasma #Shorts | error_subida | — |
 | 2026-12-28 | short | El misterio de Göbekli Tepe: El templo más antiguo #GobekliTepe #TurquiaArqueologia #Shorts | error_subida | — |
 | 2026-12-28 | short | ¿Cambia el cerebro tu identidad? El caso Phineas Gage #PhineasGage #Vermont1848 #Shorts | error_subida | — |
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-29T23:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-29T23:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T22:33 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-29T22:23 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T21:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-29T20:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T20:07 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T19:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T19:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T19:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
