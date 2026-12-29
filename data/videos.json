@@ -22055,5 +22055,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-29-short-kryptos",
+    "fecha": "2026-12-29T20:05:30+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Kryptos",
+    "tema_clave": "Kryptos",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 4.9,
+    "titulo_yt": "El misterio del código K4 de Kryptos en la CIA #Kryptos #JimSanborn #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "carmesi",
+    "duracion": 45.2,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Kryptos",
+      "https://es.wikipedia.org/wiki/Kryptos"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-29-short-the-hum",
+    "fecha": "2026-12-29T20:17:08+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The Hum",
+    "tema_clave": "The Hum",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 4.24,
+    "titulo_yt": "El misterio de The Hum: el sonido que casi nadie escucha #TheHum #TaosHum #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 47.6,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/The_Hum",
+      "https://es.wikipedia.org/wiki/El_Zumbido"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
