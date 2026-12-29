@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-29 02:00 UTC*
+*Actualizado: 2026-12-29 02:58 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 512 | 36 | 3 | 152 | $0.00 |
+| 53 | 17 080 | 514 | 36 | 3 | 151 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-29 | short | El astronauta misterioso de Solway Firth / Caso de 1964 #SolwaySpaceman #JimTempleton #Shorts | error_subida | — |
+| 2026-12-29 | short | El misterio de la colonia perdida de Roanoke #Roanoke #ColoniaPerdida #Shorts | error_subida | — |
 | 2026-12-29 | short | La oscura historia real del flautista de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
 | 2026-12-29 | short | ¿Quién hackeó la televisión en 1987? / Incidente Max Headroom #MaxHeadroom #Chicago1987 #Shorts | error_subida | — |
 | 2026-12-29 | short | La misteriosa desaparición de Ambrose Bierce en 1913 #AmbroseBierce #Mexico1913 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-27 | short | El misterio del extraterrestre de Varginha #Varginha1996 #ETdeVarginha #Shorts | error_subida | — |
 | 2026-12-27 | largo | 7 LEYENDAS del Perú y misterios andinos que estremecen | error_subida | — |
 | 2026-12-26 | short | Göbekli Tepe y sus tres secretos ocultos #GobekliTepe #TurquiaArqueologia #Shorts | error_subida | — |
-| 2026-12-26 | short | La teoría del reemplazo de Paul McCartney / Paul is Dead #PaulIsDead #Beatles #Shorts | error_subida | — |
-| 2026-12-26 | short | ¿Sobrevivieron los 5 niños Sodder al incendio de 1945? #NinosSodder #Fayetteville1945 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-29T02:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-29T02:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T01:59 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-29T01:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T00:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-29T00:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-28T23:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-28T23:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-28T22:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-28T22:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

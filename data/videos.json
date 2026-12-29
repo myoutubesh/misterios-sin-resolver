@@ -21637,5 +21637,97 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-29-short-roanoke-colony",
+    "fecha": "2026-12-29T02:46:42+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Roanoke Colony",
+    "tema_clave": "Roanoke Colony",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.36,
+    "titulo_yt": "El misterio de la colonia perdida de Roanoke #Roanoke #ColoniaPerdida #Shorts",
+    "estructura": "pregunta",
+    "estilo": "grabado",
+    "duracion": 42.5,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Roanoke_Colony",
+      "https://es.wikipedia.org/wiki/Colonia_de_Roanoke"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-29-short-solway-firth-spaceman",
+    "fecha": "2026-12-29T02:58:36+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Solway Firth Spaceman",
+    "tema_clave": "Solway Firth Spaceman",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.69,
+    "titulo_yt": "El astronauta misterioso de Solway Firth | Caso de 1964 #SolwaySpaceman #JimTempleton #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 57.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Solway_Firth_Spaceman",
+      "https://es.wikipedia.org/wiki/Solway_Firth_Spaceman"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
