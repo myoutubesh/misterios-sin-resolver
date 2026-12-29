@@ -21511,5 +21511,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-29-short-ambrose-bierce",
+    "fecha": "2026-12-29T00:57:24+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Ambrose Bierce",
+    "tema_clave": "Ambrose Bierce",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.15,
+    "titulo_yt": "La misteriosa desaparición de Ambrose Bierce en 1913 #AmbroseBierce #Mexico1913 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 44.3,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Ambrose_Bierce",
+      "https://es.wikipedia.org/wiki/Ambrose_Bierce"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-29-short-max-headroom-signal-hijackings",
+    "fecha": "2026-12-29T01:13:00+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Max Headroom signal hijackings",
+    "tema_clave": "Max Headroom signal hijacking",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 4.33,
+    "titulo_yt": "¿Quién hackeó la televisión en 1987? | Incidente Max Headroom #MaxHeadroom #Chicago1987 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "carmesi",
+    "duracion": 60.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Max_Headroom_signal_hijackings",
+      "https://es.wikipedia.org/wiki/Incidente_Max_Headroom"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

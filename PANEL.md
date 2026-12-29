@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-29 00:25 UTC*
+*Actualizado: 2026-12-29 01:13 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 509 | 36 | 3 | 151 | $0.00 |
+| 53 | 17 080 | 511 | 36 | 3 | 151 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-29 | short | ¿Quién hackeó la televisión en 1987? / Incidente Max Headroom #MaxHeadroom #Chicago1987 #Shorts | error_subida | — |
+| 2026-12-29 | short | La misteriosa desaparición de Ambrose Bierce en 1913 #AmbroseBierce #Mexico1913 #Shorts | error_subida | — |
 | 2026-12-29 | short | El misterio de la isla colmena abandonada de Hashima #HashimaIsland #Gunkanjima #Shorts | error_subida | — |
 | 2026-12-29 | short | El asesino del Zodiaco y sus cartas sin descifrar #ZodiacKiller #California1969 #Shorts | error_subida | — |
 | 2026-12-28 | short | El misterio del Holandés Errante / El barco fantasma #HolandesErrante #BarcoFantasma #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-26 | short | La teoría del reemplazo de Paul McCartney / Paul is Dead #PaulIsDead #Beatles #Shorts | error_subida | — |
 | 2026-12-26 | short | ¿Sobrevivieron los 5 niños Sodder al incendio de 1945? #NinosSodder #Fayetteville1945 #Shorts | error_subida | — |
 | 2026-12-26 | short | El misterio de Jack el saltarín de Londres #SpringHeeledJack #Londres1837 #Shorts | error_subida | — |
-| 2026-12-26 | short | El misterio de las piedras que se mueven solas en California #SailingStones #RacetrackPlaya #Shorts | error_subida | — |
-| 2026-12-26 | short | El misterio de D. B. Cooper y el avión secuestrado #DBCooper #Vuelo305 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-29T00:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-29T00:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T00:19 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T00:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-28T23:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-28T22:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-28T21:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-28T21:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-28T21:27 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-28T20:55 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
