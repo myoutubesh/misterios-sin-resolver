@@ -21771,5 +21771,121 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-29-largo-7-desapariciones-que-nadie-ha-podido-explicar",
+    "fecha": "2026-12-29T11:01:56+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "7 desapariciones que nadie ha podido explicar",
+    "tema_clave": "lista:desapariciones:Bass Strait Triangle|Bennington Triangle|Bermuda Triangle|Capitol Hill mystery soda machine|Mary Celeste|Roanoke Colony|Speculation on the disappearance of Amelia Earhart and Fred Noonan",
+    "categoria": "lista_desapariciones",
+    "interes_wikipedia": null,
+    "titulo_yt": "7 misteriosas DESAPARICIONES que nadie ha podido explicar jamás",
+    "estructura": null,
+    "estilo": "grabado",
+    "duracion": 858.1,
+    "escenas": 91,
+    "clips_reales": 54,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Mary_Celeste",
+      "https://es.wikipedia.org/wiki/Mary_Celeste",
+      "https://en.wikipedia.org/wiki/Roanoke_Colony",
+      "https://es.wikipedia.org/wiki/Colonia_de_Roanoke",
+      "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+      "https://es.wikipedia.org/wiki/Tri%C3%A1ngulo_de_las_Bermudas",
+      "https://en.wikipedia.org/wiki/Speculation_on_the_disappearance_of_Amelia_Earhart_and_Fred_Noonan",
+      "https://en.wikipedia.org/wiki/Capitol_Hill_mystery_soda_machine",
+      "https://es.wikipedia.org/wiki/M%C3%A1quina_misteriosa_de_refrescos_de_Capitol_Hill",
+      "https://en.wikipedia.org/wiki/Bennington_Triangle",
+      "https://es.wikipedia.org/wiki/Tri%C3%A1ngulo_de_Bennington",
+      "https://en.wikipedia.org/wiki/Bass_Strait_Triangle"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false,
+    "tipo_largo": "lista",
+    "miniatura_estilo": "lista",
+    "lista_id": "desapariciones",
+    "casos": [
+      "Mary Celeste",
+      "Roanoke Colony",
+      "Bermuda Triangle",
+      "Speculation on the disappearance of Amelia Earhart and Fred Noonan",
+      "Capitol Hill mystery soda machine",
+      "Bennington Triangle",
+      "Bass Strait Triangle"
+    ]
+  },
+  {
+    "id": "2026-12-29-largo-d-b-cooper",
+    "fecha": "2026-12-29T12:16:45+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "D. B. Cooper",
+    "tema_clave": "D. B. Cooper",
+    "categoria": "casos_sin_resolver",
+    "interes_wikipedia": 5.06,
+    "titulo_yt": "El hombre que saltó al vacío y desapareció: El misterio de D. B. Cooper",
+    "estructura": null,
+    "estilo": "luna_fria",
+    "duracion": 766.7,
+    "escenas": 65,
+    "clips_reales": 38,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/D._B._Cooper",
+      "https://es.wikipedia.org/wiki/D._B._Cooper"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false,
+    "tipo_largo": "caso",
+    "miniatura_estilo": "vhs"
   }
 ]
