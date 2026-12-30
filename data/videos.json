@@ -22351,5 +22351,49 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-30-largo-yuba-county-five",
+    "fecha": "2026-12-30T11:03:49+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "Yuba County Five",
+    "tema_clave": "Yuba County Five",
+    "categoria": "desapariciones",
+    "interes_wikipedia": 5.12,
+    "titulo_yt": "El misterio de los cinco de Yuba County: la tragedia de la Sierra Nevada",
+    "estructura": null,
+    "estilo": "luna_fria",
+    "duracion": 853.6,
+    "escenas": 92,
+    "clips_reales": 55,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Yuba_County_Five",
+      "https://es.wikipedia.org/wiki/Cinco_de_Yuba"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false,
+    "tipo_largo": "caso",
+    "miniatura_estilo": "vhs"
   }
 ]
