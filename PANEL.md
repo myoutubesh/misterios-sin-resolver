@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-30 11:17 UTC*
+*Actualizado: 2026-12-30 18:00 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 530 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 532 | 36 | 3 | 154 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-30 | short | El enigma de las luces de Brown Mountain #BrownMountain #CarolinaDelNorte #Shorts | error_subida | — |
+| 2026-12-30 | short | El soldado que siguió en guerra 29 años #HirooOnoda #IslaLubang #Shorts | error_subida | — |
 | 2026-12-30 | largo | El misterio de los cinco de Yuba County: la tragedia de la Sierra Nevada | error_subida | — |
 | 2026-12-30 | short | El misterio de Brandon Swanson / Desapariciones #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
 | 2026-12-30 | short | El asesino que hizo sonar el jazz / Hachero de Nueva Orleans #HacheroNuevaOrleans #NuevaOrleans1919 | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-28 | short | ¿Cambia el cerebro tu identidad? El caso Phineas Gage #PhineasGage #Vermont1848 #Shorts | error_subida | — |
 | 2026-12-28 | short | El misterio de las luces de Brown Mountain #BrownMountain #CarolinaDelNorte #Shorts | error_subida | — |
 | 2026-12-28 | short | El misterio real tras la leyenda de Hamelín #Hamelin1284 #Alemania #Shorts | error_subida | — |
-| 2026-12-28 | short | El misterio de D. B. Cooper y el salto imposible #DBCooper #Vuelo305 #Shorts | error_subida | — |
-| 2026-12-28 | short | La joven que cayó de 3000 metros / LANSA 508 #JulianeKoepcke #LANSA508 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-30T17:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-30T17:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T11:08 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1544 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1086 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2026-12-30T09:51 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T03:04 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
@@ -61,5 +63,3 @@
 - 2026-12-30T01:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T01:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T00:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T23:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T23:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
