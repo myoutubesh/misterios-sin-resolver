@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-30 01:17 UTC*
+*Actualizado: 2026-12-30 02:17 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 527 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 529 | 36 | 3 | 155 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-30 | short | El misterio de Brandon Swanson / Desapariciones #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
+| 2026-12-30 | short | El asesino que hizo sonar el jazz / Hachero de Nueva Orleans #HacheroNuevaOrleans #NuevaOrleans1919 | error_subida | — |
 | 2026-12-30 | short | El misterio de Mike, el pollo que vivió sin cabeza #MikeTheChicken #FruitaColorado #Shorts | error_subida | — |
 | 2026-12-30 | short | El oscuro y real origen del flautista de Hamelín #Hamelin1284 #FlautistaDeHamelin #Shorts | error_subida | — |
 | 2026-12-29 | short | El misterio del Hombre de Somerton / Caso Tamam Shud #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-28 | short | El misterio de D. B. Cooper y el salto imposible #DBCooper #Vuelo305 #Shorts | error_subida | — |
 | 2026-12-28 | short | La joven que cayó de 3000 metros / LANSA 508 #JulianeKoepcke #LANSA508 #Shorts | error_subida | — |
 | 2026-12-28 | short | El misterio de El Silbón en los Llanos #ElSilbon #LlanosVenezolanos #Shorts | error_subida | — |
-| 2026-12-28 | short | El misterio de las tablillas que nadie puede leer #Rongorongo #IslaDePascua #Shorts | error_subida | — |
-| 2026-12-28 | short | La extraña desaparición de Maura Murray en Nuevo Hampshire #MauraMurray #NuevoHampshire2004 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-30T02:08 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-30T01:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T01:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T00:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T23:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-29T22:23 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T21:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T21:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T21:07 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T20:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
