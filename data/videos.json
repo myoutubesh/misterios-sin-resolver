@@ -22562,5 +22562,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-30-short-varginha-ufo-incident",
+    "fecha": "2026-12-30T20:41:00+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Varginha UFO incident",
+    "tema_clave": "Varginha UFO incident",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.87,
+    "titulo_yt": "El misterio alienígena de Varginha que paralizó Brasil #CasoVarginha #Varginha1996 #Shorts",
+    "estructura": "pregunta",
+    "estilo": "noche_turquesa",
+    "duracion": 47.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Varginha_UFO_incident",
+      "https://es.wikipedia.org/wiki/Incidente_ovni_de_Varginha"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-30-short-hessdalen-lights",
+    "fecha": "2026-12-30T21:09:57+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hessdalen lights",
+    "tema_clave": "Hessdalen lights",
+    "categoria": "fenomenos",
+    "interes_wikipedia": 3.81,
+    "titulo_yt": "El misterio de las luces de Hessdalen #Hessdalen #Noruega #Shorts",
+    "estructura": "pregunta",
+    "estilo": "grabado",
+    "duracion": 60.0,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hessdalen_lights",
+      "https://es.wikipedia.org/wiki/Luces_de_Hessdalen"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

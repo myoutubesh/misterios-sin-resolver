@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-30 19:50 UTC*
+*Actualizado: 2026-12-30 21:09 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 534 | 36 | 3 | 154 | $0.00 |
+| 53 | 17 080 | 536 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-30 | short | El misterio de las luces de Hessdalen #Hessdalen #Noruega #Shorts | error_subida | — |
+| 2026-12-30 | short | El misterio alienígena de Varginha que paralizó Brasil #CasoVarginha #Varginha1996 #Shorts | error_subida | — |
 | 2026-12-30 | short | ¿Siguió combatiendo sin saber que la guerra terminó? #HirooOnoda #SegundaGuerraMundial #Shorts | error_subida | — |
 | 2026-12-30 | short | El extraño caso de la peste del baile de 1518 #PesteDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
 | 2026-12-30 | short | El misterio de los 130 niños de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-29 | short | ¿Quién hackeó la televisión en 1987? / Incidente Max Headroom #MaxHeadroom #Chicago1987 #Shorts | error_subida | — |
 | 2026-12-29 | short | La misteriosa desaparición de Ambrose Bierce en 1913 #AmbroseBierce #Mexico1913 #Shorts | error_subida | — |
 | 2026-12-28 | short | El misterio del Holandés Errante / El barco fantasma #HolandesErrante #BarcoFantasma #Shorts | error_subida | — |
-| 2026-12-28 | short | El misterio de Göbekli Tepe: El templo más antiguo #GobekliTepe #TurquiaArqueologia #Shorts | error_subida | — |
-| 2026-12-28 | short | ¿Cambia el cerebro tu identidad? El caso Phineas Gage #PhineasGage #Vermont1848 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-30T20:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-30T20:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T19:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T19:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T18:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-30T17:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T17:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T11:08 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1544 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1086 palabras (esperaba 1800-3400) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
-- 2026-12-30T09:51 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-30T03:04 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
