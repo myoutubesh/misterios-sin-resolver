@@ -22398,17 +22398,17 @@
   },
   {
     "id": "2026-12-30-short-hiroo-onoda",
-    "fecha": "2026-12-30T17:50:11+00:00",
+    "fecha": "2026-12-30T19:50:37+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Hiroo Onoda",
     "tema_clave": "Hiroo Onoda",
     "categoria": "historias",
-    "interes_wikipedia": 5.68,
-    "titulo_yt": "El soldado que siguió en guerra 29 años #HirooOnoda #IslaLubang #Shorts",
-    "estructura": "cronologica",
-    "estilo": "archivo_antiguo",
-    "duracion": 67.5,
+    "interes_wikipedia": 5.54,
+    "titulo_yt": "¿Siguió combatiendo sin saber que la guerra terminó? #HirooOnoda #SegundaGuerraMundial #Shorts",
+    "estructura": "pregunta",
+    "estilo": "noche_turquesa",
+    "duracion": 74.4,
     "escenas": 9,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -22421,7 +22421,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -22429,7 +22429,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -22505,6 +22505,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-30-short-dancing-plague-of-1518",
+    "fecha": "2026-12-30T19:38:28+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Dancing plague of 1518",
+    "tema_clave": "Dancing plague of 1518",
+    "categoria": "leyendas",
+    "interes_wikipedia": 5.75,
+    "titulo_yt": "El extraño caso de la peste del baile de 1518 #PesteDelBaile #Estrasburgo1518 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "luna_fria",
+    "duracion": 56.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+      "https://es.wikipedia.org/wiki/Epidemia_de_baile_de_1518"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
