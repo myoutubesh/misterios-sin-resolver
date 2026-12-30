@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-30 22:51 UTC*
+*Actualizado: 2026-12-30 23:50 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 540 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 541 | 36 | 3 | 155 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-30 | short | La increíble caída de 3000 metros de Juliane Koepcke #JulianeKoepcke #LANSA508 #Shorts | error_subida | — |
+| 2026-12-30 | short | ¿Qué pasó con los niños de Hamelín? #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
 | 2026-12-30 | short | El misterio sin resolver del Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller #Shorts | error_subida | — |
 | 2026-12-30 | short | El secreto de Groom Lake y el Área 51 #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-30 | short | El misterio de la escritura del Indo que nadie puede leer #EscrituraIndo #Harappa #Shorts | error_subida | — |
@@ -18,7 +20,6 @@
 | 2026-12-30 | short | El misterio alienígena de Varginha que paralizó Brasil #CasoVarginha #Varginha1996 #Shorts | error_subida | — |
 | 2026-12-30 | short | ¿Siguió combatiendo sin saber que la guerra terminó? #HirooOnoda #SegundaGuerraMundial #Shorts | error_subida | — |
 | 2026-12-30 | short | El extraño caso de la peste del baile de 1518 #PesteDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
-| 2026-12-30 | short | El misterio de los 130 niños de Hamelín #FlautistaDeHamelin #Hamelin1284 #Shorts | error_subida | — |
 | 2026-12-30 | short | El misterio sin resolver del Triángulo de las Bermudas #BermudaTriangle #Vuelo19 #Shorts | error_subida | — |
 | 2026-12-30 | short | El enigma de las luces de Brown Mountain #BrownMountain #CarolinaDelNorte #Shorts | error_subida | — |
 | 2026-12-30 | largo | El misterio de los cinco de Yuba County: la tragedia de la Sierra Nevada | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-29 | largo | 7 misteriosas DESAPARICIONES que nadie ha podido explicar jamás | error_subida | — |
 | 2026-12-29 | short | El secreto de la isla abandonada de Hashima / Japón #HashimaIsland #Japon1959 #Shorts | error_subida | — |
 | 2026-12-29 | short | El oscuro origen real del Flautista de Hamelín #FlautistaDeHamelin #Alemania1284 #Shorts | error_subida | — |
-| 2026-12-29 | short | El astronauta misterioso de Solway Firth / Caso de 1964 #SolwaySpaceman #JimTempleton #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-30T23:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-30T23:32 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T22:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T22:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T21:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-30T20:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T19:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T19:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-30T18:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-30T18:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
