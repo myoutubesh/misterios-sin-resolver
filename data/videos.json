@@ -22646,5 +22646,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-30-short-richat-structure",
+    "fecha": "2026-12-30T21:27:51+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Richat Structure",
+    "tema_clave": "Richat Structure",
+    "categoria": "lugares",
+    "interes_wikipedia": 5.18,
+    "titulo_yt": "El misterio de los círculos de Richat en África #EstructuraDeRichat #OjoDelSahara #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "luna_fria",
+    "duracion": 51.0,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Richat_Structure",
+      "https://es.wikipedia.org/wiki/Estructura_de_Richat"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-30-short-indus-script",
+    "fecha": "2026-12-30T21:43:57+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Indus script",
+    "tema_clave": "Indus script",
+    "categoria": "civilizaciones",
+    "interes_wikipedia": 4.83,
+    "titulo_yt": "El misterio de la escritura del Indo que nadie puede leer #EscrituraIndo #Harappa #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "archivo_antiguo",
+    "duracion": 51.9,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Indus_script",
+      "https://es.wikipedia.org/wiki/Escritura_del_Indo"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
