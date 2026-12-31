@@ -1,15 +1,16 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-31 03:27 UTC*
+*Actualizado: 2026-12-31 11:06 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 544 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 545 | 36 | 3 | 155 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-31 | largo | 7 criaturas que la CIENCIA no ha podido demostrar | error_subida | — |
 | 2026-12-31 | short | El secreto militar de Groom Lake #Area51 #GroomLake #Shorts | error_subida | — |
 | 2026-12-31 | short | El Silbón: el presagio que suena lejano #ElSilbon #Venezuela #Shorts | error_subida | — |
 | 2026-12-31 | short | El misterio de Spring Heeled Jack / El saltarín de Londres #SpringHeeledJack #Londres1837 #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-29 | short | La computadora de 2.000 años: el mecanismo de Anticitera #Anticitera #Grecia #Shorts | error_subida | — |
 | 2026-12-29 | short | Tres secretos reales sobre Área 51 #Area51 #NevadaTestSite #Shorts | error_subida | — |
 | 2026-12-29 | short | La chica que sobrevivió a una caída libre de 3000 metros #JulianeKoepcke #Lansa508 #Shorts | error_subida | — |
-| 2026-12-29 | largo | El hombre que saltó al vacío y desapareció: El misterio de D. B. Cooper | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-31T10:51 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1659 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1673 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
+- 2026-12-31T09:50 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T03:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T03:07 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T01:53 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
@@ -61,5 +63,3 @@
 - 2026-12-31T00:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T23:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T23:32 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-30T22:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-30T22:27 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

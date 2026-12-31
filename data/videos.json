@@ -22974,5 +22974,70 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-31-largo-7-criaturas-que-la-ciencia-no-ha-podido-demostrar",
+    "fecha": "2026-12-31T10:46:04+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "7 criaturas que la ciencia no ha podido demostrar",
+    "tema_clave": "lista:criptidos:Black-eyed children|Dover Demon|Igopogo|Monkey-man of Delhi|Popobawa|Rod (optical phenomenon)|U-28 creature",
+    "categoria": "lista_criptidos",
+    "interes_wikipedia": null,
+    "titulo_yt": "7 criaturas que la CIENCIA no ha podido demostrar",
+    "estructura": null,
+    "estilo": "grabado",
+    "duracion": 787.4,
+    "escenas": 84,
+    "clips_reales": 50,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Dover_Demon",
+      "https://es.wikipedia.org/wiki/Demonio_de_Dover",
+      "https://en.wikipedia.org/wiki/Black-eyed_children",
+      "https://es.wikipedia.org/wiki/Ni%C3%B1os_de_ojos_negros",
+      "https://en.wikipedia.org/wiki/Monkey-man_of_Delhi",
+      "https://es.wikipedia.org/wiki/Hombre_mono_de_Nueva_Delhi",
+      "https://en.wikipedia.org/wiki/Popobawa",
+      "https://es.wikipedia.org/wiki/Popobawa",
+      "https://en.wikipedia.org/wiki/Rod_(optical_phenomenon)",
+      "https://es.wikipedia.org/wiki/Rod_(criptozoolog%C3%ADa_y_ufolog%C3%ADa)",
+      "https://en.wikipedia.org/wiki/U-28_creature",
+      "https://en.wikipedia.org/wiki/Igopogo",
+      "https://es.wikipedia.org/wiki/Igopogo"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false,
+    "tipo_largo": "lista",
+    "miniatura_estilo": "lista",
+    "lista_id": "criptidos",
+    "casos": [
+      "Dover Demon",
+      "Black-eyed children",
+      "Monkey-man of Delhi",
+      "Popobawa",
+      "Rod (optical phenomenon)",
+      "U-28 creature",
+      "Igopogo"
+    ]
   }
 ]
