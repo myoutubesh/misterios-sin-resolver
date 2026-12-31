@@ -1,17 +1,18 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-31 19:30 UTC*
+*Actualizado: 2026-12-31 20:06 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 547 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 548 | 36 | 3 | 154 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-31 | short | Tres detalles inquietantes de la leyenda de El Silbón #ElSilbon #LeyendasDeVenezuela #Shorts | error_subida | — |
+| 2026-12-31 | short | ¿Quién fue el Asesino del Zodiaco? #ZodiacKiller #SanFrancisco1969 #Shorts | error_subida | — |
 | 2026-12-31 | short | El misterioso atacante victoriano que escupía fuego azul #SpringHeeledJack #Londres1838 #Shorts | error_subida | — |
-| 2026-12-31 | short | La aterradora leyenda de El Silbón #ElSilbon #Venezuela #Shorts | error_subida | — |
 | 2026-12-31 | short | El mito real tras el Triángulo de las Bermudas #BermudaTriangle #Vuelo19 #Shorts | error_subida | — |
 | 2026-12-31 | short | El secreto de las luces de Brown Mountain #BrownMountain #CarolinaDelNorte #Shorts | error_subida | — |
 | 2026-12-31 | largo | 7 criaturas que la CIENCIA no ha podido demostrar | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-29 | short | El escalofriante RITO de Bloody Mary y el espejo #BloodyMary #MariaLaSangrienta #Shorts | error_subida | — |
 | 2026-12-29 | short | El misterio del Triángulo de las Bermudas #BermudaTriangle #Flight19 #Shorts | error_subida | — |
 | 2026-12-29 | short | El misterio de The Hum: el sonido que casi nadie escucha #TheHum #TaosHum #Shorts | error_subida | — |
-| 2026-12-29 | short | La computadora de 2.000 años: el mecanismo de Anticitera #Anticitera #Grecia #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-31T19:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-31T19:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T19:17 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T18:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T18:36 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-31T10:51 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1659 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1673 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2026-12-31T09:50 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T03:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-31T03:07 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-31T01:53 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`

@@ -22943,18 +22943,18 @@
   },
   {
     "id": "2026-12-31-short-el-silbon",
-    "fecha": "2026-12-31T19:15:31+00:00",
+    "fecha": "2026-12-31T20:06:29+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "El Silbón",
     "tema_clave": "El Silbón",
     "categoria": "leyendas",
-    "interes_wikipedia": 5.41,
-    "titulo_yt": "La aterradora leyenda de El Silbón #ElSilbon #Venezuela #Shorts",
-    "estructura": "cronologica",
-    "estilo": "carmesi",
-    "duracion": 49.3,
-    "escenas": 9,
+    "interes_wikipedia": 4.93,
+    "titulo_yt": "Tres detalles inquietantes de la leyenda de El Silbón #ElSilbon #LeyendasDeVenezuela #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "archivo_antiguo",
+    "duracion": 41.9,
+    "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -22966,7 +22966,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -22974,7 +22974,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.8-flash",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -23123,6 +23123,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-31-short-zodiac-killer",
+    "fecha": "2026-12-31T19:55:32+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Zodiac Killer",
+    "tema_clave": "Zodiac Killer",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 6.19,
+    "titulo_yt": "¿Quién fue el Asesino del Zodiaco? #ZodiacKiller #SanFrancisco1969 #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "luna_fria",
+    "duracion": 42.4,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Zodiac_Killer",
+      "https://es.wikipedia.org/wiki/Asesino_del_Zodiaco"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
