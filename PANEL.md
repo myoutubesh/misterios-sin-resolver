@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2026-12-31 20:57 UTC*
+*Actualizado: 2026-12-31 21:38 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 550 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 552 | 36 | 3 | 154 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-31 | short | Las 5 desapariciones del Triángulo de Bennington #BenningtonTriangle #Vermont1945 #Shorts | error_subida | — |
+| 2026-12-31 | short | El misterio de Cicada 3301 #Cicada3301 #LiberPrimus #Shorts | error_subida | — |
 | 2026-12-31 | short | El Roswell británico de 1980 / Rendlesham #Rendlesham1980 #RAFWoodbridge #Shorts | error_subida | — |
 | 2026-12-31 | short | El perro que esperó casi 10 años en una estación / Hachikō #Hachiko #EstacionShibuya #Shorts | error_subida | — |
 | 2026-12-31 | short | Tres detalles inquietantes de la leyenda de El Silbón #ElSilbon #LeyendasDeVenezuela #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-29 | short | El misterio del Hombre de Somerton / Caso Tamam Shud #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 | 2026-12-29 | short | El enigma sin resolver del asesino del Zodiaco #ZodiacKiller #California1969 #Shorts | error_subida | — |
 | 2026-12-29 | short | El enigma que la CIA no pudo resolver / Kryptos #Kryptos #JimSanborn #Shorts | error_subida | — |
-| 2026-12-29 | short | El único secuestro aéreo sin resolver de la historia #DBCooper #Vuelo305 #Shorts | error_subida | — |
-| 2026-12-29 | short | El escalofriante RITO de Bloody Mary y el espejo #BloodyMary #MariaLaSangrienta #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2026-12-31T21:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-31T21:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T20:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T20:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T19:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2026-12-31T18:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T18:36 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T18:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-31T17:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-31T10:51 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1659 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1673 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
