@@ -22859,17 +22859,17 @@
   },
   {
     "id": "2026-12-31-short-area-51",
-    "fecha": "2026-12-31T00:51:06+00:00",
+    "fecha": "2026-12-31T03:27:06+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Area 51",
     "tema_clave": "Area 51",
     "categoria": "conspiraciones",
-    "interes_wikipedia": 6.14,
-    "titulo_yt": "El secreto guardado en Groom Lake | Área 51 #Area51 #Nevada1955 #Shorts",
+    "interes_wikipedia": 6.21,
+    "titulo_yt": "El secreto militar de Groom Lake #Area51 #GroomLake #Shorts",
     "estructura": "segunda_persona",
-    "estilo": "noche_turquesa",
-    "duracion": 51.5,
+    "estilo": "archivo_antiguo",
+    "duracion": 45.6,
     "escenas": 8,
     "clips_reales": 2,
     "musica": "drone sintetizado",
@@ -22882,7 +22882,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -22925,6 +22925,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-31-short-el-silbon",
+    "fecha": "2026-12-31T03:18:20+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "El Silbón",
+    "tema_clave": "El Silbón",
+    "categoria": "leyendas",
+    "interes_wikipedia": 4.85,
+    "titulo_yt": "El Silbón: el presagio que suena lejano #ElSilbon #Venezuela #Shorts",
+    "estructura": "cronologica",
+    "estilo": "luna_fria",
+    "duracion": 52.2,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/El_Silb%C3%B3n",
+      "https://es.wikipedia.org/wiki/El_Silb%C3%B3n"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
