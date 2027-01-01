@@ -23492,5 +23492,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2027-01-01-short-dancing-plague-of-1518",
+    "fecha": "2027-01-01T19:09:56+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Dancing plague of 1518",
+    "tema_clave": "Dancing plague of 1518",
+    "categoria": "leyendas",
+    "interes_wikipedia": 5.39,
+    "titulo_yt": "El misterio de la plaga del baile de 1518 #PlagaDelBaile1518 #Estrasburgo1518 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "carmesi",
+    "duracion": 63.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+      "https://es.wikipedia.org/wiki/Epidemia_de_baile_de_1518"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2027-01-01-short-hiroo-onoda",
+    "fecha": "2027-01-01T19:20:52+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Hiroo Onoda",
+    "tema_clave": "Hiroo Onoda",
+    "categoria": "historias",
+    "interes_wikipedia": 5.72,
+    "titulo_yt": "El soldado que peleó la guerra hasta 1974 #HirooOnoda #IslaLubang #Shorts",
+    "estructura": "pregunta",
+    "estilo": "luna_fria",
+    "duracion": 62.0,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Hiroo_Onoda",
+      "https://es.wikipedia.org/wiki/Hir%C5%8D_Onoda"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
