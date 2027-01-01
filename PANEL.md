@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2027-01-01 21:24 UTC*
+*Actualizado: 2027-01-01 22:00 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 561 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 563 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2027-01-01 | short | El aterrador origen del ritual del espejo / Bloody Mary #BloodyMary #LeyendasUrbanas #Shorts | error_subida | — |
+| 2027-01-01 | short | Cayó 3000 metros de un avión y sobrevivió a la selva / Vuelo LANSA 508 #JulianeKoepcke #LANSA508 | error_subida | — |
 | 2027-01-01 | short | El misterio de Maura Murray: desvanecida tras chocar #MauraMurray #Woodsville #Shorts | error_subida | — |
 | 2027-01-01 | short | El misterio de la plaga del baile de 1518 #PlagaDelBaile1518 #Estrasburgo1518 #Shorts | error_subida | — |
 | 2027-01-01 | short | El misterio del ser de Varginha en Brasil #Varginha1996 #ETVarginha #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-30 | short | El misterio de los círculos de Richat en África #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
 | 2026-12-30 | short | El misterio de las luces de Hessdalen #Hessdalen #Noruega #Shorts | error_subida | — |
 | 2026-12-30 | short | El misterio alienígena de Varginha que paralizó Brasil #CasoVarginha #Varginha1996 #Shorts | error_subida | — |
-| 2026-12-30 | short | ¿Siguió combatiendo sin saber que la guerra terminó? #HirooOnoda #SegundaGuerraMundial #Shorts | error_subida | — |
-| 2026-12-30 | short | El extraño caso de la peste del baile de 1518 #PesteDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2027-01-01T21:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2027-01-01T21:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T21:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T21:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T19:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2027-01-01T19:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T18:49 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T18:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2027-01-01T18:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2027-01-01T10:18 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1471 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1562 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
