@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2027-01-01 19:20 UTC*
+*Actualizado: 2027-01-01 20:06 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 558 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 560 | 36 | 3 | 153 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2027-01-01 | short | El misterio del ser de Varginha en Brasil #Varginha1996 #ETVarginha #Shorts | error_subida | — |
+| 2027-01-01 | short | El misterioso zumbido global que muy pocos pueden oír / The Hum #TheHum #ZumbidoDeTaos #Shorts | error_subida | — |
 | 2027-01-01 | short | El soldado que peleó la guerra hasta 1974 #HirooOnoda #IslaLubang #Shorts | error_subida | — |
 | 2027-01-01 | short | El misterio de la plaga del baile de 1518 #PlagaDelBaile1518 #Estrasburgo1518 #Shorts | error_subida | — |
 | 2027-01-01 | short | El misterio de las emisoras de números #NumbersStation #AtencionCuba #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-30 | short | ¿Siguió combatiendo sin saber que la guerra terminó? #HirooOnoda #SegundaGuerraMundial #Shorts | error_subida | — |
 | 2026-12-30 | short | El extraño caso de la peste del baile de 1518 #PesteDelBaile #Estrasburgo1518 #Shorts | error_subida | — |
 | 2026-12-30 | short | El misterio sin resolver del Triángulo de las Bermudas #BermudaTriangle #Vuelo19 #Shorts | error_subida | — |
-| 2026-12-30 | short | El enigma de las luces de Brown Mountain #BrownMountain #CarolinaDelNorte #Shorts | error_subida | — |
-| 2026-12-30 | largo | El misterio de los cinco de Yuba County: la tragedia de la Sierra Nevada | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2027-01-01T19:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2027-01-01T19:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T19:11 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T19:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T18:49 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2027-01-01T10:18 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1471 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1562 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2027-01-01T10:11 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1425 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1660 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2027-01-01T03:22 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 84 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lat`
-- 2027-01-01T03:17 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2027-01-01T01:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
