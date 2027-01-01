@@ -23377,18 +23377,18 @@
   },
   {
     "id": "2027-01-01-short-zodiac-killer",
-    "fecha": "2027-01-01T02:07:19+00:00",
+    "fecha": "2027-01-01T22:42:22+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Zodiac Killer",
     "tema_clave": "Zodiac Killer",
     "categoria": "casos_sin_resolver",
-    "interes_wikipedia": 4.86,
-    "titulo_yt": "El misterio del Asesino del Zodiaco | Caso sin resolver #AsesinoDelZodiaco #California1969 #Shorts",
-    "estructura": "cronologica",
-    "estilo": "carmesi",
-    "duracion": 53.0,
-    "escenas": 8,
+    "interes_wikipedia": 5.01,
+    "titulo_yt": "Los tres detalles más oscuros del Zodiaco | Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller",
+    "estructura": "tres_detalles",
+    "estilo": "archivo_antiguo",
+    "duracion": 56.7,
+    "escenas": 7,
     "clips_reales": 2,
     "musica": "drone sintetizado",
     "verificacion": "solo contra Wikipedia (EN y ES)",
@@ -23398,6 +23398,14 @@
     ],
     "costo_usd": 0.0,
     "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
@@ -23779,6 +23787,48 @@
       {
         "proveedor": "gemini",
         "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2027-01-01-short-belmez-faces",
+    "fecha": "2027-01-01T22:34:12+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Bélmez Faces",
+    "tema_clave": "Bélmez Faces",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.67,
+    "titulo_yt": "El misterio de las caras de Bélmez #CarasDeBelmez #Belmez1971 #Shorts",
+    "estructura": "tres_detalles",
+    "estilo": "grabado",
+    "duracion": 46.4,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/B%C3%A9lmez_Faces",
+      "https://es.wikipedia.org/wiki/Caras_de_B%C3%A9lmez"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,

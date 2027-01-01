@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2027-01-01 22:00 UTC*
+*Actualizado: 2027-01-01 22:42 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 563 | 36 | 3 | 153 | $0.00 |
+| 53 | 17 080 | 564 | 36 | 3 | 155 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2027-01-01 | short | Los tres detalles más oscuros del Zodiaco / Asesino del Zodiaco #AsesinoDelZodiaco #ZodiacKiller | error_subida | — |
+| 2027-01-01 | short | El misterio de las caras de Bélmez #CarasDeBelmez #Belmez1971 #Shorts | error_subida | — |
 | 2027-01-01 | short | El aterrador origen del ritual del espejo / Bloody Mary #BloodyMary #LeyendasUrbanas #Shorts | error_subida | — |
 | 2027-01-01 | short | Cayó 3000 metros de un avión y sobrevivió a la selva / Vuelo LANSA 508 #JulianeKoepcke #LANSA508 | error_subida | — |
 | 2027-01-01 | short | El misterio de Maura Murray: desvanecida tras chocar #MauraMurray #Woodsville #Shorts | error_subida | — |
@@ -19,7 +21,6 @@
 | 2027-01-01 | short | El soldado que peleó la guerra hasta 1974 #HirooOnoda #IslaLubang #Shorts | error_subida | — |
 | 2027-01-01 | short | El misterio de las emisoras de números #NumbersStation #AtencionCuba #Shorts | error_subida | — |
 | 2027-01-01 | short | El misterio de Jack el Saltarín de Londres #SpringHeeledJack #Londres1837 #Shorts | error_subida | — |
-| 2027-01-01 | short | El misterio del Asesino del Zodiaco / Caso sin resolver #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-31 | short | El soldado que peleó la guerra durante 29 años / Hiroo Onoda #HirooOnoda #Japon1974 #Shorts | error_subida | — |
 | 2026-12-31 | short | El misterio de las luces de Brown Mountain #BrownMountain #CarolinaDelNorte #Shorts | error_subida | — |
 | 2026-12-31 | short | Las 5 desapariciones del Triángulo de Bennington #BenningtonTriangle #Vermont1945 #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-30 | short | El misterio de la escritura del Indo que nadie puede leer #EscrituraIndo #Harappa #Shorts | error_subida | — |
 | 2026-12-30 | short | El misterio de los círculos de Richat en África #EstructuraDeRichat #OjoDelSahara #Shorts | error_subida | — |
 | 2026-12-30 | short | El misterio de las luces de Hessdalen #Hessdalen #Noruega #Shorts | error_subida | — |
-| 2026-12-30 | short | El misterio alienígena de Varginha que paralizó Brasil #CasoVarginha #Varginha1996 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2027-01-01T22:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2027-01-01T22:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T21:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T21:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T21:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -61,5 +63,3 @@
 - 2027-01-01T19:47 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T19:11 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T19:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2027-01-01T18:49 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2027-01-01T18:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
