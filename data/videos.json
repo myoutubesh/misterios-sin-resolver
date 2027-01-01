@@ -23408,5 +23408,89 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2027-01-01-short-spring-heeled-jack",
+    "fecha": "2027-01-01T18:20:13+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Spring-heeled Jack",
+    "tema_clave": "Spring-heeled Jack",
+    "categoria": "paranormal",
+    "interes_wikipedia": 4.88,
+    "titulo_yt": "El misterio de Jack el Saltarín de Londres #SpringHeeledJack #Londres1837 #Shorts",
+    "estructura": "en_medias_res",
+    "estilo": "luna_fria",
+    "duracion": 47.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Spring-heeled_Jack",
+      "https://es.wikipedia.org/wiki/Spring_Heeled_Jack"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2027-01-01-short-numbers-station",
+    "fecha": "2027-01-01T18:34:29+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Numbers station",
+    "tema_clave": "Numbers station",
+    "categoria": "curiosidades",
+    "interes_wikipedia": 5.28,
+    "titulo_yt": "El misterio de las emisoras de números #NumbersStation #AtencionCuba #Shorts",
+    "estructura": "segunda_persona",
+    "estilo": "grabado",
+    "duracion": 51.4,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "drone sintetizado",
+    "verificacion": "solo contra Wikipedia (EN y ES)",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Numbers_station",
+      "https://es.wikipedia.org/wiki/Emisora_de_n%C3%BAmeros"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

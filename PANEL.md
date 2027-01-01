@@ -1,15 +1,17 @@
 # Panel: ExpedienteUmbral
 
-*Actualizado: 2027-01-01 10:28 UTC*
+*Actualizado: 2027-01-01 18:34 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 53 | 17 080 | 554 | 36 | 3 | 155 | $0.00 |
+| 53 | 17 080 | 556 | 36 | 3 | 152 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2027-01-01 | short | El misterio de las emisoras de números #NumbersStation #AtencionCuba #Shorts | error_subida | — |
+| 2027-01-01 | short | El misterio de Jack el Saltarín de Londres #SpringHeeledJack #Londres1837 #Shorts | error_subida | — |
 | 2027-01-01 | short | El misterio del Asesino del Zodiaco / Caso sin resolver #AsesinoDelZodiaco #California1969 #Shorts | error_subida | — |
 | 2026-12-31 | short | El soldado que peleó la guerra durante 29 años / Hiroo Onoda #HirooOnoda #Japon1974 #Shorts | error_subida | — |
 | 2026-12-31 | short | El misterio de las luces de Brown Mountain #BrownMountain #CarolinaDelNorte #Shorts | error_subida | — |
@@ -38,8 +40,6 @@
 | 2026-12-30 | largo | El misterio de los cinco de Yuba County: la tragedia de la Sierra Nevada | error_subida | — |
 | 2026-12-30 | short | El misterio de Brandon Swanson / Desapariciones #BrandonSwanson #Minnesota2008 #Shorts | error_subida | — |
 | 2026-12-30 | short | El asesino que hizo sonar el jazz / Hachero de Nueva Orleans #HacheroNuevaOrleans #NuevaOrleans1919 | error_subida | — |
-| 2026-12-30 | short | El misterio de Mike, el pollo que vivió sin cabeza #MikeTheChicken #FruitaColorado #Shorts | error_subida | — |
-| 2026-12-29 | short | El misterio del Hombre de Somerton / Caso Tamam Shud #HombreDeSomerton #TamamShud #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -53,6 +53,8 @@
 
 ## Errores recientes
 
+- 2027-01-01T18:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2027-01-01T18:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2027-01-01T10:18 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1471 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1562 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2027-01-01T10:11 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 1425 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 1660 palabras (esperaba 1700-3100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 1`
 - 2027-01-01T03:22 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 84 palabras (esperaba 90-185) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the lat`
@@ -61,5 +63,3 @@
 - 2027-01-01T01:54 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2027-01-01T01:00 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2027-01-01T00:56 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-12-31T23:32 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-31T23:29 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
